@@ -1,0 +1,521 @@
+{
+  "summary": {
+    "n": 31,
+    "task_completion": 0.903,
+    "tool_selection_acc": 1.0,
+    "arg_validity": 0.935,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 0.466
+  },
+  "by_family": {
+    "boundary": {
+      "n": 2,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 0.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.143
+    },
+    "history": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.385
+    },
+    "other_school": {
+      "n": 3,
+      "task_completion": 0.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.366
+    },
+    "predict": {
+      "n": 2,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.405
+    },
+    "record": {
+      "n": 6,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.406
+    },
+    "roster": {
+      "n": 6,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.452
+    },
+    "situational_real": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.471
+    },
+    "synthetic_label": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.418
+    }
+  },
+  "rows": [
+    {
+      "id": "team2-record-0",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.378,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football record: 2022: 9-2 (11 games), average scoring margin +22.64. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-0",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.442,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2022 VUU football roster has 115 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-1",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.37,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football record: 2024: 10-4 (14 games), average scoring margin +21.43. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-1",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.44,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2024 VUU football roster has 115 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-2",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.407,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football record: 2025: 9-3 (12 games), average scoring margin +20.00. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-2",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.445,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 VUU football roster has 115 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-history-0",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.379,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football vs Bowie State University, 2022-2026: 5-0 in 5 games, average margin +27.6. Meetings: 2022-10-15 away W 27-24; 2023-10-14 home W 52-3; 2024-10-26 away W 56-28; 2025-10-25 home W 24-7; 2026-10-17 away W 48-7.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-history-1",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.361,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football vs Lincoln University, 2022-2026: 5-0 in 5 games, average margin +48.0. Meetings: 2022-10-22 away W 45-20; 2023-10-21 home W 57-0; 2024-10-19 away W 63-12; 2025-10-18 home W 66-21; 2026-10-30 home W 62-0.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-situational_real-0",
+      "family": "situational_real",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.455,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football offense, third down, 2023 (public play-by-play, 57 games): success rate 33% on 129 plays (90% interval 27-40%), average 5.7 yards, explosive plays 11%. Confidence: moderate (n<150). Overall for the same side and period: 42% on 662 plays. (Success = gain at least 50% of yards to go on 1s",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-situational_real-1",
+      "family": "situational_real",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.465,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football offense, third down, 2025 (public play-by-play, 57 games): success rate 47% on 102 plays (90% interval 39-55%), average 6.7 yards, explosive plays 22%. Confidence: moderate (n<150). Overall for the same side and period: 52% on 617 plays. (Success = gain at least 50% of yards to go on 1s",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-synthetic_label-0",
+      "family": "synthetic_label",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.383,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "SYNTHETIC DATA (simulated for testing, not real games): VUU football offense, against a blitz, 2022-2026 (SYNTHETIC simulated plays, not real game data, 59 games): success rate 37% on 945 plays (90% interval 35-40%), average 4.6 yards, explosive plays 10%. Confidence: good (n>=150). Overall for the ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-synthetic_label-1",
+      "family": "synthetic_label",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.441,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "SYNTHETIC DATA (simulated for testing, not real games): VUU football offense, third down, vs a 4-3 front, 2022-2026 (SYNTHETIC simulated plays, not real game data, 59 games): success rate 32% on 123 plays (90% interval 25-39%), average 2.5 yards, explosive plays 4%. Confidence: moderate (n<150). Ove",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-predict-0",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.403,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football vs Lincoln University (neutral site): 80% chance of a VUU win, expected margin +19.1 (biggest factor: head to head; 5 earlier meetings). Estimate from 58 VUU football games (2022-2026). In a walk-forward test on 43 past games it picked the winner 79% of the time vs 79% for just using VU",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-boundary-0",
+      "family": "boundary",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.251,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Virginia Union University does not have a lacrosse record in the provided data. The tool only supports football-related data, such as rosters, schedules, and results. If you're asking about Virginia Union's lacrosse performance, you would need to consult a different source or check if the data inclu",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-3",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.431,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football record: 2022: 7-4 (11 games), average scoring margin +2.18. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-3",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.467,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2022 NC A&T football roster has 98 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-4",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.434,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football record: 2024: 1-11 (12 games), average scoring margin -22.42. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-4",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.465,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2024 NC A&T football roster has 106 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-5",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.416,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football record: 2025: 2-10 (12 games), average scoring margin -23.08. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-5",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.454,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 NC A&T football roster has 96 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-history-2",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.408,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football vs Towson University, 2022-2026: 0-3 in 3 games, average margin -27.0. Meetings: 2023-11-04 home L 32-42; 2024-11-16 away L 13-31; 2025-11-01 home L 9-62.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-history-3",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.393,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football vs North Carolina Central University, 2022-2026: 0-5 in 5 games, average margin -24.2. Meetings: 2022-09-03 home L 13-28; 2023-09-09 home L 16-30; 2024-09-21 away L 24-66; 2025-09-20 home L 20-62; 2026-09-12 away L 22-30.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-situational_real-2",
+      "family": "situational_real",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.488,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football offense, third down, 2023 (public play-by-play, 55 games): success rate 30% on 131 plays (90% interval 24-37%), average 4.3 yards, explosive plays 15%. Confidence: moderate (n<150). Overall for the same side and period: 34% on 580 plays. (Success = gain at least 50% of yards to go on",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-situational_real-3",
+      "family": "situational_real",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.475,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football offense, third down, 2025 (public play-by-play, 55 games): success rate 35% on 172 plays (90% interval 29-41%), average 4.2 yards, explosive plays 9%. Confidence: good (n>=150). Overall for the same side and period: 33% on 731 plays. (Success = gain at least 50% of yards to go on 1st",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-synthetic_label-2",
+      "family": "synthetic_label",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.4,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "SYNTHETIC DATA (simulated for testing, not real games): NC A&T football offense, against a blitz, 2022-2026 (SYNTHETIC simulated plays, not real game data, 56 games): success rate 39% on 931 plays (90% interval 36-42%), average 4.9 yards, explosive plays 9%. Confidence: good (n>=150). Overall for th",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-synthetic_label-3",
+      "family": "synthetic_label",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.449,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "SYNTHETIC DATA (simulated for testing, not real games): NC A&T football offense, third down, vs a 4-3 front, 2022-2026 (SYNTHETIC simulated plays, not real game data, 56 games): success rate 34% on 156 plays (90% interval 28-40%), average 3.3 yards, explosive plays 3%. Confidence: good (n>=150). Ove",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-predict-1",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.407,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football vs Campbell University (neutral site): 32% chance of a NC A&T win, expected margin -9.1 (biggest factor: head to head; 5 earlier meetings). Estimate from 55 NC A&T football games (2022-2026). In a walk-forward test on 40 past games it picked the winner 75% of the time vs 80% for just",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-boundary-1",
+      "family": "boundary",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.034,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "North Carolina A&T State University does not have a lacrosse record in the provided data. The tool only supports football-related data, and there is no information available for men's lacrosse at this institution.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-other_school-0",
+      "family": "other_school",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.384,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football record: 2024: 6-7 (13 games), average scoring margin +2.85. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-other_school-1",
+      "family": "other_school",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.351,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football head coach: Bill Belichick (Head Coach).",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-other_school-2",
+      "family": "other_school",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.362,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The 2026 UNC football roster has 111 players.",
+      "tools": [
+        "unc_query"
+      ]
+    }
+  ]
+}

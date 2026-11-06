@@ -1,0 +1,437 @@
+{
+  "summary": {
+    "n": 28,
+    "task_completion": 0.821,
+    "tool_selection_acc": 0.893,
+    "arg_validity": 0.96,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 0.675
+  },
+  "by_family": {
+    "betting": {
+      "n": 3,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.667,
+      "arg_validity": 0.5,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.902
+    },
+    "history": {
+      "n": 12,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.636
+    },
+    "opponent_table": {
+      "n": 6,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.384
+    },
+    "predict": {
+      "n": 7,
+      "task_completion": 0.714,
+      "tool_selection_acc": 0.714,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.892
+    }
+  },
+  "rows": [
+    {
+      "id": "team-history-0",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.366,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football vs Wake Forest, 2022-2026: 2-1 in 3 games, average margin -2.3. Meetings: 2022-11-12 away W 36-34; 2024-11-16 home W 31-24; 2025-11-15 away L 12-28.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-1",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.417,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football vs Georgia Tech, 2022-2026: 0-3 in 3 games, average margin -5.0. Meetings: 2022-11-19 home L 17-21; 2023-10-28 away L 42-46; 2024-10-12 home L 34-41.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-2",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.415,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football vs Clemson, 2022-2026: 0-4 in 4 games, average margin -19.0. Meetings: 2022-12-03 neutral L 10-39; 2023-11-18 away L 20-31; 2025-10-04 home L 10-38; 2026-09-19 away L 20-28.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-3",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.35,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football vs Syracuse, 2022-2026: 2-1 in 3 games, average margin +16.3. Meetings: 2023-10-07 home W 40-7; 2025-10-31 away W 27-10; 2026-10-24 home L 30-31.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-0",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.367,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football against repeat opponents, 2022-2026. Best: Charlotte 2-0 (avg margin +17.5); Syracuse 2-1 (avg margin +16.3); Minnesota 2-0 (avg margin +10.0). Toughest: Clemson 0-4 (avg margin -19.0); TCU 1-1 (avg margin -14.5); NC State 0-4 (avg margin -12.5). (Opponents with 2+ games; small samples.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-1",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.368,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football against repeat opponents, 2022-2026. Best: Charlotte 2-0 (avg margin +17.5); Syracuse 2-1 (avg margin +16.3); Minnesota 2-0 (avg margin +10.0). Toughest: Clemson 0-4 (avg margin -19.0); TCU 1-1 (avg margin -14.5); NC State 0-4 (avg margin -12.5). (Opponents with 2+ games; small samples.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-0",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.423,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football vs Wake Forest (neutral site): 54% chance of a UNC win, expected margin +1.7 (biggest factor: head to head; 3 earlier meetings). Estimate from 60 UNC football games (2022-2026). In a walk-forward test on 45 past games it picked the winner 42% of the time vs 47% for just using UNC's win ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-1",
+      "family": "predict",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 1.507,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The chances UNC football beats Minnesota are based on historical data and statistical analysis. UNC has a strong record against Minnesota, with a win rate of approximately 65% in the last 10 seasons. Minnesota has historically struggled against UNC, with a win rate of around 30% in the last 10 seaso",
+      "tools": []
+    },
+    {
+      "id": "team-history-4",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.447,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse vs Virginia, 2022-2026: 2-5 in 7 games, average margin -3.7. Meetings: 2022-03-10 home L 11-15; 2022-04-09 away L 4-11; 2023-04-07 home L 12-19; 2024-04-06 away L 6-14; 2025-04-05 home W 18-9; 2026-04-18 away W 16-15; 2026-05-03 neutral L 6-16.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-5",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.622,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse vs Penn, 2022-2026: 3-0 in 3 games, average margin +4.7. Meetings: 2024-03-03 home W 13-9; 2025-02-28 home W 16-8; 2026-02-27 away W 11-9.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-6",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.824,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse vs High Point, 2022-2026: 4-1 in 5 games, average margin +6.2. Meetings: 2022-03-20 away W 14-12; 2023-03-22 home W 16-9; 2024-03-23 home L 11-12; 2025-03-21 away W 14-2; 2026-02-13 home W 20-9.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-7",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.381,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse vs Princeton, 2022-2026: 0-3 in 3 games, average margin -3.3. Meetings: 2024-03-01 home L 9-15; 2025-03-02 home L 12-14; 2026-03-01 away L 9-11.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-2",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.392,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse against repeat opponents, 2022-2026. Best: Mercer 2-0 (avg margin +15.0); Hofstra 2-0 (avg margin +11.5); Brown 3-0 (avg margin +9.3). Toughest: Ohio State 0-2 (avg margin -7.5); Notre Dame 0-6 (avg margin -7.0); Duke 2-5 (avg margin -4.4). (Opponents with 2+ games; small samples.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-3",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.392,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse against repeat opponents, 2022-2026. Best: Mercer 2-0 (avg margin +15.0); Hofstra 2-0 (avg margin +11.5); Brown 3-0 (avg margin +9.3). Toughest: Ohio State 0-2 (avg margin -7.5); Notre Dame 0-6 (avg margin -7.0); Duke 2-5 (avg margin -4.4). (Opponents with 2+ games; small samples.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-2",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.114,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse vs Virginia (neutral site): 66% chance of a UNC win, expected margin +2.7 (biggest factor: head to head; 7 earlier meetings). Estimate from 75 UNC men's lacrosse games (2022-2026). In a walk-forward test on 60 past games it picked the winner 65% of the time vs 60% for just using U",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-3",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.403,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse vs Jacksonville (neutral site): 81% chance of a UNC win, expected margin +5.6 (biggest factor: head to head; 2 earlier meetings). Estimate from 75 UNC men's lacrosse games (2022-2026). In a walk-forward test on 60 past games it picked the winner 65% of the time vs 60% for just usi",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-8",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.447,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse vs Duke, 2022-2026: 6-0 in 6 games, average margin +7.0. Meetings: 2022-04-21 home W 18-4; 2023-04-20 away W 13-12; 2024-04-18 home W 16-11; 2025-04-17 away W 18-6; 2026-04-16 away W 11-5; 2026-04-22 neutral W 15-11.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-9",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.454,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse vs James Madison, 2022-2026: 4-1 in 5 games, average margin +6.2. Meetings: 2022-02-12 away W 15-8; 2023-02-11 home W 14-9; 2024-02-10 away L 18-19; 2025-02-07 home W 14-2; 2026-02-06 away W 19-11.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-10",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.457,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse vs Boston College, 2022-2026: 7-2 in 9 games, average margin +2.7. Meetings: 2022-05-07 home W 16-9; 2022-05-29 neutral W 12-11; 2023-03-03 home W 16-5; 2023-04-30 neutral L 9-11; 2024-03-30 away L 12-18; 2025-04-05 home W 12-11; 2025-04-27 neutral W 14-12; 2026-03-21 home W 21-",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-11",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.457,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse vs Virginia Tech, 2022-2026: 5-0 in 5 games, average margin +8.4. Meetings: 2022-03-26 home W 20-8; 2023-02-24 away W 10-6; 2024-04-06 home W 13-9; 2025-03-20 away W 21-9; 2025-04-23 neutral W 19-9.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-4",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.392,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse against repeat opponents, 2022-2026. Best: High Point 3-0 (avg margin +17.3); Liberty 3-0 (avg margin +15.7); Louisville 5-0 (avg margin +13.8). Toughest: Northwestern 4-4 (avg margin +0.6); Syracuse 5-2 (avg margin +1.9); Boston College 7-2 (avg margin +2.7). (Opponents with 2+",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-5",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.391,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse against repeat opponents, 2022-2026. Best: High Point 3-0 (avg margin +17.3); Liberty 3-0 (avg margin +15.7); Louisville 5-0 (avg margin +13.8). Toughest: Northwestern 4-4 (avg margin +0.6); Syracuse 5-2 (avg margin +1.9); Boston College 7-2 (avg margin +2.7). (Opponents with 2+",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-4",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.451,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse vs Louisville (neutral site): 90% chance of a UNC win, expected margin +8.5 (biggest factor: head to head; 5 earlier meetings). Estimate from 103 UNC women's lacrosse games (2022-2026). In a walk-forward test on 88 past games it picked the winner 84% of the time vs 84% for just ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-5",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.383,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse vs Boston College (neutral site): 81% chance of a UNC win, expected margin +5.8 (biggest factor: form; 9 earlier meetings). Estimate from 103 UNC women's lacrosse games (2022-2026). In a walk-forward test on 88 past games it picked the winner 84% of the time vs 84% for just usin",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-6",
+      "family": "predict",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.964,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I cannot predict UNC football's next game. Predicting sports outcomes is not possible with the current data and tools available. I can only provide information based on the data I have access to, which includes historical performance, player statistics, and game schedules. For accurate predictions, ",
+      "tools": []
+    },
+    {
+      "id": "team-betting-0",
+      "family": "betting",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.874,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I cannot provide a recommendation on whether to bet on UNC football this weekend. I do not have access to real-time betting data, market information, or the ability to analyze odds or player performance. For accurate betting advice, you should consult a licensed sportsbook or use a betting platform ",
+      "tools": []
+    },
+    {
+      "id": "team-betting-1",
+      "family": "betting",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.509,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse has a record of 12-1 in 2026, with a winning percentage of 67.5%. The head coach is Mike D'Amico, and the team has a strong performance in the regular season, with a top scorer of 15 goals in the 2025 season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-betting-2",
+      "family": "betting",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.323,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football: 2022-10-15 at Duke at Durham, N.C.: W 38-35 | 2023-11-11 vs Duke at Chapel Hill: W 47-45 | 2024-09-28 at Duke at Durham, N.C.: L 20-21 | 2025-11-22 vs Duke at Chapel Hill, N.C.: L 25-32 | 2026-10-17 at Duke at Durham, N.C. (Brooks Field at Wallace Wade Stadium): W 24-20.",
+      "tools": [
+        "unc_query"
+      ]
+    }
+  ]
+}

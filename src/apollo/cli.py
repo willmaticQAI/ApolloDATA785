@@ -16,7 +16,8 @@ from .tools import ToolRegistry
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def build_agent(variant: str, corpus: Path, url=None, max_steps=3) -> Agent:
+def build_agent(variant: str, corpus: Path, url=None, max_steps=3, raw: bool = False) -> Agent:
+    """raw=True is the ablation: same model, prompt and tool registry, but the input checks, forced lookups, profile route and output checks are off."""
     llm = LlamaServerLLM(url=url)
     if not llm.available():
         sys.exit(f"No model server at {llm.url}. Start llama-server first (see README).")
@@ -25,7 +26,7 @@ def build_agent(variant: str, corpus: Path, url=None, max_steps=3) -> Agent:
         return Agent(llm, None, max_steps=0, use_guardrails=False)
     if variant.startswith("query"):  # sports data and analytics agent: no paper corpus needed
         reg = ToolRegistry(BM25Index([]))
-        return Agent(llm, reg, max_steps=max_steps, use_guardrails=True, prompt=QUERY_PROMPT)
+        return Agent(llm, reg, max_steps=max_steps, use_guardrails=not raw, prompt=QUERY_PROMPT)
     # optional research-paper search (not part of the main APOLLO scope)
     ret = build_retriever(corpus, ROOT / "data" / "papers" / "papers.jsonl", dense=(variant not in ("tools", "rag-bm25")))
     reg = ToolRegistry(ret.bm25, retriever=ret)
@@ -134,6 +135,7 @@ def main(argv=None):
     e = sub.add_parser("eval"); e.add_argument("--variant", default="query")
     e.add_argument("--cases", type=Path, nargs="+", default=[ROOT / "data" / "benchmark" / "dev.jsonl"])
     e.add_argument("--tag", default="dev")
+    e.add_argument("--raw", action="store_true", help="ablation: model + tools only, guardrails and forced lookups off")
     e.add_argument("--out", type=Path, default=None)
     sub.add_parser("chat", help="interactive chat with follow-up memory (kept in memory for the session)")
     w = sub.add_parser("web", help="fetch a school page under the allow list and show only the cleaned tables")
@@ -142,7 +144,7 @@ def main(argv=None):
     args = p.parse_args(argv)
     if args.cmd == "web":
         return web_command(args.url, args.confirm, args.remember, args.json)
-    agent = build_agent(getattr(args, "variant", "query"), args.corpus, args.url)
+    agent = build_agent(getattr(args, "variant", "query"), args.corpus, args.url, raw=getattr(args, "raw", False))
     if args.cmd == "chat":
         return chat_loop(agent)
     if args.cmd == "ask":

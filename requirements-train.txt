@@ -1,0 +1,9 @@
+# Fine-tuning and FP16 evaluation on UNC Longleaf (Python 3.11.7, L40 GPU). Versions are from the environment that produced results/hf_eval_current.json.
+torch==2.15.0
+transformers==5.22.1
+peft==0.21.2
+accelerate==1.15.0
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.4.0
+numpy==2.4.6

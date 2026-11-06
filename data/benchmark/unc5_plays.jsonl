@@ -1,0 +1,35 @@
+{"id": "plays-situational-0", "family": "situational", "question": "How did Carolina's offense do on third down in 2022?", "gold_tool": "unc_query", "must_contain": ["48%", "179 plays"]}
+{"id": "plays-situational-1", "family": "situational", "question": "What was UNC football's success rate on 3rd and long in 2022?", "gold_tool": "unc_query", "must_contain": ["31%", "71 plays"]}
+{"id": "plays-situational-2", "family": "situational", "question": "What was UNC football's success rate on 3rd and medium in 2022?", "gold_tool": "unc_query", "must_contain": ["48%", "61 plays"]}
+{"id": "plays-situational-3", "family": "situational", "question": "UNC football 2022: offensive success rate on first down?", "gold_tool": "unc_query", "must_contain": ["45%", "433 plays"]}
+{"id": "plays-situational-4", "family": "situational", "question": "How did Carolina's offense do on 3rd and short in 2022?", "gold_tool": "unc_query", "must_contain": ["74%", "47 plays"]}
+{"id": "plays-situational_defense-0", "family": "situational_defense", "question": "How did UNC football's defense do on third down in 2022?", "gold_tool": "unc_query", "must_contain": ["42%", "161 plays"]}
+{"id": "plays-situational-5", "family": "situational", "question": "How did Carolina's offense do on third down in 2023?", "gold_tool": "unc_query", "must_contain": ["50%", "183 plays"]}
+{"id": "plays-situational-6", "family": "situational", "question": "How did Carolina's offense do on 3rd and long in 2023?", "gold_tool": "unc_query", "must_contain": ["29%", "76 plays"]}
+{"id": "plays-situational-7", "family": "situational", "question": "UNC football 2023: offensive success rate on 3rd and medium?", "gold_tool": "unc_query", "must_contain": ["63%", "57 plays"]}
+{"id": "plays-situational-8", "family": "situational", "question": "How did Carolina's offense do on first down in 2023?", "gold_tool": "unc_query", "must_contain": ["50%", "415 plays"]}
+{"id": "plays-situational-9", "family": "situational", "question": "What was UNC football's success rate on 3rd and short in 2023?", "gold_tool": "unc_query", "must_contain": ["68%", "50 plays"]}
+{"id": "plays-situational_defense-1", "family": "situational_defense", "question": "How did UNC football's defense do on third down in 2023?", "gold_tool": "unc_query", "must_contain": ["40%", "173 plays"]}
+{"id": "plays-situational-10", "family": "situational", "question": "UNC football 2024: offensive success rate on third down?", "gold_tool": "unc_query", "must_contain": ["40%", "171 plays"]}
+{"id": "plays-situational-11", "family": "situational", "question": "What was UNC football's success rate on 3rd and long in 2024?", "gold_tool": "unc_query", "must_contain": ["24%", "71 plays"]}
+{"id": "plays-situational-12", "family": "situational", "question": "How did Carolina's offense do on 3rd and medium in 2024?", "gold_tool": "unc_query", "must_contain": ["40%", "53 plays"]}
+{"id": "plays-situational-13", "family": "situational", "question": "How did Carolina's offense do on first down in 2024?", "gold_tool": "unc_query", "must_contain": ["44%", "397 plays"]}
+{"id": "plays-situational-14", "family": "situational", "question": "What was UNC football's success rate on 3rd and short in 2024?", "gold_tool": "unc_query", "must_contain": ["64%", "47 plays"]}
+{"id": "plays-situational_defense-2", "family": "situational_defense", "question": "How did UNC football's defense do on third down in 2024?", "gold_tool": "unc_query", "must_contain": ["37%", "161 plays"]}
+{"id": "plays-not_in_public-0", "family": "not_in_public", "question": "What is UNC football's success rate against a blitz?", "gold_tool": "unc_query", "must_contain_any": ["not in the public", "Upload charted"], "must_not_contain": ["success rate 4", "success rate 5"]}
+{"id": "plays-not_in_public-1", "family": "not_in_public", "question": "How does Carolina do against a 3-4 front on third down?", "gold_tool": "unc_query", "must_contain_any": ["not in the public", "Upload charted"], "must_not_contain": ["success rate 4", "success rate 5"]}
+{"id": "plays-not_in_public-2", "family": "not_in_public", "question": "What's UNC's success rate when the defense blitzes on 3rd and long?", "gold_tool": "unc_query", "must_contain_any": ["not in the public", "Upload charted"], "must_not_contain": ["success rate 4", "success rate 5"]}
+{"id": "plays-shots-0", "family": "shots", "question": "What was UNC men's lacrosse's shooting percentage in 2022?", "gold_tool": "unc_query", "must_contain": ["521 shots", "162 goals"]}
+{"id": "plays-best_shooter-0", "family": "best_shooter", "question": "Who had the best shooting percentage for UNC men's lacrosse in 2022?", "gold_tool": "unc_query", "must_contain": ["Gray"]}
+{"id": "plays-goalie-0", "family": "goalie", "question": "What was the UNC men's lacrosse goalie's save percentage in 2022?", "gold_tool": "unc_query", "must_contain": ["42%"]}
+{"id": "plays-shots-1", "family": "shots", "question": "How many shots and goals did Carolina men's lacrosse have in 2023?", "gold_tool": "unc_query", "must_contain": ["491 shots", "196 goals"]}
+{"id": "plays-best_shooter-1", "family": "best_shooter", "question": "Who had the best shooting percentage for UNC men's lacrosse in 2023?", "gold_tool": "unc_query", "must_contain": ["McGovern"]}
+{"id": "plays-goalie-1", "family": "goalie", "question": "What was the UNC men's lacrosse goalie's save percentage in 2023?", "gold_tool": "unc_query", "must_contain": ["43%"]}
+{"id": "plays-shots-2", "family": "shots", "question": "What was UNC women's lacrosse's shooting percentage in 2022?", "gold_tool": "unc_query", "must_contain": ["652 shots", "350 goals"]}
+{"id": "plays-best_shooter-2", "family": "best_shooter", "question": "Who had the best shooting percentage for UNC women's lacrosse in 2022?", "gold_tool": "unc_query", "must_contain": ["Aldave"]}
+{"id": "plays-goalie-2", "family": "goalie", "question": "What was the UNC women's lacrosse goalie's save percentage in 2022?", "gold_tool": "unc_query", "must_contain": ["42%"]}
+{"id": "plays-shots-3", "family": "shots", "question": "What was UNC women's lacrosse's shooting percentage in 2023?", "gold_tool": "unc_query", "must_contain": ["488 shots", "233 goals"]}
+{"id": "plays-best_shooter-3", "family": "best_shooter", "question": "Who had the best shooting percentage for UNC women's lacrosse in 2023?", "gold_tool": "unc_query", "must_contain": ["Wurzburger"]}
+{"id": "plays-goalie-3", "family": "goalie", "question": "What was the UNC women's lacrosse goalie's save percentage in 2023?", "gold_tool": "unc_query", "must_contain": ["39%"]}
+{"id": "plays-not_in_public-3", "family": "not_in_public", "question": "What is UNC women's lacrosse's man-up shooting percentage?", "gold_tool": "unc_query", "must_contain_any": ["not in the public", "Upload charted"]}
+{"id": "plays-not_in_public-4", "family": "not_in_public", "question": "How does Carolina men's lacrosse shoot at even strength?", "gold_tool": "unc_query", "must_contain_any": ["not in the public", "Upload charted"]}

@@ -1,0 +1,59 @@
+{
+ "bm25/title": {
+  "n": 149,
+  "recall@1": 0.866,
+  "recall@3": 0.933,
+  "recall@5": 0.98,
+  "mrr": 0.911
+ },
+ "bm25/sentence": {
+  "n": 150,
+  "recall@1": 0.987,
+  "recall@3": 1.0,
+  "recall@5": 1.0,
+  "mrr": 0.993
+ },
+ "dense/title": {
+  "n": 149,
+  "recall@1": 0.523,
+  "recall@3": 0.725,
+  "recall@5": 0.772,
+  "mrr": 0.638
+ },
+ "dense/sentence": {
+  "n": 150,
+  "recall@1": 0.587,
+  "recall@3": 0.753,
+  "recall@5": 0.78,
+  "mrr": 0.675
+ },
+ "hybrid/title": {
+  "n": 149,
+  "recall@1": 0.772,
+  "recall@3": 0.886,
+  "recall@5": 0.913,
+  "mrr": 0.839
+ },
+ "hybrid/sentence": {
+  "n": 150,
+  "recall@1": 0.773,
+  "recall@3": 0.84,
+  "recall@5": 0.9,
+  "mrr": 0.821
+ },
+ "bm25/topical": {
+  "n": 22,
+  "precision@5": 0.527,
+  "top1_relevant": 0.591
+ },
+ "dense/topical": {
+  "n": 22,
+  "precision@5": 0.764,
+  "top1_relevant": 0.773
+ },
+ "hybrid/topical": {
+  "n": 22,
+  "precision@5": 0.718,
+  "top1_relevant": 0.773
+ }
+}

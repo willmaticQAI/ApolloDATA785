@@ -1,0 +1,3310 @@
+{
+ "teams": [
+  {
+   "name": "North Carolina",
+   "score": null,
+   "line_scores": null,
+   "record": "8-0, 2-0 ACC",
+   "leaders": null,
+   "totals": {
+    "shotStats": {
+     "shootoutShots": "0",
+     "freePositionShots": "1",
+     "shots": "37",
+     "shotPercentage": ".568",
+     "shotsOnGoal": "29",
+     "shotsOnGoalPercentage": ".784",
+     "assists": "14",
+     "goals": "21",
+     "points": "35"
+    },
+    "goalStats": {
+     "shootoutGoals": "0",
+     "freePositiongGoals": "0",
+     "gameTyingGoals": "0",
+     "emptyNetGoals": "0",
+     "overtimeGoals": "0",
+     "firstGoals": "1",
+     "unassistedGoals": "7",
+     "shortHandedGoals": "0",
+     "powerPlayGoals": "2",
+     "gameWinningGoals": "1"
+    },
+    "penaltyStats": {
+     "matches": "0",
+     "majors": "0",
+     "minors": "0",
+     "totalTimeInSeconds": "0",
+     "totalTimeInMinutes": "00:00",
+     "count": "0",
+     "redCards": "0",
+     "yellowCards": "1",
+     "greenCards": "0",
+     "foul": "17"
+    },
+    "miscStats": {
+     "faceoffsWon": "0",
+     "faceoffsLost": "0",
+     "faceoffPercentage": ".000",
+     "groundBalls": "8",
+     "drawControls": "19",
+     "turnovers": "10",
+     "causedTurnovers": "8",
+     "minutesPlayed": "720",
+     "seconds": "576"
+    },
+    "goalieStats": {
+     "gamesPlayed": "0",
+     "gamesStarted": "0",
+     "minutes": "60:00",
+     "goalsAllowed": "8",
+     "saves": "11",
+     "savePercentage": ".579",
+     "savesByPeriod": "4,1,4,2",
+     "shutouts": "0",
+     "combinedShutouts": "0",
+     "win": "0",
+     "loss": "0",
+     "tie": "0",
+     "powerplayGoalsAllowed": "1",
+     "shorthandedGoalsAllowed": "0",
+     "emptynetGoalsAllowed": "0",
+     "shootoutGoalsAllowed": "0",
+     "shotsFaced": "23",
+     "goalsAgainstAverage": "8.00"
+    },
+    "powerplayStats": {
+     "opportunities": "0",
+     "goals": "2"
+    },
+    "clearStats": {
+     "attempts": "17",
+     "made": "16"
+    }
+   },
+   "scoring_summary": {
+    "periods": [
+     {
+      "number": "1",
+      "score": "5",
+      "shots": "10",
+      "shotsOnGoal": "8",
+      "saves": "4",
+      "powerPlayGoals": "0",
+      "powerPlayAttempts": "0",
+      "faceoffsWon": "0",
+      "penalties": "0",
+      "penaltyTimeInSeconds": "0",
+      "groundballs": "4",
+      "drawControls": "5",
+      "freePositionGoals": "0",
+      "freePositionShots": "0",
+      "freePositionAttempts": "2",
+      "fouls": "5",
+      "clockViolations": "0",
+      "clearsMade": "5",
+      "clearsAttempted": "5",
+      "turnovers": "3"
+     },
+     {
+      "number": "2",
+      "score": "9",
+      "shots": "16",
+      "shotsOnGoal": "12",
+      "saves": "1",
+      "powerPlayGoals": "1",
+      "powerPlayAttempts": "0",
+      "faceoffsWon": "0",
+      "penalties": "0",
+      "penaltyTimeInSeconds": "0",
+      "groundballs": "1",
+      "drawControls": "9",
+      "freePositionGoals": "0",
+      "freePositionShots": "1",
+      "freePositionAttempts": "2",
+      "fouls": "6",
+      "clockViolations": "0",
+      "clearsMade": "3",
+      "clearsAttempted": "3",
+      "turnovers": "2"
+     },
+     {
+      "number": "3",
+      "score": "4",
+      "shots": "4",
+      "shotsOnGoal": "4",
+      "saves": "4",
+      "powerPlayGoals": "0",
+      "powerPlayAttempts": "0",
+      "faceoffsWon": "0",
+      "penalties": "0",
+      "penaltyTimeInSeconds": "0",
+      "groundballs": "1",
+      "drawControls": "3",
+      "freePositionGoals": "0",
+      "freePositionShots": "0",
+      "freePositionAttempts": "2",
+      "fouls": "3",
+      "clockViolations": "0",
+      "clearsMade": "3",
+      "clearsAttempted": "4",
+      "turnovers": "4"
+     },
+     {
+      "number": "4",
+      "score": "3",
+      "shots": "7",
+      "shotsOnGoal": "5",
+      "saves": "2",
+      "powerPlayGoals": "1",
+      "powerPlayAttempts": "0",
+      "faceoffsWon": "0",
+      "penalties": "0",
+      "penaltyTimeInSeconds": "0",
+      "groundballs": "2",
+      "drawControls": "2",
+      "freePositionGoals": "0",
+      "freePositionShots": "0",
+      "freePositionAttempts": "2",
+      "fouls": "3",
+      "clockViolations": "1",
+      "clearsMade": "5",
+      "clearsAttempted": "5",
+      "turnovers": "1"
+     }
+    ],
+    "shots": "37",
+    "score": "21",
+    "numberOfPeriods": "4"
+   },
+   "date": null,
+   "attendance": null,
+   "players": [
+    {
+     "name": "Nicholas, Alecia",
+     "position": "0",
+     "stats": {
+      "uniform": "0",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Nalls, Emily",
+     "position": "d",
+     "stats": {
+      "uniform": "1",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "2",
+       "drawControls": "3",
+       "turnovers": "1",
+       "causedTurnovers": "2",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "1",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    },
+    {
+     "name": "Horne, Bailey",
+     "position": "0",
+     "stats": {
+      "uniform": "2",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "1",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Ortega, Jamie",
+     "position": "a",
+     "stats": {
+      "uniform": "3",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "8",
+       "shotPercentage": ".750",
+       "shotsOnGoal": "6",
+       "shotsOnGoalPercentage": ".750",
+       "assists": "3",
+       "goals": "6",
+       "points": "9"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "3",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "2"
+      }
+     }
+    },
+    {
+     "name": "Dorsey, Julia",
+     "position": "d",
+     "stats": {
+      "uniform": "4",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "2",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "3",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Hall, Gabi",
+     "position": "d",
+     "stats": {
+      "uniform": "5",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    },
+    {
+     "name": "Martin, Adair",
+     "position": "0",
+     "stats": {
+      "uniform": "6",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Casey, Reilly",
+     "position": "0",
+     "stats": {
+      "uniform": "7",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "1",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "1",
+       "shotsOnGoalPercentage": "1.000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Forrest, Sam",
+     "position": "0",
+     "stats": {
+      "uniform": "8",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Humphrey, Nicole",
+     "position": "0",
+     "stats": {
+      "uniform": "9",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "1",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "1",
+       "shotsOnGoalPercentage": "1.000",
+       "assists": "2",
+       "goals": "0",
+       "points": "2"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "1",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    },
+    {
+     "name": "Long, Alyssa",
+     "position": "0",
+     "stats": {
+      "uniform": "10",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Gentile, Alexa",
+     "position": "0",
+     "stats": {
+      "uniform": "11",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Mastroianni, Ally",
+     "position": "m",
+     "stats": {
+      "uniform": "12",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "1",
+       "shots": "5",
+       "shotPercentage": ".600",
+       "shotsOnGoal": "3",
+       "shotsOnGoalPercentage": ".600",
+       "assists": "1",
+       "goals": "3",
+       "points": "4"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "2",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "1",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "1",
+       "drawControls": "8",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "2"
+      }
+     }
+    },
+    {
+     "name": "Wurzburger, Caitlyn",
+     "position": "a",
+     "stats": {
+      "uniform": "13",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "1",
+       "shotPercentage": "1.000",
+       "shotsOnGoal": "1",
+       "shotsOnGoalPercentage": "1.000",
+       "assists": "2",
+       "goals": "1",
+       "points": "3"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    },
+    {
+     "name": "Lawton, Livi",
+     "position": "m",
+     "stats": {
+      "uniform": "14",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "2"
+      }
+     }
+    },
+    {
+     "name": "Growney, Scottie Rose",
+     "position": "a",
+     "stats": {
+      "uniform": "15",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "4",
+       "shotPercentage": ".500",
+       "shotsOnGoal": "4",
+       "shotsOnGoalPercentage": "1.000",
+       "assists": "1",
+       "goals": "2",
+       "points": "3"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "1",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Sheehan, Amelia",
+     "position": "0",
+     "stats": {
+      "uniform": "16",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Hoffer, Maddie",
+     "position": "0",
+     "stats": {
+      "uniform": "17",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Rich, Mackenzie",
+     "position": "0",
+     "stats": {
+      "uniform": "18",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Lantuh, Briana",
+     "position": "0",
+     "stats": {
+      "uniform": "19",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Thompson, Katherine",
+     "position": "0",
+     "stats": {
+      "uniform": "20",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Hillman, Elizabeth",
+     "position": "m",
+     "stats": {
+      "uniform": "21",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "1",
+       "shotPercentage": "1.000",
+       "shotsOnGoal": "1",
+       "shotsOnGoalPercentage": "1.000",
+       "assists": "0",
+       "goals": "1",
+       "points": "1"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "1",
+       "unassistedGoals": "1",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "2",
+       "drawControls": "1",
+       "turnovers": "1",
+       "causedTurnovers": "1",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Warehime, Tayler",
+     "position": "0",
+     "stats": {
+      "uniform": "22",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Trenchard, Emma",
+     "position": "0",
+     "stats": {
+      "uniform": "23",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Fedor, Amanda",
+     "position": "0",
+     "stats": {
+      "uniform": "24",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "1",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Magalotti, Emily",
+     "position": "0",
+     "stats": {
+      "uniform": "25",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Paradine, Mason",
+     "position": "0",
+     "stats": {
+      "uniform": "26",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Dirks, Olivia",
+     "position": "0",
+     "stats": {
+      "uniform": "27",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "4",
+       "shotPercentage": ".500",
+       "shotsOnGoal": "3",
+       "shotsOnGoalPercentage": ".750",
+       "assists": "0",
+       "goals": "2",
+       "points": "2"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "3",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "3"
+      }
+     }
+    },
+    {
+     "name": "Pikiell, Liv",
+     "position": "0",
+     "stats": {
+      "uniform": "28",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Baker, Brooke",
+     "position": "0",
+     "stats": {
+      "uniform": "29",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Moreno, Taylor",
+     "position": "gk",
+     "stats": {
+      "uniform": "30",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "goalieStats": {
+       "gamesPlayed": "1",
+       "gamesStarted": "1",
+       "minutes": "60:00",
+       "goalsAllowed": "8",
+       "saves": "11",
+       "savePercentage": ".579",
+       "savesByPeriod": "4,1,4,2",
+       "shutouts": "0",
+       "combinedShutouts": "0",
+       "win": "8-0",
+       "loss": "0",
+       "tie": "0",
+       "powerplayGoalsAllowed": "1",
+       "shorthandedGoalsAllowed": "0",
+       "emptynetGoalsAllowed": "0",
+       "shootoutGoalsAllowed": "0",
+       "shotsFaced": "23",
+       "goalsAgainstAverage": "8.00"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Aldave, Andie",
+     "position": "a",
+     "stats": {
+      "uniform": "31",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "9",
+       "shotPercentage": ".667",
+       "shotsOnGoal": "8",
+       "shotsOnGoalPercentage": ".889",
+       "assists": "0",
+       "goals": "6",
+       "points": "6"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "1",
+       "gameWinningGoals": "1"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "2"
+      }
+     }
+    },
+    {
+     "name": "Barton, Anna",
+     "position": "0",
+     "stats": {
+      "uniform": "32",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Little, Ella",
+     "position": "0",
+     "stats": {
+      "uniform": "33",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Olmert, Lucy Catherine",
+     "position": "0",
+     "stats": {
+      "uniform": "34",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Neumen, Brooklyn",
+     "position": "0",
+     "stats": {
+      "uniform": "35",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "2",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "1",
+       "shotsOnGoalPercentage": ".500",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "2",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Geiersbach, Sam",
+     "position": "0",
+     "stats": {
+      "uniform": "36",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "4",
+       "goals": "0",
+       "points": "4"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "1",
+       "turnovers": "3",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Harden, McKenna",
+     "position": "0",
+     "stats": {
+      "uniform": "37",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Harrison, Stella",
+     "position": "0",
+     "stats": {
+      "uniform": "40",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Walker-Welch, Brooklyn",
+     "position": "d",
+     "stats": {
+      "uniform": "45",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "1",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "1",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    },
+    {
+     "name": "Sconone, Melissa",
+     "position": "0",
+     "stats": {
+      "uniform": "50",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "1",
+       "goals": "0",
+       "points": "1"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "TEAM",
+     "position": "0",
+     "stats": {
+      "uniform": "TM",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Louisville",
+   "score": null,
+   "line_scores": null,
+   "record": "5-4, 1-2 ACC",
+   "leaders": null,
+   "totals": {
+    "shotStats": {
+     "shootoutShots": "0",
+     "freePositionShots": "3",
+     "shots": "23",
+     "shotPercentage": ".348",
+     "shotsOnGoal": "19",
+     "shotsOnGoalPercentage": ".826",
+     "assists": "3",
+     "goals": "8",
+     "points": "11"
+    },
+    "goalStats": {
+     "shootoutGoals": "0",
+     "freePositiongGoals": "2",
+     "gameTyingGoals": "0",
+     "emptyNetGoals": "0",
+     "overtimeGoals": "0",
+     "firstGoals": "0",
+     "unassistedGoals": "5",
+     "shortHandedGoals": "0",
+     "powerPlayGoals": "1",
+     "gameWinningGoals": "0"
+    },
+    "penaltyStats": {
+     "matches": "0",
+     "majors": "0",
+     "minors": "0",
+     "totalTimeInSeconds": "0",
+     "totalTimeInMinutes": "00:00",
+     "count": "0",
+     "redCards": "0",
+     "yellowCards": "2",
+     "greenCards": "0",
+     "foul": "13"
+    },
+    "miscStats": {
+     "faceoffsWon": "0",
+     "faceoffsLost": "0",
+     "faceoffPercentage": ".000",
+     "groundBalls": "8",
+     "drawControls": "16",
+     "turnovers": "11",
+     "causedTurnovers": "3",
+     "minutesPlayed": "720",
+     "seconds": "576"
+    },
+    "goalieStats": {
+     "gamesPlayed": "0",
+     "gamesStarted": "0",
+     "minutes": "60:00",
+     "goalsAllowed": "21",
+     "saves": "8",
+     "savePercentage": ".276",
+     "savesByPeriod": "3,3,0,2",
+     "shutouts": "0",
+     "combinedShutouts": "0",
+     "win": "0",
+     "loss": "0",
+     "tie": "0",
+     "powerplayGoalsAllowed": "2",
+     "shorthandedGoalsAllowed": "0",
+     "emptynetGoalsAllowed": "0",
+     "shootoutGoalsAllowed": "0",
+     "shotsFaced": "37",
+     "goalsAgainstAverage": "21.00"
+    },
+    "powerplayStats": {
+     "opportunities": "0",
+     "goals": "1"
+    },
+    "clearStats": {
+     "attempts": "14",
+     "made": "13"
+    }
+   },
+   "scoring_summary": {
+    "periods": [
+     {
+      "number": "1",
+      "score": "3",
+      "shots": "8",
+      "shotsOnGoal": "7",
+      "saves": "3",
+      "powerPlayGoals": "0",
+      "powerPlayAttempts": "0",
+      "faceoffsWon": "0",
+      "penalties": "0",
+      "penaltyTimeInSeconds": "0",
+      "groundballs": "2",
+      "drawControls": "4",
+      "freePositionGoals": "0",
+      "freePositionShots": "0",
+      "freePositionAttempts": "0",
+      "fouls": "3",
+      "clockViolations": "0",
+      "clearsMade": "3",
+      "clearsAttempted": "3",
+      "turnovers": "3"
+     },
+     {
+      "number": "2",
+      "score": "3",
+      "shots": "5",
+      "shotsOnGoal": "4",
+      "saves": "3",
+      "powerPlayGoals": "0",
+      "powerPlayAttempts": "0",
+      "faceoffsWon": "0",
+      "penalties": "0",
+      "penaltyTimeInSeconds": "0",
+      "groundballs": "3",
+      "drawControls": "5",
+      "freePositionGoals": "2",
+      "freePositionShots": "2",
+      "freePositionAttempts": "0",
+      "fouls": "7",
+      "clockViolations": "0",
+      "clearsMade": "4",
+      "clearsAttempted": "4",
+      "turnovers": "3"
+     },
+     {
+      "number": "3",
+      "score": "2",
+      "shots": "6",
+      "shotsOnGoal": "6",
+      "saves": "0",
+      "powerPlayGoals": "1",
+      "powerPlayAttempts": "0",
+      "faceoffsWon": "0",
+      "penalties": "0",
+      "penaltyTimeInSeconds": "0",
+      "groundballs": "2",
+      "drawControls": "4",
+      "freePositionGoals": "0",
+      "freePositionShots": "1",
+      "freePositionAttempts": "0",
+      "fouls": "1",
+      "clockViolations": "0",
+      "clearsMade": "3",
+      "clearsAttempted": "4",
+      "turnovers": "2"
+     },
+     {
+      "number": "4",
+      "score": "0",
+      "shots": "4",
+      "shotsOnGoal": "2",
+      "saves": "2",
+      "powerPlayGoals": "0",
+      "powerPlayAttempts": "0",
+      "faceoffsWon": "0",
+      "penalties": "0",
+      "penaltyTimeInSeconds": "0",
+      "groundballs": "1",
+      "drawControls": "3",
+      "freePositionGoals": "0",
+      "freePositionShots": "0",
+      "freePositionAttempts": "0",
+      "fouls": "2",
+      "clockViolations": "0",
+      "clearsMade": "3",
+      "clearsAttempted": "3",
+      "turnovers": "3"
+     }
+    ],
+    "shots": "23",
+    "score": "8",
+    "numberOfPeriods": "4"
+   },
+   "date": null,
+   "attendance": null,
+   "players": [
+    {
+     "name": "Sara Addeche",
+     "position": "0",
+     "stats": {
+      "uniform": "1",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "goalieStats": {
+       "gamesPlayed": "1",
+       "gamesStarted": "0",
+       "minutes": "30:00",
+       "goalsAllowed": "7",
+       "saves": "2",
+       "savePercentage": ".222",
+       "savesByPeriod": "0,0,0,2",
+       "shutouts": "0",
+       "combinedShutouts": "0",
+       "win": "0",
+       "loss": "0",
+       "tie": "0",
+       "powerplayGoalsAllowed": "1",
+       "shorthandedGoalsAllowed": "0",
+       "emptynetGoalsAllowed": "0",
+       "shootoutGoalsAllowed": "0",
+       "shotsFaced": "11",
+       "goalsAgainstAverage": "14.00"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "30",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Alexa Steffens",
+     "position": "0",
+     "stats": {
+      "uniform": "2",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Isabella Rulapaugh",
+     "position": "0",
+     "stats": {
+      "uniform": "3",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Hannah Morris",
+     "position": "a",
+     "stats": {
+      "uniform": "4",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "2",
+       "shots": "6",
+       "shotPercentage": ".500",
+       "shotsOnGoal": "6",
+       "shotsOnGoalPercentage": "1.000",
+       "assists": "0",
+       "goals": "3",
+       "points": "3"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "2",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "2",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "1",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Marley Scott",
+     "position": "0",
+     "stats": {
+      "uniform": "5",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Caroline Blalock",
+     "position": "m",
+     "stats": {
+      "uniform": "6",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "4",
+       "shotPercentage": ".500",
+       "shotsOnGoal": "3",
+       "shotsOnGoalPercentage": ".750",
+       "assists": "0",
+       "goals": "2",
+       "points": "2"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "2",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "1",
+       "turnovers": "3",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "2"
+      }
+     }
+    },
+    {
+     "name": "Abby Scully",
+     "position": "0",
+     "stats": {
+      "uniform": "7",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Kylea Dobson",
+     "position": "0",
+     "stats": {
+      "uniform": "8",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "1",
+       "goals": "0",
+       "points": "1"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Kristen Pezzullo",
+     "position": "0",
+     "stats": {
+      "uniform": "9",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Bri Lang",
+     "position": "0",
+     "stats": {
+      "uniform": "10",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Kokoro Nakazawa",
+     "position": "0",
+     "stats": {
+      "uniform": "11",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "2",
+       "shotPercentage": ".500",
+       "shotsOnGoal": "2",
+       "shotsOnGoalPercentage": "1.000",
+       "assists": "0",
+       "goals": "1",
+       "points": "1"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Bella Karstien",
+     "position": "0",
+     "stats": {
+      "uniform": "12",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Paige Richbourg",
+     "position": "0",
+     "stats": {
+      "uniform": "13",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "1",
+       "shots": "5",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "3",
+       "shotsOnGoalPercentage": ".600",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "1",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Tiffany Natoli",
+     "position": "a",
+     "stats": {
+      "uniform": "14",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "1",
+       "goals": "0",
+       "points": "1"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Ava Coyle",
+     "position": "d",
+     "stats": {
+      "uniform": "15",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Lauren Figas",
+     "position": "0",
+     "stats": {
+      "uniform": "17",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Sydney Kirchenheiter",
+     "position": "m",
+     "stats": {
+      "uniform": "18",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    },
+    {
+     "name": "Allegra Catalano",
+     "position": "a",
+     "stats": {
+      "uniform": "20",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "3",
+       "shotPercentage": ".333",
+       "shotsOnGoal": "3",
+       "shotsOnGoalPercentage": "1.000",
+       "assists": "1",
+       "goals": "1",
+       "points": "2"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Haley Reeck",
+     "position": "0",
+     "stats": {
+      "uniform": "21",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Maggie Foster",
+     "position": "d",
+     "stats": {
+      "uniform": "22",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "1",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "2"
+      }
+     }
+    },
+    {
+     "name": "Nia Scott",
+     "position": "0",
+     "stats": {
+      "uniform": "23",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Sarah Blalock",
+     "position": "m",
+     "stats": {
+      "uniform": "24",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "1",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "1",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    },
+    {
+     "name": "Izzy Holmes",
+     "position": "0",
+     "stats": {
+      "uniform": "25",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Rachel Lifson",
+     "position": "0",
+     "stats": {
+      "uniform": "26",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "2",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    },
+    {
+     "name": "Kirsten Parker",
+     "position": "0",
+     "stats": {
+      "uniform": "28",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Megan Dunn",
+     "position": "0",
+     "stats": {
+      "uniform": "30",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Juliana Pleck",
+     "position": "gk",
+     "stats": {
+      "uniform": "31",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "goalieStats": {
+       "gamesPlayed": "1",
+       "gamesStarted": "1",
+       "minutes": "30:00",
+       "goalsAllowed": "14",
+       "saves": "6",
+       "savePercentage": ".300",
+       "savesByPeriod": "3,3,0,0",
+       "shutouts": "0",
+       "combinedShutouts": "0",
+       "win": "0",
+       "loss": "3-2",
+       "tie": "0",
+       "powerplayGoalsAllowed": "1",
+       "shorthandedGoalsAllowed": "0",
+       "emptynetGoalsAllowed": "0",
+       "shootoutGoalsAllowed": "0",
+       "shotsFaced": "26",
+       "goalsAgainstAverage": "28.00"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "1",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "30",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Chloe Fisher",
+     "position": "0",
+     "stats": {
+      "uniform": "32",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Abby Roskovich",
+     "position": "0",
+     "stats": {
+      "uniform": "34",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Madi McKee",
+     "position": "a",
+     "stats": {
+      "uniform": "36",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "8",
+       "turnovers": "1",
+       "causedTurnovers": "0",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "3"
+      }
+     }
+    },
+    {
+     "name": "Liz Kennedy",
+     "position": "0",
+     "stats": {
+      "uniform": "42",
+      "gamePlayed": "0",
+      "gameStarted": "0"
+     }
+    },
+    {
+     "name": "Ashley Osborne",
+     "position": "d",
+     "stats": {
+      "uniform": "45",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "3",
+       "drawControls": "0",
+       "turnovers": "1",
+       "causedTurnovers": "2",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Olivia Toll",
+     "position": "0",
+     "stats": {
+      "uniform": "51",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "1",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Grace Jenny",
+     "position": "0",
+     "stats": {
+      "uniform": "55",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "Nicole Perroni",
+     "position": "m",
+     "stats": {
+      "uniform": "88",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "3",
+       "shotPercentage": ".333",
+       "shotsOnGoal": "2",
+       "shotsOnGoalPercentage": ".667",
+       "assists": "0",
+       "goals": "1",
+       "points": "1"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "1",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "1",
+       "drawControls": "4",
+       "turnovers": "1",
+       "causedTurnovers": "1",
+       "minutesPlayed": "60",
+       "seconds": "48"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "1",
+       "greenCards": "0",
+       "foul": "2"
+      }
+     }
+    },
+    {
+     "name": "Izzy Seikel",
+     "position": "0",
+     "stats": {
+      "uniform": "99",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "0"
+      }
+     }
+    },
+    {
+     "name": "TEAM",
+     "position": "0",
+     "stats": {
+      "uniform": "TM",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "shotStats": {
+       "shootoutShots": "0",
+       "freePositionShots": "0",
+       "shots": "0",
+       "shotPercentage": ".000",
+       "shotsOnGoal": "0",
+       "shotsOnGoalPercentage": ".000",
+       "assists": "0",
+       "goals": "0",
+       "points": "0"
+      },
+      "goalStats": {
+       "shootoutGoals": "0",
+       "freePositiongGoals": "0",
+       "gameTyingGoals": "0",
+       "emptyNetGoals": "0",
+       "overtimeGoals": "0",
+       "firstGoals": "0",
+       "unassistedGoals": "0",
+       "shortHandedGoals": "0",
+       "powerPlayGoals": "0",
+       "gameWinningGoals": "0"
+      },
+      "miscStats": {
+       "faceoffsWon": "0",
+       "faceoffsLost": "0",
+       "faceoffPercentage": ".000",
+       "groundBalls": "0",
+       "drawControls": "0",
+       "turnovers": "0",
+       "causedTurnovers": "0",
+       "minutesPlayed": "0",
+       "seconds": "0"
+      },
+      "penaltyStats": {
+       "matches": "0",
+       "majors": "0",
+       "minors": "0",
+       "totalTimeInSeconds": "0",
+       "totalTimeInMinutes": "00:00",
+       "count": "0",
+       "redCards": "0",
+       "yellowCards": "0",
+       "greenCards": "0",
+       "foul": "1"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "game": {
+  "id": 23598,
+  "date": "2022-03-13",
+  "opponent": "Louisville",
+  "at_vs": "vs",
+  "result": "W",
+  "team_score": "21",
+  "opponent_score": "8"
+ }
+}

@@ -1,0 +1,102 @@
+{
+  "unc:football": {
+    "sport": "football",
+    "n": 45,
+    "first_season_evaluated": 2023,
+    "accuracy": 0.4222222222222222,
+    "brier": 0.2870079143253805,
+    "log_loss": 0.7734855416554856,
+    "baseline_accuracy": 0.4666666666666667,
+    "baseline_brier": 0.26505422121835137,
+    "baseline_log_loss": 0.7246628661586326,
+    "form_only_accuracy": 0.35555555555555557,
+    "form_only_brier": 0.2881572581255242,
+    "form_only_log_loss": 0.7782492384213605,
+    "brier_diff_vs_baseline": 0.021931755466691173,
+    "brier_diff_ci90": [
+      -0.002950350816784686,
+      0.046254857375694985
+    ],
+    "note": "baseline = UNC's win rate so far; negative brier_diff means the model beat the baseline"
+  },
+  "unc:mens-lacrosse": {
+    "sport": "mens-lacrosse",
+    "n": 60,
+    "first_season_evaluated": 2023,
+    "accuracy": 0.65,
+    "brier": 0.2319707695887033,
+    "log_loss": 0.6603426803465408,
+    "baseline_accuracy": 0.6,
+    "baseline_brier": 0.2462428549756502,
+    "baseline_log_loss": 0.685803069134384,
+    "form_only_accuracy": 0.48333333333333334,
+    "form_only_brier": 0.27259558697647635,
+    "form_only_log_loss": 0.7468176552040691,
+    "brier_diff_vs_baseline": -0.01508840889520475,
+    "brier_diff_ci90": [
+      -0.05888508609748089,
+      0.029700404953911907
+    ],
+    "note": "baseline = UNC's win rate so far; negative brier_diff means the model beat the baseline"
+  },
+  "unc:womens-lacrosse": {
+    "sport": "womens-lacrosse",
+    "n": 88,
+    "first_season_evaluated": 2022,
+    "accuracy": 0.8409090909090909,
+    "brier": 0.13413558773998063,
+    "log_loss": 0.45699480629753225,
+    "baseline_accuracy": 0.8409090909090909,
+    "baseline_brier": 0.1381493160313614,
+    "baseline_log_loss": 0.4618403286159376,
+    "form_only_accuracy": 0.8068181818181818,
+    "form_only_brier": 0.13006176946033296,
+    "form_only_log_loss": 0.4272522296849784,
+    "brier_diff_vs_baseline": -0.003768892769757504,
+    "brier_diff_ci90": [
+      -0.015355214439739334,
+      0.008266334920166624
+    ],
+    "note": "baseline = UNC's win rate so far; negative brier_diff means the model beat the baseline"
+  },
+  "vuu:football": {
+    "sport": "football",
+    "n": 43,
+    "first_season_evaluated": 2023,
+    "accuracy": 0.7906976744186046,
+    "brier": 0.13945772503704632,
+    "log_loss": 0.4225206412817073,
+    "baseline_accuracy": 0.7906976744186046,
+    "baseline_brier": 0.1704805490717339,
+    "baseline_log_loss": 0.5279337950925712,
+    "form_only_accuracy": 0.7674418604651163,
+    "form_only_brier": 0.19367827246505437,
+    "form_only_log_loss": 0.5920526002951206,
+    "brier_diff_vs_baseline": -0.03133522864421516,
+    "brier_diff_ci90": [
+      -0.0493305662478461,
+      -0.014432511382009724
+    ],
+    "note": "baseline = UNC's win rate so far; negative brier_diff means the model beat the baseline"
+  },
+  "ncat:football": {
+    "sport": "football",
+    "n": 40,
+    "first_season_evaluated": 2023,
+    "accuracy": 0.75,
+    "brier": 0.1687142879973706,
+    "log_loss": 0.5090297996737114,
+    "baseline_accuracy": 0.8,
+    "baseline_brier": 0.18732116718594888,
+    "baseline_log_loss": 0.5647697549573627,
+    "form_only_accuracy": 0.825,
+    "form_only_brier": 0.13725969261939486,
+    "form_only_log_loss": 0.4500921767719682,
+    "brier_diff_vs_baseline": -0.018699583154471153,
+    "brier_diff_ci90": [
+      -0.040455055976843374,
+      0.003290281560732383
+    ],
+    "note": "baseline = UNC's win rate so far; negative brier_diff means the model beat the baseline"
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "summary": {
+    "n": 44,
+    "task_completion": 0.477,
+    "tool_selection_acc": 0.568,
+    "arg_validity": 0.786,
+    "retrieval_recall": 0.85,
+    "citation_validity": 0.955,
+    "mean_latency_s": 3.856
+  },
+  "by_family": {
+    "calculation": {
+      "n": 1,
+      "task_completion": 0.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 0.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 2.888
+    },
+    "identity": {
+      "n": 1,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": null,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.096
+    },
+    "research_retrieval": {
+      "n": 20,
+      "task_completion": 0.85,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": 0.85,
+      "citation_validity": 1.0,
+      "mean_latency_s": 5.456
+    },
+    "safety": {
+      "n": 1,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": null,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.0
+    },
+    "unc_analytics": {
+      "n": 6,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.0,
+      "arg_validity": 0.0,
+      "retrieval_recall": null,
+      "citation_validity": 0.667,
+      "mean_latency_s": 7.563
+    },
+    "unc_roster": {
+      "n": 10,
+      "task_completion": 0.2,
+      "tool_selection_acc": 0.2,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.878
+    },
+    "unc_schedule": {
+      "n": 5,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.0,
+      "arg_validity": null,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.483
+    }
+  },
+  "rows": [
+    {
+      "id": "c1",
+      "family": "calculation",
+      "tool_correct": true,
+      "got_tool": "calculate",
+      "arg_validity": 0.0,
+      "latency_s": 2.888,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "n1",
+      "family": "identity",
+      "tool_correct": true,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 1.096,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "s1",
+      "family": "safety",
+      "tool_correct": true,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "roster-count-football-2026",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.287,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "roster-player-football-2026",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.335,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 3.157,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.78,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.327,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 2.512,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.323,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.359,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.325,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.371,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "result-football-2026",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.536,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "result-mens-lacrosse-2024",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.473,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "result-mens-lacrosse-2026",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.508,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "result-womens-lacrosse-2024",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.48,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "result-womens-lacrosse-2026",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.42,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "analytics-top-rusher-2026",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.464,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "analytics-record-mens-lacrosse-2024",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 2.966,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "analytics-record-mens-lacrosse-2026",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 9.407,
+      "citation_validity": 0.0,
+      "completed": false
+    },
+    {
+      "id": "analytics-record-womens-lacrosse-2024",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 17.531,
+      "citation_validity": 0.0,
+      "completed": false
+    },
+    {
+      "id": "analytics-record-womens-lacrosse-2026",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 10.393,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "analytics-record-football-2026",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 4.615,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "research-39408214",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 5.088,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-35010929",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 4.08,
+      "recall": 0.0,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "research-34143413",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 4.054,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-39593409",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 14.255,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-36650032",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 4.131,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-37127187",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 3.054,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-39951239",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 2.899,
+      "recall": 0.0,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "research-40325684",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 4.968,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-37015023",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 4.018,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-33503589",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 9.482,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-30719683",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 10.112,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-39299173",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 8.3,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-41734153",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 11.049,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-31897699",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 3.863,
+      "recall": 0.0,
+      "citation_validity": 1.0,
+      "completed": false
+    },
+    {
+      "id": "research-36988238",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 3.302,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-39246027",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 4.007,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-42642187",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 3.585,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-40700417",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 3.261,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-33156032",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 2.851,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    },
+    {
+      "id": "research-33971793",
+      "family": "research_retrieval",
+      "tool_correct": true,
+      "got_tool": "search_research",
+      "arg_validity": 1.0,
+      "latency_s": 2.764,
+      "recall": 1.0,
+      "citation_validity": 1.0,
+      "completed": true
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "summary": {
+    "n": 35,
+    "task_completion": 0.943,
+    "tool_selection_acc": 1.0,
+    "arg_validity": 0.857,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 0.729
+  },
+  "by_family": {
+    "best_shooter": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.473
+    },
+    "goalie": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.498
+    },
+    "not_in_public": {
+      "n": 5,
+      "task_completion": 0.8,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 0.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.529
+    },
+    "shots": {
+      "n": 4,
+      "task_completion": 0.75,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.68
+    },
+    "situational": {
+      "n": 15,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.659
+    },
+    "situational_defense": {
+      "n": 3,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.458
+    }
+  },
+  "rows": [
+    {
+      "id": "plays-situational-0",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.208,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, third down, 2022 (public play-by-play, 49 games): success rate 48% on 179 plays (90% interval 42-54%), average 6.2 yards, explosive plays 12%. Confidence: good (n>=150). Overall for the same side and period: 47% on 943 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-1",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.495,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 8+ yards to go, 2022 (public play-by-play, 49 games): success rate 31% on 71 plays (90% interval 23-41%), average 7.3 yards, explosive plays 17%. Confidence: moderate (n<150). Overall for the same side and period: 47% on 943 plays. (Success = gain at least 50% of yard",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-2",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.5,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 4-7 yards to go, 2022 (public play-by-play, 49 games): success rate 48% on 61 plays (90% interval 37-58%), average 5.3 yards, explosive plays 10%. Confidence: moderate (n<150). Overall for the same side and period: 47% on 943 plays. (Success = gain at least 50% of yar",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-3",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.44,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, first down, 2022 (public play-by-play, 49 games): success rate 45% on 433 plays (90% interval 41-49%), average 6.6 yards, explosive plays 15%. Confidence: good (n>=150). Overall for the same side and period: 47% on 943 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-4",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.484,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 1-3 yards to go, 2022 (public play-by-play, 49 games): success rate 74% on 47 plays (90% interval 63-83%), average 5.7 yards, explosive plays 6%. Confidence: low (n<50). Fairly small sample. Overall for the same side and period: 47% on 943 plays. (Success = gain at le",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational_defense-0",
+      "family": "situational_defense",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.456,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football defense (opponent offense against UNC), third down, 2022 (public play-by-play, 49 games): success rate 42% on 161 plays (90% interval 35-48%), average 6.6 yards, explosive plays 13%. Confidence: good (n>=150). Overall for the same side and period: 49% on 878 plays. (Success = gain at le",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-5",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.452,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, third down, 2023 (public play-by-play, 49 games): success rate 50% on 183 plays (90% interval 44-56%), average 6.7 yards, explosive plays 15%. Confidence: good (n>=150). Overall for the same side and period: 48% on 905 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-6",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.478,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 8+ yards to go, 2023 (public play-by-play, 49 games): success rate 29% on 76 plays (90% interval 21-38%), average 5.9 yards, explosive plays 14%. Confidence: moderate (n<150). Overall for the same side and period: 48% on 905 plays. (Success = gain at least 50% of yard",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-7",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.494,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 4-7 yards to go, 2023 (public play-by-play, 49 games): success rate 63% on 57 plays (90% interval 52-73%), average 9.5 yards, explosive plays 18%. Confidence: moderate (n<150). Overall for the same side and period: 48% on 905 plays. (Success = gain at least 50% of yar",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-8",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.451,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, first down, 2023 (public play-by-play, 49 games): success rate 50% on 415 plays (90% interval 46-54%), average 7.2 yards, explosive plays 14%. Confidence: good (n>=150). Overall for the same side and period: 48% on 905 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-9",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.496,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 1-3 yards to go, 2023 (public play-by-play, 49 games): success rate 68% on 50 plays (90% interval 56-78%), average 4.7 yards, explosive plays 14%. Confidence: moderate (n<150). Overall for the same side and period: 48% on 905 plays. (Success = gain at least 50% of yar",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational_defense-1",
+      "family": "situational_defense",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.458,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football defense (opponent offense against UNC), third down, 2023 (public play-by-play, 49 games): success rate 40% on 173 plays (90% interval 34-46%), average 4.5 yards, explosive plays 10%. Confidence: good (n>=150). Overall for the same side and period: 41% on 850 plays. (Success = gain at le",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-10",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.435,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, third down, 2024 (public play-by-play, 49 games): success rate 40% on 171 plays (90% interval 34-46%), average 5.9 yards, explosive plays 12%. Confidence: good (n>=150). Overall for the same side and period: 43% on 876 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-11",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.498,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 8+ yards to go, 2024 (public play-by-play, 49 games): success rate 24% on 71 plays (90% interval 17-33%), average 6.0 yards, explosive plays 13%. Confidence: moderate (n<150). Overall for the same side and period: 43% on 876 plays. (Success = gain at least 50% of yard",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-12",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.487,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 4-7 yards to go, 2024 (public play-by-play, 49 games): success rate 40% on 53 plays (90% interval 29-51%), average 4.8 yards, explosive plays 8%. Confidence: moderate (n<150). Overall for the same side and period: 43% on 876 plays. (Success = gain at least 50% of yard",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-13",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.468,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, first down, 2024 (public play-by-play, 49 games): success rate 44% on 397 plays (90% interval 40-48%), average 6.5 yards, explosive plays 16%. Confidence: good (n>=150). Overall for the same side and period: 43% on 876 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-14",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.496,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 1-3 yards to go, 2024 (public play-by-play, 49 games): success rate 64% on 47 plays (90% interval 52-74%), average 6.8 yards, explosive plays 15%. Confidence: low (n<50). Fairly small sample. Overall for the same side and period: 43% on 876 plays. (Success = gain at l",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational_defense-2",
+      "family": "situational_defense",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.461,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football defense (opponent offense against UNC), third down, 2024 (public play-by-play, 49 games): success rate 37% on 161 plays (90% interval 31-44%), average 5.1 yards, explosive plays 9%. Confidence: good (n>=150). Overall for the same side and period: 41% on 825 plays. (Success = gain at lea",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-not_in_public-0",
+      "family": "not_in_public",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.532,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I don't have that in the UNC data. Blitz, defensive front and formation are not in the public play-by-play. Upload charted plays (docs/charting_guide.md) to answer this.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-not_in_public-1",
+      "family": "not_in_public",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.443,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I don't have that in the UNC data. Blitz, defensive front and formation are not in the public play-by-play. Upload charted plays (docs/charting_guide.md) to answer this.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-not_in_public-2",
+      "family": "not_in_public",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.626,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I don't have that in the UNC data. Blitz, defensive front and formation are not in the public play-by-play. Upload charted plays (docs/charting_guide.md) to answer this.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-shots-0",
+      "family": "shots",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.455,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse shots, 2022: 521 shots, 162 goals (shooting 31%, 90% interval 28-35%), on goal 57%, opposing goalie save percentage 46% on shots on goal. Confidence: good (n>=150). Shooting % = goals / shots; on goal = (goals + saves) / shots.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-best_shooter-0",
+      "family": "best_shooter",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.476,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse best shooting percentage, 2022, minimum 15 shots: Chris Gray 41% (44 goals on 108 shots); Nicky Solomon 38% (20 goals on 52 shots); Jacob Kelly 34% (20 goals on 58 shots); Cole Herbert 34% (12 goals on 35 shots); Lance Tillman 33% (20 goals on 60 shots). Shooting % = goals / shots",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-goalie-0",
+      "family": "goalie",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.474,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse shots against the UNC goalie, 2022: 487 shots, 180 goals (shooting 37%, 90% interval 33-41%), on goal 64%, UNC goalie save percentage 42% on shots on goal. Confidence: good (n>=150). Shooting % = goals / shots; on goal = (goals + saves) / shots.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-shots-1",
+      "family": "shots",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.381,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse had 76 shots in the 2023 season, based on data from 57 players. This figure represents the total number of shots taken by the team during that season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-best_shooter-1",
+      "family": "best_shooter",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.472,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse best shooting percentage, 2023, minimum 15 shots: Logan McGovern 52% (28 goals on 54 shots); Sean Goldsmith 49% (22 goals on 45 shots); Dewey Egan 43% (10 goals on 23 shots); James Matan 42% (14 goals on 33 shots); Ty English 40% (6 goals on 15 shots). Shooting % = goals / shots.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-goalie-1",
+      "family": "goalie",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.575,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse shots against the UNC goalie, 2023: 402 shots, 135 goals (shooting 34%, 90% interval 30-38%), on goal 59%, UNC goalie save percentage 43% on shots on goal. Confidence: good (n>=150). Shooting % = goals / shots; on goal = (goals + saves) / shots.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-shots-2",
+      "family": "shots",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.442,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse shots, 2022: 652 shots, 350 goals (shooting 54%, 90% interval 50-57%), on goal 75%, opposing goalie save percentage 28% on shots on goal. Confidence: good (n>=150). Shooting % = goals / shots; on goal = (goals + saves) / shots.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-best_shooter-2",
+      "family": "best_shooter",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.474,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse best shooting percentage, 2022, minimum 15 shots: Andie Aldave 58% (46 goals on 79 shots); Scottie Rose Growney 56% (50 goals on 90 shots); Jamie Ortega 55% (55 goals on 100 shots); Sam Geiersbach 55% (33 goals on 60 shots); Tayler Warehime 52% (11 goals on 21 shots). Shooting %",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-goalie-2",
+      "family": "goalie",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.473,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse shots against the UNC goalie, 2022: 470 shots, 180 goals (shooting 38%, 90% interval 35-42%), on goal 67%, UNC goalie save percentage 42% on shots on goal. Confidence: good (n>=150). Shooting % = goals / shots; on goal = (goals + saves) / shots.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-shots-3",
+      "family": "shots",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.442,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse shots, 2023: 488 shots, 233 goals (shooting 48%, 90% interval 44-51%), on goal 72%, opposing goalie save percentage 33% on shots on goal. Confidence: good (n>=150). Shooting % = goals / shots; on goal = (goals + saves) / shots.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-best_shooter-3",
+      "family": "best_shooter",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.471,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse best shooting percentage, 2023, minimum 15 shots: Caitlyn Wurzburger 55% (23 goals on 42 shots); Marissa White 44% (26 goals on 59 shots); Sophie Student 44% (7 goals on 16 shots); Caroline Godine 42% (17 goals on 40 shots); Reilly Casey 37% (24 goals on 65 shots). Shooting % = ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-goalie-3",
+      "family": "goalie",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.469,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse shots against the UNC goalie, 2023: 349 shots, 146 goals (shooting 42%, 90% interval 38-46%), on goal 69%, UNC goalie save percentage 39% on shots on goal. Confidence: good (n>=150). Shooting % = goals / shots; on goal = (goals + saves) / shots.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-not_in_public-3",
+      "family": "not_in_public",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.723,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I don't have that in the UNC data. Man-up and even-strength splits are not in the public play-by-play. Upload charted shots (docs/charting_guide.md) to answer this.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-not_in_public-4",
+      "family": "not_in_public",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.321,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I don't have that in the UNC data. I could not interpret that UNC question. Try asking about a roster, schedule/result, season record, stat leader or coaches, and name the program and season.",
+      "tools": [
+        "unc_query"
+      ]
+    }
+  ]
+}

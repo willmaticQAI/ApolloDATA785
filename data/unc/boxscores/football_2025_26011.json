@@ -1,0 +1,3031 @@
+{
+ "teams": [
+  {
+   "name": "North Carolina",
+   "score": "20",
+   "line_scores": [
+    {
+     "period": "1",
+     "score": "3"
+    },
+    {
+     "period": "2",
+     "score": "0"
+    },
+    {
+     "period": "3",
+     "score": "7"
+    },
+    {
+     "period": "4",
+     "score": "10"
+    }
+   ],
+   "record": "4-5 , 2-3",
+   "leaders": [
+    {
+     "rosterPlayerId": null,
+     "name": "Lopez, Gio",
+     "stat": "PASS",
+     "value": "203"
+    },
+    {
+     "rosterPlayerId": null,
+     "name": "Gause, Davion",
+     "stat": "RUSH",
+     "value": "28"
+    },
+    {
+     "rosterPlayerId": null,
+     "name": "Shipp, Jordan",
+     "stat": "REC",
+     "value": "83"
+    }
+   ],
+   "totals": {
+    "totalOffensivePlays": "52",
+    "totalOffensiveYards": "253",
+    "totalOffensiveAverage": "4.9",
+    "firstdowns": {
+     "number": "13",
+     "rushing": "2",
+     "passing": "8",
+     "penalty": "3"
+    },
+    "penalties": {
+     "number": "11",
+     "yards": "73"
+    },
+    "conversions": {
+     "thirddownConversions": "6",
+     "thirddownAttempts": "15",
+     "fourthdownConversions": "0",
+     "fourthdownAttempts": "0"
+    },
+    "fumbles": {
+     "typeOf": null,
+     "number": "2",
+     "lost": "1"
+    },
+    "miscs": {
+     "yards": "0",
+     "timeOfPosession": "27:23",
+     "ona": "0",
+     "onm": "0"
+    },
+    "redZone": {
+     "attempts": "2",
+     "scores": "2",
+     "points": "10",
+     "touchdownRush": "0",
+     "touchdownPass": "1",
+     "fieldgoalsMade": "1",
+     "drivesEndingInFailedFieldgoal": "0",
+     "drivesEndingOnDowns": "0",
+     "drivesEndingOnInterception": "0",
+     "drivesEndingOnFumble": "0",
+     "drivesEndingOnEndOfHalf": "0",
+     "drivesEndingOnEndOfGame": "0"
+    },
+    "rushes": {
+     "typeOf": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "uniformNumber": null,
+     "playerImageUrl": null,
+     "rosterPlayerNumber": null,
+     "attempts": "27",
+     "yards": "50",
+     "gain": "81",
+     "loss": "31",
+     "touchdowns": "0",
+     "longestRush": "12",
+     "average": "1.9"
+    },
+    "passes": {
+     "typeOf": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "uniformNumber": null,
+     "playerImageUrl": null,
+     "rosterPlayerNumber": null,
+     "completions": "18",
+     "attempts": "25",
+     "interceptions": "0",
+     "yards": "203",
+     "averageAttempts": "8.1",
+     "averageCompletions": "11.3",
+     "touchdowns": "2",
+     "longestPass": "55",
+     "sacks": "2",
+     "sackedYards": "12"
+    },
+    "receptions": {
+     "typeOf": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "uniformNumber": null,
+     "playerImageUrl": null,
+     "rosterPlayerNumber": null,
+     "number": "18",
+     "yards": "203",
+     "touchdowns": "2",
+     "longestReception": "55"
+    },
+    "punts": {
+     "typeOf": null,
+     "number": "6",
+     "yards": "254",
+     "longestPunt": "55",
+     "blocked": "0",
+     "touchBacks": "1",
+     "fairCatches": "1",
+     "plus50": "2",
+     "inside20": "2",
+     "average": "42.3"
+    },
+    "kickoffs": {
+     "typeOf": null,
+     "number": "5",
+     "yards": "320",
+     "outofBounds": "0",
+     "touchbacks": "2",
+     "fairCatchYards": "24"
+    },
+    "fieldGoals": {
+     "typeOf": null,
+     "made": "2",
+     "attempts": "2",
+     "longestFieldGoal": "48",
+     "blocked": "0"
+    },
+    "paTs": {
+     "typeOf": null,
+     "kickAttempts": "2",
+     "kicksMade": "2",
+     "rushAttempts": "0",
+     "rushMade": "0",
+     "passAttempts": "0",
+     "passMade": "0",
+     "twoPtAttempts": "0",
+     "twoPtMade": "0"
+    },
+    "defenses": {
+     "typeOf": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "uniformNumber": null,
+     "playerImageUrl": null,
+     "rosterPlayerNumber": null,
+     "tacklesUnassisted": "46",
+     "tacklesAssisted": "26",
+     "tacklesUnassistedForLoss": "9",
+     "tacklesAssistedForLoss": "0",
+     "tackleForLossYards": "73",
+     "sacks": "9",
+     "sacksUnassisted": null,
+     "sacksAssisted": null,
+     "sackYardsForLoss": "73",
+     "passBreakups": "2",
+     "fumblesForces": "2",
+     "quarterbackHurries": "4",
+     "blockedKicks": "0",
+     "fumblesRecovered": "1",
+     "fumbleReturnYards": "3",
+     "passesIntercepted": "1",
+     "interceptionYards": "1",
+     "safety": null,
+     "totalTackles": "72",
+     "totalTacklesForLoss": "9.0",
+     "totalSacks": "0.0"
+    },
+    "kickoffReturns": {
+     "typeOf": null,
+     "number": "1",
+     "yards": "4",
+     "touchdowns": "0",
+     "longestKickReturn": "9"
+    },
+    "puntReturns": {
+     "playerImageUrl": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "rosterPlayerNumber": null,
+     "number": "2",
+     "yards": "5",
+     "touchdowns": "0",
+     "longestPuntReturn": "5",
+     "uniformNumber": null,
+     "typeOf": null
+    },
+    "fumbleReturns": {
+     "typeOf": null,
+     "number": "1",
+     "yards": "3",
+     "touchdowns": "0",
+     "longestFumbleReturn": "3"
+    },
+    "interceptionReturns": {
+     "typeOf": null,
+     "number": "1",
+     "yards": "13",
+     "touchdowns": "0",
+     "longestInterceptionReturn": "13"
+    },
+    "scoring": {
+     "typeOf": null,
+     "touchdowns": "2",
+     "fieldgoals": "2",
+     "safeties": null,
+     "patKicksMade": null,
+     "patKicksAtt": null,
+     "patRushesMade": null,
+     "patRushesAtt": null,
+     "patReceptions": null,
+     "patPassesMade": null,
+     "patPassesAtt": null,
+     "patDxp": null,
+     "rouge": null
+    }
+   },
+   "scoring_summary": null,
+   "date": null,
+   "attendance": null,
+   "players": [
+    {
+     "name": "Taylor, Alex",
+     "position": "0",
+     "stats": {
+      "uniform": "0",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "WR",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Shipp, Jordan",
+     "position": "WR",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "5",
+       "yards": "83",
+       "touchdowns": "1",
+       "longestReception": "55"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "0",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "ScoringPlay": {
+       "touchdowns": "1",
+       "fieldgoals": "0",
+       "safeties": "0",
+       "patReceptions": "0",
+       "rouge": "0"
+      }
+     }
+    },
+    {
+     "name": "Simpson, Andrew",
+     "position": "LB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "3",
+       "tacklesUnassistedForLoss": "2",
+       "tacklesAssisted": "3",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "26",
+       "sacks": "2",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "2",
+       "sackYardsForLoss": "26",
+       "passBreakups": "0",
+       "fumblesForces": "1",
+       "quarterbackHurries": "1",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "6",
+       "totalTacklesForLoss": "2.0",
+       "totalSacks": "2.0"
+      }
+     }
+    },
+    {
+     "name": "Gbayor, Mikai",
+     "position": "0",
+     "stats": {
+      "uniform": "4",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "LB"
+     }
+    },
+    {
+     "name": "Gibson, Gavin",
+     "position": "DB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "1",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "2",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Robinson, D'Antre",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "1",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "1",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "2",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "House, Khmori",
+     "position": "LB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "8",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "5",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "1",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "1",
+       "interceptionYards": "13",
+       "safety": "0",
+       "totalTackles": "13",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "InterceptionReturnPlay": {
+       "number": "1",
+       "yards": "13",
+       "touchdowns": "0",
+       "longestInterceptionReturn": "13"
+      }
+     }
+    },
+    {
+     "name": "Lopez, Gio",
+     "position": "QB",
+     "stats": {
+      "RushPlay": {
+       "attempts": "7",
+       "yards": "-6",
+       "gain": "17",
+       "loss": "23",
+       "touchdowns": "0",
+       "longestRush": "8",
+       "average": "-0.9"
+      },
+      "PassPlay": {
+       "completions": "18",
+       "attempts": "25",
+       "interceptions": "0",
+       "yards": "203",
+       "averageAttempts": "8.1",
+       "averageCompletions": "11.3",
+       "touchdowns": "2",
+       "longestPass": "55",
+       "sacks": "2",
+       "sackedYards": "12"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "0",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "FumblePlay": {
+       "number": "1",
+       "lost": "1"
+      }
+     }
+    },
+    {
+     "name": "Vilbert, Smith",
+     "position": "DE",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "2",
+       "tacklesUnassistedForLoss": "1",
+       "tacklesAssisted": "2",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "7",
+       "sacks": "1",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "1",
+       "sackYardsForLoss": "7",
+       "passBreakups": "0",
+       "fumblesForces": "1",
+       "quarterbackHurries": "1",
+       "blockedKicks": "0",
+       "fumblesRecovered": "1",
+       "fumbleReturnYards": "3",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "4",
+       "totalTacklesForLoss": "1.0",
+       "totalSacks": "1.0"
+      },
+      "FumbleReturnPlay": {
+       "number": "1",
+       "yards": "3",
+       "touchdowns": "0",
+       "longestFumbleReturn": "3"
+      },
+      "FumblePlay": {
+       "number": "0",
+       "lost": "0"
+      }
+     }
+    },
+    {
+     "name": "Paysour, Kobe",
+     "position": "WR",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "6",
+       "yards": "54",
+       "touchdowns": "0",
+       "longestReception": "12"
+      }
+     }
+    },
+    {
+     "name": "Abou Jaoude, Melkart",
+     "position": "DL",
+     "stats": {
+      "ScoringPlay": {
+       "patKicksMade": "0",
+       "patKicksAtt": "0",
+       "patRushesMade": "0",
+       "patRushesAtt": "0",
+       "patPassesMade": "0",
+       "patPassesAtt": "0",
+       "patDxp": "0"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "4",
+       "tacklesUnassistedForLoss": "3",
+       "tacklesAssisted": "1",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "20",
+       "sacks": "3",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "3",
+       "sackYardsForLoss": "20",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "5",
+       "totalTacklesForLoss": "3.0",
+       "totalSacks": "3.0"
+      }
+     }
+    },
+    {
+     "name": "Green, Javarius",
+     "position": "0",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "2",
+       "yards": "6",
+       "touchdowns": "0",
+       "longestReception": "4"
+      },
+      "PuntReturnPlay": {
+       "number": "2",
+       "yards": "5",
+       "touchdowns": "0",
+       "longestPuntReturn": "5"
+      }
+     }
+    },
+    {
+     "name": "Smith III, Greg",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "1",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "June, Demon",
+     "position": "0",
+     "stats": {
+      "RushPlay": {
+       "attempts": "3",
+       "yards": "4",
+       "gain": "5",
+       "loss": "1",
+       "touchdowns": "0",
+       "longestRush": "4",
+       "average": "1.3"
+      }
+     }
+    },
+    {
+     "name": "Miller, Tre",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "4",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "4",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Bryson, Coleman",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Patterson, Jaiden",
+     "position": "DB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "2",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "2",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Johnson, Jake",
+     "position": "0",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "0",
+       "yards": "0",
+       "touchdowns": "0",
+       "longestReception": "0"
+      }
+     }
+    },
+    {
+     "name": "Thompson, Jalon",
+     "position": "0",
+     "stats": {
+      "uniform": "20",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "DB"
+     }
+    },
+    {
+     "name": "Cost, Kaleb",
+     "position": "DB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "3",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "3",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "KickReturnPlay": {
+       "number": "1",
+       "yards": "4",
+       "touchdowns": "0",
+       "longestKickReturn": "9"
+      },
+      "FumblePlay": {
+       "number": "1",
+       "lost": "0"
+      }
+     }
+    },
+    {
+     "name": "Butts, Javion",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Conley, Khalil",
+     "position": "0",
+     "stats": {
+      "uniform": "26",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "RB",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "McGill, Jaylen",
+     "position": "RB",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "1",
+       "yards": "5",
+       "touchdowns": "0",
+       "longestReception": "5"
+      }
+     }
+    },
+    {
+     "name": "Hall, Benjamin",
+     "position": "0",
+     "stats": {
+      "RushPlay": {
+       "attempts": "5",
+       "yards": "12",
+       "gain": "15",
+       "loss": "3",
+       "touchdowns": "0",
+       "longestRush": "12",
+       "average": "2.4"
+      }
+     }
+    },
+    {
+     "name": "Allen, Marcus",
+     "position": "DB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "5",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "1",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "6",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Hardy, Will",
+     "position": "DB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "2",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "4",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "6",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Gause, Davion",
+     "position": "0",
+     "stats": {
+      "RushPlay": {
+       "attempts": "11",
+       "yards": "28",
+       "gain": "32",
+       "loss": "4",
+       "touchdowns": "0",
+       "longestRush": "12",
+       "average": "2.5"
+      },
+      "ReceptionPlay": {
+       "number": "3",
+       "yards": "51",
+       "touchdowns": "1",
+       "longestReception": "20"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "0",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "ScoringPlay": {
+       "touchdowns": "1",
+       "fieldgoals": "0",
+       "safeties": "0",
+       "patReceptions": "0",
+       "rouge": "0"
+      }
+     }
+    },
+    {
+     "name": "Thompson, Tyler",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "3",
+       "tacklesUnassistedForLoss": "3",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "20",
+       "sacks": "3",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "3",
+       "sackYardsForLoss": "20",
+       "passBreakups": "1",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "3",
+       "totalTacklesForLoss": "3.0",
+       "totalSacks": "3.0"
+      }
+     }
+    },
+    {
+     "name": "Agumadu, Jonathan",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Triplett, Spencer",
+     "position": "0",
+     "stats": {
+      "uniform": "42",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Alexander, Austin",
+     "position": "0",
+     "stats": {
+      "uniform": "47",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "LB"
+     }
+    },
+    {
+     "name": "King, Daniel",
+     "position": "OL",
+     "stats": {
+      "uniform": "52",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "McVay, Miles",
+     "position": "0",
+     "stats": {
+      "uniform": "54",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Hickman-Collins, Timir",
+     "position": "0",
+     "stats": {
+      "uniform": "54",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "LB"
+     }
+    },
+    {
+     "name": "Moore, Jakai",
+     "position": "OL",
+     "stats": {
+      "uniform": "55",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Norwood, Jani",
+     "position": "0",
+     "stats": {
+      "uniform": "56",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Burkes, Bo",
+     "position": "0",
+     "stats": {
+      "uniform": "57",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Blaske, Austin",
+     "position": "OL",
+     "stats": {
+      "uniform": "58",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Hall, Jordan",
+     "position": "OL",
+     "stats": {
+      "uniform": "66",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Buchanan, Eidan",
+     "position": "0",
+     "stats": {
+      "uniform": "72",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "O'Steen, Will",
+     "position": "OL",
+     "stats": {
+      "uniform": "73",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Owens, Jordan",
+     "position": "0",
+     "stats": {
+      "uniform": "80",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "TE",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Cox, Connor",
+     "position": "0",
+     "stats": {
+      "uniform": "81",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "TE",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Leacock, Nathan",
+     "position": "0",
+     "stats": {
+      "uniform": "82",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "WR",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Easter, Shamar",
+     "position": "TE",
+     "stats": {
+      "uniform": "84",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "TE",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Clower, Shanard",
+     "position": "0",
+     "stats": {
+      "RushPlay": {
+       "attempts": "1",
+       "yards": "12",
+       "gain": "12",
+       "loss": "0",
+       "touchdowns": "0",
+       "longestRush": "12",
+       "average": "12.0"
+      }
+     }
+    },
+    {
+     "name": "Tucker, Madrid",
+     "position": "WR",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "1",
+       "yards": "4",
+       "touchdowns": "0",
+       "longestReception": "4"
+      }
+     }
+    },
+    {
+     "name": "Barton, Paul",
+     "position": "0",
+     "stats": {
+      "uniform": "89",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "TE",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Verhoff, Rece",
+     "position": "0",
+     "stats": {
+      "KickoffPlay": {
+       "number": "5",
+       "yards": "320",
+       "outofBounds": "0",
+       "touchbacks": "2"
+      },
+      "FieldGoalPlay": {
+       "made": "2",
+       "attempts": "2",
+       "longestFieldGoal": "48",
+       "blocked": "0"
+      },
+      "ScoringPlay": {
+       "touchdowns": "0",
+       "fieldgoals": "2",
+       "safeties": "0",
+       "patReceptions": "0",
+       "rouge": "0"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "0",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Lewis, Xavier",
+     "position": "0",
+     "stats": {
+      "uniform": "90",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "DL"
+     }
+    },
+    {
+     "name": "Jackson, Leroy",
+     "position": "DL",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "2",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "1",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "3",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Mims, CJ",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "2",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "3",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "5",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Johnson, Isaiah",
+     "position": "DL",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "2",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "2",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "4",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Anderson, Daniel",
+     "position": "0",
+     "stats": {
+      "uniform": "95",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "DL"
+     }
+    },
+    {
+     "name": "Maginness, Tom",
+     "position": "0",
+     "stats": {
+      "PuntPlay": {
+       "number": "6",
+       "yards": "254",
+       "longestPunt": "55",
+       "blocked": "0",
+       "touchBacks": "1",
+       "fairCatches": "1",
+       "plus50": "2",
+       "inside20": "2",
+       "average": "42.3"
+      }
+     }
+    },
+    {
+     "name": "TEAM",
+     "position": "0",
+     "stats": {
+      "uniform": "TM",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "0"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Stanford",
+   "score": "15",
+   "line_scores": [
+    {
+     "period": "1",
+     "score": "0"
+    },
+    {
+     "period": "2",
+     "score": "3"
+    },
+    {
+     "period": "3",
+     "score": "0"
+    },
+    {
+     "period": "4",
+     "score": "12"
+    }
+   ],
+   "record": "3-7 , 2-5",
+   "leaders": [
+    {
+     "rosterPlayerId": null,
+     "name": "Brown,Elijah",
+     "stat": "PASS",
+     "value": "284"
+    },
+    {
+     "rosterPlayerId": null,
+     "name": "Ford,Micah",
+     "stat": "RUSH",
+     "value": "68"
+    },
+    {
+     "rosterPlayerId": null,
+     "name": "High,Caden",
+     "stat": "REC",
+     "value": "102"
+    }
+   ],
+   "totals": {
+    "totalOffensivePlays": "74",
+    "totalOffensiveYards": "320",
+    "totalOffensiveAverage": "4.3",
+    "firstdowns": {
+     "number": "22",
+     "rushing": "5",
+     "passing": "16",
+     "penalty": "1"
+    },
+    "penalties": {
+     "number": "8",
+     "yards": "80"
+    },
+    "conversions": {
+     "thirddownConversions": "10",
+     "thirddownAttempts": "18",
+     "fourthdownConversions": "1",
+     "fourthdownAttempts": "1"
+    },
+    "fumbles": {
+     "typeOf": null,
+     "number": "2",
+     "lost": "1"
+    },
+    "miscs": {
+     "yards": "0",
+     "timeOfPosession": "32:37",
+     "ona": "1",
+     "onm": "0"
+    },
+    "redZone": {
+     "attempts": "2",
+     "scores": "2",
+     "points": "9",
+     "touchdownRush": "1",
+     "touchdownPass": "0",
+     "fieldgoalsMade": "1",
+     "drivesEndingInFailedFieldgoal": "0",
+     "drivesEndingOnDowns": "0",
+     "drivesEndingOnInterception": "0",
+     "drivesEndingOnFumble": "0",
+     "drivesEndingOnEndOfHalf": "0",
+     "drivesEndingOnEndOfGame": "0"
+    },
+    "rushes": {
+     "typeOf": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "uniformNumber": null,
+     "playerImageUrl": null,
+     "rosterPlayerNumber": null,
+     "attempts": "35",
+     "yards": "36",
+     "gain": "109",
+     "loss": "73",
+     "touchdowns": "1",
+     "longestRush": "25",
+     "average": "1.0"
+    },
+    "passes": {
+     "typeOf": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "uniformNumber": null,
+     "playerImageUrl": null,
+     "rosterPlayerNumber": null,
+     "completions": "27",
+     "attempts": "39",
+     "interceptions": "1",
+     "yards": "284",
+     "averageAttempts": "7.3",
+     "averageCompletions": "10.5",
+     "touchdowns": "1",
+     "longestPass": "24",
+     "sacks": "9",
+     "sackedYards": "68"
+    },
+    "receptions": {
+     "typeOf": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "uniformNumber": null,
+     "playerImageUrl": null,
+     "rosterPlayerNumber": null,
+     "number": "27",
+     "yards": "284",
+     "touchdowns": "1",
+     "longestReception": "24"
+    },
+    "punts": {
+     "typeOf": null,
+     "number": "5",
+     "yards": "215",
+     "longestPunt": "54",
+     "blocked": "0",
+     "touchBacks": "0",
+     "fairCatches": "1",
+     "plus50": "1",
+     "inside20": "3",
+     "average": "43"
+    },
+    "kickoffs": {
+     "typeOf": null,
+     "number": "2",
+     "yards": "124",
+     "outofBounds": "0",
+     "touchbacks": "1",
+     "fairCatchYards": "0"
+    },
+    "fieldGoals": {
+     "typeOf": null,
+     "made": "1",
+     "attempts": "2",
+     "longestFieldGoal": "38",
+     "blocked": "0"
+    },
+    "paTs": {
+     "typeOf": null,
+     "kickAttempts": "0",
+     "kicksMade": "0",
+     "rushAttempts": "1",
+     "rushMade": "0",
+     "passAttempts": "1",
+     "passMade": "0",
+     "twoPtAttempts": "2",
+     "twoPtMade": "0"
+    },
+    "defenses": {
+     "typeOf": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "uniformNumber": null,
+     "playerImageUrl": null,
+     "rosterPlayerNumber": null,
+     "tacklesUnassisted": "35",
+     "tacklesAssisted": "26",
+     "tacklesUnassistedForLoss": "6",
+     "tacklesAssistedForLoss": "6",
+     "tackleForLossYards": "31",
+     "sacks": "2",
+     "sacksUnassisted": null,
+     "sacksAssisted": null,
+     "sackYardsForLoss": "17",
+     "passBreakups": "1",
+     "fumblesForces": "1",
+     "quarterbackHurries": "6",
+     "blockedKicks": "0",
+     "fumblesRecovered": "1",
+     "fumbleReturnYards": "0",
+     "passesIntercepted": "0",
+     "interceptionYards": "0",
+     "safety": null,
+     "totalTackles": "61",
+     "totalTacklesForLoss": "9.0",
+     "totalSacks": "0.0"
+    },
+    "kickoffReturns": {
+     "typeOf": null,
+     "number": "2",
+     "yards": "36",
+     "touchdowns": "0",
+     "longestKickReturn": "20"
+    },
+    "puntReturns": {
+     "playerImageUrl": null,
+     "playerName": null,
+     "checkName": null,
+     "playerFirstLastName": null,
+     "rosterPlayerNumber": null,
+     "number": "0",
+     "yards": "0",
+     "touchdowns": "0",
+     "longestPuntReturn": "0",
+     "uniformNumber": null,
+     "typeOf": null
+    },
+    "fumbleReturns": {
+     "typeOf": null,
+     "number": "0",
+     "yards": "0",
+     "touchdowns": "0",
+     "longestFumbleReturn": "0"
+    },
+    "interceptionReturns": {
+     "typeOf": null,
+     "number": "0",
+     "yards": "0",
+     "touchdowns": "0",
+     "longestInterceptionReturn": "0"
+    },
+    "scoring": {
+     "typeOf": null,
+     "touchdowns": "2",
+     "fieldgoals": "1",
+     "safeties": null,
+     "patKicksMade": null,
+     "patKicksAtt": null,
+     "patRushesMade": null,
+     "patRushesAtt": null,
+     "patReceptions": null,
+     "patPassesMade": null,
+     "patPassesAtt": null,
+     "patDxp": null,
+     "rouge": null
+    }
+   },
+   "scoring_summary": null,
+   "date": null,
+   "attendance": null,
+   "players": [
+    {
+     "name": "Galvan,Jahsiah",
+     "position": "LB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "3",
+       "tacklesUnassistedForLoss": "2",
+       "tacklesAssisted": "4",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "5",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "7",
+       "totalTacklesForLoss": "2.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "High,Caden",
+     "position": "WR",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "10",
+       "yards": "102",
+       "touchdowns": "0",
+       "longestReception": "23"
+      },
+      "KickReturnPlay": {
+       "number": "1",
+       "yards": "20",
+       "touchdowns": "0",
+       "longestKickReturn": "20"
+      }
+     }
+    },
+    {
+     "name": "Brown,Elijah",
+     "position": "QB",
+     "stats": {
+      "RushPlay": {
+       "attempts": "9",
+       "yards": "-73",
+       "gain": "0",
+       "loss": "73",
+       "touchdowns": "0",
+       "longestRush": "0",
+       "average": "-8.1"
+      },
+      "PassPlay": {
+       "completions": "27",
+       "attempts": "39",
+       "interceptions": "1",
+       "yards": "284",
+       "averageAttempts": "7.3",
+       "averageCompletions": "10.5",
+       "touchdowns": "1",
+       "longestPass": "24",
+       "sacks": "9",
+       "sackedYards": "68"
+      },
+      "ScoringPlay": {
+       "patKicksMade": "0",
+       "patKicksAtt": "0",
+       "patRushesMade": "0",
+       "patRushesAtt": "0",
+       "patPassesMade": "0",
+       "patPassesAtt": "1",
+       "patDxp": "0"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "0",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "FumblePlay": {
+       "number": "1",
+       "lost": "1"
+      }
+     }
+    },
+    {
+     "name": "Stephenson,Dylan",
+     "position": "0",
+     "stats": {
+      "uniform": "2",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "LB"
+     }
+    },
+    {
+     "name": "Williams,CJ",
+     "position": "WR",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "6",
+       "yards": "61",
+       "touchdowns": "1",
+       "longestReception": "24"
+      },
+      "ScoringPlay": {
+       "touchdowns": "1",
+       "fieldgoals": "0",
+       "safeties": "0",
+       "patReceptions": "0",
+       "rouge": "0"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "0",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Green,Jay",
+     "position": "CB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "4",
+       "tacklesAssistedForLoss": "1",
+       "tackleForLossYards": "1",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "5",
+       "totalTacklesForLoss": "0.5",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Davis Jr.,Chris",
+     "position": "0",
+     "stats": {
+      "KickReturnPlay": {
+       "number": "1",
+       "yards": "16",
+       "touchdowns": "0",
+       "longestKickReturn": "16"
+      }
+     }
+    },
+    {
+     "name": "Wright,Collin",
+     "position": "CB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "3",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "3",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Nicholson,Brandon",
+     "position": "CB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "3",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "3",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Washington,Jordan",
+     "position": "0",
+     "stats": {
+      "uniform": "10",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "DB"
+     }
+    },
+    {
+     "name": "Farrell,Bryce",
+     "position": "WR",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "1",
+       "yards": "19",
+       "touchdowns": "0",
+       "longestReception": "19"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Tafiti,Tevarua",
+     "position": "LB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "3",
+       "tacklesUnassistedForLoss": "1",
+       "tacklesAssisted": "2",
+       "tacklesAssistedForLoss": "1",
+       "tackleForLossYards": "3",
+       "sacks": "0.5",
+       "sacksAssisted": "1",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "1",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "2",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "5",
+       "totalTacklesForLoss": "1.5",
+       "totalSacks": "0.5"
+      }
+     }
+    },
+    {
+     "name": "Kenney,Emmet",
+     "position": "0",
+     "stats": {
+      "KickoffPlay": {
+       "number": "2",
+       "yards": "124",
+       "outofBounds": "0",
+       "touchbacks": "1"
+      },
+      "FieldGoalPlay": {
+       "made": "1",
+       "attempts": "2",
+       "longestFieldGoal": "38",
+       "blocked": "0"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "0",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "ScoringPlay": {
+       "touchdowns": "0",
+       "fieldgoals": "1",
+       "safeties": "0",
+       "patReceptions": "0",
+       "rouge": "0"
+      }
+     }
+    },
+    {
+     "name": "Thorpe,Liam",
+     "position": "0",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "0",
+       "yards": "0",
+       "touchdowns": "0",
+       "longestReception": "0"
+      }
+     }
+    },
+    {
+     "name": "Libman,Myles",
+     "position": "0",
+     "stats": {
+      "uniform": "18",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "WR",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Ford,Micah",
+     "position": "RB",
+     "stats": {
+      "RushPlay": {
+       "attempts": "17",
+       "yards": "68",
+       "gain": "68",
+       "loss": "0",
+       "touchdowns": "0",
+       "longestRush": "8",
+       "average": "4.0"
+      },
+      "ReceptionPlay": {
+       "number": "2",
+       "yards": "35",
+       "touchdowns": "0",
+       "longestReception": "19"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "0",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "FumblePlay": {
+       "number": "1",
+       "lost": "0"
+      }
+     }
+    },
+    {
+     "name": "Edwards,Scotty",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "3",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "3",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Ojarikre,Che",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Barth,Hunter",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "1",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "FumblePlay": {
+       "number": "0",
+       "lost": "0"
+      }
+     }
+    },
+    {
+     "name": "McAllister III,Lonnie",
+     "position": "0",
+     "stats": {
+      "uniform": "24",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "CB"
+     }
+    },
+    {
+     "name": "Brown,Marcus",
+     "position": "0",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "1",
+       "yards": "7",
+       "touchdowns": "0",
+       "longestReception": "7"
+      }
+     }
+    },
+    {
+     "name": "Irvin,Sedrick",
+     "position": "0",
+     "stats": {
+      "RushPlay": {
+       "attempts": "4",
+       "yards": "9",
+       "gain": "9",
+       "loss": "0",
+       "touchdowns": "0",
+       "longestRush": "5",
+       "average": "2.2"
+      }
+     }
+    },
+    {
+     "name": "Neely III,Sam",
+     "position": "0",
+     "stats": {
+      "uniform": "28",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "DB"
+     }
+    },
+    {
+     "name": "Davis,Darrius",
+     "position": "S",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "3",
+       "tacklesUnassistedForLoss": "1",
+       "tacklesAssisted": "1",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "3",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "4",
+       "totalTacklesForLoss": "1.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Dubre,Ese",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "1",
+       "tacklesAssistedForLoss": "1",
+       "tackleForLossYards": "1",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "1",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.5",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Leigber,Mitch",
+     "position": "S",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "2",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "2",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Tabb,Cole",
+     "position": "0",
+     "stats": {
+      "RushPlay": {
+       "attempts": "4",
+       "yards": "32",
+       "gain": "32",
+       "loss": "0",
+       "touchdowns": "1",
+       "longestRush": "25",
+       "average": "8.0"
+      },
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      },
+      "ScoringPlay": {
+       "touchdowns": "1",
+       "fieldgoals": "0",
+       "safeties": "0",
+       "patReceptions": "0",
+       "rouge": "0"
+      }
+     }
+    },
+    {
+     "name": "Hampton,Champ",
+     "position": "0",
+     "stats": {
+      "RushPlay": {
+       "attempts": "1",
+       "yards": "0",
+       "gain": "0",
+       "loss": "0",
+       "touchdowns": "0",
+       "longestRush": "0",
+       "average": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Rose,Matt",
+     "position": "LB",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "5",
+       "tacklesUnassistedForLoss": "2",
+       "tacklesAssisted": "3",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "16",
+       "sacks": "1",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "1",
+       "sackYardsForLoss": "15",
+       "passBreakups": "0",
+       "fumblesForces": "1",
+       "quarterbackHurries": "2",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "8",
+       "totalTacklesForLoss": "2.0",
+       "totalSacks": "1.0"
+      }
+     }
+    },
+    {
+     "name": "Flintoft,Aidan",
+     "position": "0",
+     "stats": {
+      "PuntPlay": {
+       "number": "5",
+       "yards": "215",
+       "longestPunt": "54",
+       "blocked": "0",
+       "touchBacks": "0",
+       "fairCatches": "1",
+       "plus50": "1",
+       "inside20": "3",
+       "average": "43"
+      }
+     }
+    },
+    {
+     "name": "Johnson,Zach",
+     "position": "0",
+     "stats": {
+      "uniform": "38",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "LB"
+     }
+    },
+    {
+     "name": "Eckhardt,Charlie",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "2",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "1",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "2",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Pulsipher,Anson",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Murray,Jacobi",
+     "position": "0",
+     "stats": {
+      "uniform": "42",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "DL"
+     }
+    },
+    {
+     "name": "Cooper,Ernest",
+     "position": "LB",
+     "stats": {
+      "uniform": "44",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "0",
+      "defensivePosition": "LB"
+     }
+    },
+    {
+     "name": "Staples,Omar",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "2",
+       "tacklesAssistedForLoss": "1",
+       "tackleForLossYards": "1",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "3",
+       "totalTacklesForLoss": "0.5",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Brown,Ziron",
+     "position": "0",
+     "stats": {
+      "uniform": "51",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Mattingly,Sam",
+     "position": "0",
+     "stats": {
+      "uniform": "51",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "LB"
+     }
+    },
+    {
+     "name": "Asiain,Joe",
+     "position": "0",
+     "stats": {
+      "uniform": "55",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "DL"
+     }
+    },
+    {
+     "name": "McGee,Miles",
+     "position": "0",
+     "stats": {
+      "uniform": "56",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "LB"
+     }
+    },
+    {
+     "name": "Gunter,Hayden",
+     "position": "0",
+     "stats": {
+      "uniform": "56",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "House,Kahlil",
+     "position": "OL",
+     "stats": {
+      "uniform": "58",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Hoitink,Charlie",
+     "position": "0",
+     "stats": {
+      "uniform": "59",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Williams,Josh",
+     "position": "OL",
+     "stats": {
+      "uniform": "62",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Caplan,Carson",
+     "position": "0",
+     "stats": {
+      "uniform": "63",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Prongos,Niki",
+     "position": "OL",
+     "stats": {
+      "uniform": "66",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Yamauchi,Zak",
+     "position": "0",
+     "stats": {
+      "uniform": "68",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Ugorji,Emeka",
+     "position": "OL",
+     "stats": {
+      "uniform": "71",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Symonds,Charlie",
+     "position": "0",
+     "stats": {
+      "uniform": "73",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Anderson,Fisher",
+     "position": "OL",
+     "stats": {
+      "uniform": "74",
+      "gamePlayed": "1",
+      "gameStarted": "1",
+      "offensivePosition": "OL",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Marceau-Olayinka,Braden",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "2",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "1",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "3",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Doyle,Brendan",
+     "position": "0",
+     "stats": {
+      "uniform": "80",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "TE",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Holt,Chico",
+     "position": "0",
+     "stats": {
+      "uniform": "84",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "TE",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Roush,Sam",
+     "position": "TE",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "6",
+       "yards": "49",
+       "touchdowns": "0",
+       "longestReception": "12"
+      }
+     }
+    },
+    {
+     "name": "Black,Aiden",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "1",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Blackburn,Benji",
+     "position": "0",
+     "stats": {
+      "ReceptionPlay": {
+       "number": "1",
+       "yards": "11",
+       "touchdowns": "0",
+       "longestReception": "11"
+      }
+     }
+    },
+    {
+     "name": "Waiss,Griffin",
+     "position": "0",
+     "stats": {
+      "uniform": "89",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "TE",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Patterson,Clay",
+     "position": "DL",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "3",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "3",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Warford,Peyton",
+     "position": "0",
+     "stats": {
+      "uniform": "93",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "0"
+     }
+    },
+    {
+     "name": "Franklin,Anthony",
+     "position": "DL",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "2",
+       "tacklesAssistedForLoss": "1",
+       "tackleForLossYards": "1",
+       "sacks": "0.5",
+       "sacksAssisted": "1",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "1",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "2",
+       "totalTacklesForLoss": "0.5",
+       "totalSacks": "0.5"
+      }
+     }
+    },
+    {
+     "name": "Bachhuber,Connor",
+     "position": "0",
+     "stats": {
+      "uniform": "96",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "DL"
+     }
+    },
+    {
+     "name": "Rowell,Zach",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "0",
+       "tacklesAssistedForLoss": "0",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "1",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "0",
+       "totalTacklesForLoss": "0.0",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "Buckey,Zach",
+     "position": "0",
+     "stats": {
+      "DefensePlay": {
+       "tacklesUnassisted": "0",
+       "tacklesUnassistedForLoss": "0",
+       "tacklesAssisted": "1",
+       "tacklesAssistedForLoss": "1",
+       "tackleForLossYards": "0",
+       "sacks": "0",
+       "sacksAssisted": "0",
+       "sacksUnassisted": "0",
+       "sackYardsForLoss": "0",
+       "passBreakups": "0",
+       "fumblesForces": "0",
+       "quarterbackHurries": "0",
+       "blockedKicks": "0",
+       "fumblesRecovered": "0",
+       "fumbleReturnYards": "0",
+       "passesIntercepted": "0",
+       "interceptionYards": "0",
+       "safety": "0",
+       "totalTackles": "1",
+       "totalTacklesForLoss": "0.5",
+       "totalSacks": "0.0"
+      }
+     }
+    },
+    {
+     "name": "TEAM",
+     "position": "0",
+     "stats": {
+      "uniform": "TM",
+      "gamePlayed": "1",
+      "gameStarted": "0",
+      "offensivePosition": "0",
+      "defensivePosition": "0"
+     }
+    }
+   ]
+  }
+ ],
+ "game": {
+  "id": 26011,
+  "date": "2025-11-08",
+  "opponent": "Stanford",
+  "at_vs": "vs",
+  "result": "W",
+  "team_score": "20",
+  "opponent_score": "15"
+ }
+}

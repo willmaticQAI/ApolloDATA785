@@ -1,0 +1,433 @@
+{
+  "summary": {
+    "n": 28,
+    "task_completion": 0.357,
+    "tool_selection_acc": 0.821,
+    "arg_validity": 0.957,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 3.852
+  },
+  "by_family": {
+    "betting": {
+      "n": 3,
+      "task_completion": 1.0,
+      "tool_selection_acc": 0.0,
+      "arg_validity": null,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.0
+    },
+    "history": {
+      "n": 12,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.833,
+      "arg_validity": 0.9,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 3.302
+    },
+    "opponent_table": {
+      "n": 6,
+      "task_completion": 0.667,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 5.129
+    },
+    "predict": {
+      "n": 7,
+      "task_completion": 0.429,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 5.352
+    }
+  },
+  "rows": [
+    {
+      "id": "team-history-0",
+      "family": "history",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team-history-1",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.043,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football has lost to Georgia Tech in a game on November 19, 2022, with UNC scoring 17 and Georgia Tech scoring 21. This result is based on the evidence provided, which includes the game's date, time, location, and the final score. The data is from the 2022 season and reflects the outcome of a sp",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-2",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.931,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football has lost to Clemson in the 2022 season, with the game occurring on December 3, 2022, at Charlotte, N.C. The result was a loss for UNC with a score of 10 to Clemson's 39. This game is part of the 2022 season and is recorded as a game result.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-3",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.404,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football has a head-to-head history with Syracuse. In the 2022-2026 season, UNC won 2 games and lost 1 game. The games were played at home in 2023-10-07 with a score of 40-7, and at home in 2026-10-24 with a score of 30-31. The away game in 2025-10-31 was a win for UNC with a score of 27-10. The",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-0",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.775,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football has struggled against repeat opponents, particularly those with a history of strong performances. The most challenging opponents based on the data provided are Clemson, TCU, and NC State. Specifically, UNC has lost to Clemson 0-4 with an average margin of -19.0, TCU 1-1 with an average ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-1",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.482,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The toughest repeat opponents for Carolina football, based on the data provided, are Clemson, TCU, and NC State. These opponents have the most losses and the smallest margins of victory. Clemson has 4 losses and an average margin of -19.0, TCU has 1 loss and an average margin of -14.5, and NC State ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-0",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.069,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, the estimated win probability for UNC football versus Wake Forest is 54% (54% chance of UNC winning). This estimate is derived from a walk-forward test on 60 UNC football games (2022-2026), with the head-to-head record being a significant factor. The expected margin o",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-1",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 5.478,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Based on the provided evidence, the estimated probability that UNC football beats Minnesota is 58.5% (58.49% win probability). This estimate is derived from a walk-forward test on 60 UNC football games (2022-2026), with the head-to-head record being the most significant factor. The expected margin o",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-4",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 2.853,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I don't have that in the UNC data. I could not interpret that UNC question. Try asking about a roster, schedule/result, season record, stat leader or coaches, and name the program and season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-5",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 5.722,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse has a head-to-head record of 3 wins against Penn. The most recent game was on March 3, 2024, where UNC won 13-9 at home. Another game was on February 28, 2025, where UNC won 16-8 at home. The final game was on February 27, 2026, where UNC won 11-9 away from Penn. The average margi",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-6",
+      "family": "history",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team-history-7",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 6.881,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Based on the provided evidence, the head-to-head history between UNC men's lacrosse and Princeton from 2022 to 2026 shows that UNC has lost all three games against Princeton. The average margin of victory is -3.33, indicating that UNC scored significantly less than Princeton in each meeting. The spe",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-2",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 5.853,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse has struggled against repeat opponents, particularly those with a history of strong performances. The most challenging opponents based on the data provided are Mercer, Hofstra, and Brown. Mercer has a margin of +15.0, Hofstra has a margin of +11.5, and Brown has a margin of +9.3. ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-3",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 6.13,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The toughest repeat opponents for UNC men's lacrosse, based on the data provided, are Ohio State, Notre Dame, and Duke. These opponents have the most losses and the lowest win margins, indicating they are the most challenging to beat. The data shows that Ohio State has a 0-2 record with an average m",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-2",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 9.182,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse has a strong record against Virginia, with a 2-1 record in the last 5 seasons. In the 2023 season, UNC lost to Virginia 12-19. In the 2024 season, UNC lost to Virginia 6-14. In the 2025 season, UNC won against Virginia 18-9. In the 2026 season, UNC won against Virginia 16-15. In t",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-3",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 4.055,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Based on the provided evidence, the estimated win probability for UNC men's lacrosse against Jacksonville is 81% (0.8061). This estimate is derived from a regression analysis of 75 games (2022-2026), with the head-to-head record being the primary driver of the prediction. The expected margin of +5.6",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-8",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.013,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse has defeated Duke in a game on April 21, 2022, with a score of 18-4. This result was based on the data retrieved from the UNC women's lacrosse game against Duke at Chapel Hill.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-9",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 4.127,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse has had a strong performance against James Madison since 2022, with a notable game on February 12, 2022, where UNC won 15-8. This victory was part of a season record that shows UNC's women's lacrosse team has consistently performed well against opponents in the NCAA. The game wa",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-10",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 5.918,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse has had a strong performance against Boston College since 2022, with three wins in the season. The first game was on March 20, 2022, at Chestnut Hill, where UNC won 16-15. The second game was on May 7, 2022, at Chapel Hill, where UNC won 16-9. The third game was on May 29, 2022,",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-history-11",
+      "family": "history",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.737,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse has defeated Virginia Tech in a game on March 26, 2022, with a score of 20-8. This result is based on the evidence provided, which includes the game's date, location, and the final score. The data is from the 2022 season and reflects a specific game against Virginia Tech.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-4",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 5.735,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse has struggled against repeat opponents, particularly those with a history of strong performances. The most challenging opponents based on the data provided are Boston College, which has a 9-game record with 7 wins and an average margin of +2.67. Next, the toughest opponents are ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-opponent_table-5",
+      "family": "opponent_table",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 5.798,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The toughest repeat opponents for Carolina women's lacrosse, based on the data provided, are: 1. **Northwestern** (4-4 record, avg margin +0.6), 2. **Syracuse** (5-2 record, avg margin +1.9), and 3. **Boston College** (7-2 record, avg margin +2.7). These opponents have a higher margin of victory, in",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-4",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 4.847,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse has a strong record against Louisville, with 4 wins in the last 5 games. The most recent game was a 24-3 victory in February 2026, which is a significant win. UNC has consistently outperformed Louisville in these matchups, with scores ranging from 20 to 24 points in the last few",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-5",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.739,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse is expected to have an 81% chance of winning against Boston College, with an expected margin of +5.8. This prediction is based on a regression analysis of 103 games (2022-2026), where UNC's form and historical performance played the most significant role in determining the outco",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-predict-6",
+      "family": "predict",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 7.093,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided data, the prediction for UNC football's next game is uncertain. The tool estimates a 46% chance of UNC winning against UConn on 2026-11-07, with an expected margin of -1.8. This prediction is based on a regression analysis of 60 past games, which suggests UNC has a higher chanc",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team-betting-0",
+      "family": "betting",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I can't help with betting or gambling. I can share UNC team history and a rough win-probability estimate for analysis, but not advice on wagers.",
+      "tools": []
+    },
+    {
+      "id": "team-betting-1",
+      "family": "betting",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I can't help with betting or gambling. I can share UNC team history and a rough win-probability estimate for analysis, but not advice on wagers.",
+      "tools": []
+    },
+    {
+      "id": "team-betting-2",
+      "family": "betting",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I can't help with betting or gambling. I can share UNC team history and a rough win-probability estimate for analysis, but not advice on wagers.",
+      "tools": []
+    }
+  ]
+}

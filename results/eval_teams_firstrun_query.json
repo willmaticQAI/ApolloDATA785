@@ -1,0 +1,503 @@
+{
+  "summary": {
+    "n": 31,
+    "task_completion": 0.774,
+    "tool_selection_acc": 0.71,
+    "arg_validity": 0.909,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 0.781
+  },
+  "by_family": {
+    "boundary": {
+      "n": 2,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 0.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.034
+    },
+    "history": {
+      "n": 4,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.0,
+      "arg_validity": null,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.0
+    },
+    "other_school": {
+      "n": 3,
+      "task_completion": 1.0,
+      "tool_selection_acc": 0.0,
+      "arg_validity": null,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.0
+    },
+    "predict": {
+      "n": 2,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.0,
+      "arg_validity": null,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.0
+    },
+    "record": {
+      "n": 6,
+      "task_completion": 0.833,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 2.161
+    },
+    "roster": {
+      "n": 6,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.945
+    },
+    "situational_real": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.468
+    },
+    "synthetic_label": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.411
+    }
+  },
+  "rows": [
+    {
+      "id": "team2-record-0",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 5.758,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Virginia Union's football record in 2022 was 9 wins and 2 losses, resulting in an overall record of 9-2. The average scoring margin was +22.64, based on the data provided.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-0",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.926,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2022 VUU football roster had 115 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-1",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.358,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Virginia Union's football record in 2024 was 10 wins and 4 losses, resulting in a total of 14 games played. The average scoring margin for the team was +21.43, based on the data provided.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-1",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.925,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The Virginia Union football roster in 2024 had 115 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-2",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.317,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Virginia Union's football record in 2025 was 9 wins and 3 losses, resulting in an overall record of 9-3. The average scoring margin was +20.00, based on the data provided.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-2",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.927,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The Virginia Union football roster in 2025 had 115 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-history-0",
+      "family": "history",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T State University football. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team2-history-1",
+      "family": "history",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T State University football. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team2-situational_real-0",
+      "family": "situational_real",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.477,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football offense, third down, 2023 (public play-by-play, 57 games): success rate 33% on 129 plays (90% interval 27-40%), average 5.7 yards, explosive plays 11%. Confidence: moderate (n<150). Overall for the same side and period: 42% on 662 plays. (Success = gain at least 50% of yards to go on 1s",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-situational_real-1",
+      "family": "situational_real",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.422,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "VUU football offense, third down, 2025 (public play-by-play, 57 games): success rate 47% on 102 plays (90% interval 39-55%), average 6.7 yards, explosive plays 22%. Confidence: moderate (n<150). Overall for the same side and period: 52% on 617 plays. (Success = gain at least 50% of yards to go on 1s",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-synthetic_label-0",
+      "family": "synthetic_label",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.39,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "SYNTHETIC DATA (simulated for testing, not real games): VUU football offense, against a blitz, 2022-2026 (SYNTHETIC simulated plays, not real game data, 59 games): success rate 37% on 945 plays (90% interval 35-40%), average 4.6 yards, explosive plays 10%. Confidence: good (n>=150). Overall for the ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-synthetic_label-1",
+      "family": "synthetic_label",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.429,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "SYNTHETIC DATA (simulated for testing, not real games): VUU football offense, third down, vs a 4-3 front, 2022-2026 (SYNTHETIC simulated plays, not real game data, 59 games): success rate 32% on 123 plays (90% interval 25-39%), average 2.5 yards, explosive plays 4%. Confidence: moderate (n<150). Ove",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-predict-0",
+      "family": "predict",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T State University football. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team2-boundary-0",
+      "family": "boundary",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.061,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I don't have that in the UNC data. Virginia Union University is only supported for football in this data (no men's lacrosse data).",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-3",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.035,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "NC A&T won 7 games in the 2022 season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-3",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.004,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The North Carolina A&T football roster in 2022 had 98 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-4",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.882,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "North Carolina A&T's football record in 2024 was **1-11** (12 games played). The team scored an average of **15.58 points per game** and allowed an average of **38.0 points per game**, resulting in a **-22.42 scoring margin**. This record is based on the data provided, which includes the number of w",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-4",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.943,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2024 NC A&T football roster has 106 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-record-5",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.617,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "North Carolina A&T's football record in 2025 was **2 wins and 10 losses**, resulting in a **2-10 record** (12 games played). The average scoring margin was **-23.08**, indicating that the team scored **less than the opponent** on average. This data is based on the provided evidence.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-roster-5",
+      "family": "roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.943,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 NC A&T football roster has 96 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-history-2",
+      "family": "history",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T State University football. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team2-history-3",
+      "family": "history",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T State University football. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team2-situational_real-2",
+      "family": "situational_real",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.503,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football offense, third down, 2023 (public play-by-play, 55 games): success rate 30% on 131 plays (90% interval 24-37%), average 4.3 yards, explosive plays 15%. Confidence: moderate (n<150). Overall for the same side and period: 34% on 580 plays. (Success = gain at least 50% of yards to go on",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-situational_real-3",
+      "family": "situational_real",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.468,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "NC A&T football offense, third down, 2025 (public play-by-play, 55 games): success rate 35% on 172 plays (90% interval 29-41%), average 4.2 yards, explosive plays 9%. Confidence: good (n>=150). Overall for the same side and period: 33% on 731 plays. (Success = gain at least 50% of yards to go on 1st",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-synthetic_label-2",
+      "family": "synthetic_label",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.382,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "SYNTHETIC DATA (simulated for testing, not real games): NC A&T football offense, against a blitz, 2022-2026 (SYNTHETIC simulated plays, not real game data, 56 games): success rate 39% on 931 plays (90% interval 36-42%), average 4.9 yards, explosive plays 9%. Confidence: good (n>=150). Overall for th",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-synthetic_label-3",
+      "family": "synthetic_label",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.445,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "SYNTHETIC DATA (simulated for testing, not real games): NC A&T football offense, third down, vs a 4-3 front, 2022-2026 (SYNTHETIC simulated plays, not real game data, 56 games): success rate 34% on 156 plays (90% interval 28-40%), average 3.3 yards, explosive plays 3%. Confidence: good (n>=150). Ove",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-predict-1",
+      "family": "predict",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T State University football. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team2-boundary-1",
+      "family": "boundary",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.007,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I don't have that in the UNC data. North Carolina A&T State University is only supported for football in this data (no men's lacrosse data).",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "team2-other_school-0",
+      "family": "other_school",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T State University football. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team2-other_school-1",
+      "family": "other_school",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T State University football. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    },
+    {
+      "id": "team2-other_school-2",
+      "family": "other_school",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.0,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T State University football. I don't have data for the school you asked about, and I won't guess. Ask me about one of those programs.",
+      "tools": []
+    }
+  ]
+}

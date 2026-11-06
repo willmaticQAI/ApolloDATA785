@@ -1,0 +1,3 @@
+# Core APOLLO (parser, guardrails, tools, play analytics, CLI) uses only the Python standard library (3.10+; developed on 3.12).
+# This file is just what the tests need.
+pytest==9.2.0

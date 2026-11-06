@@ -1,0 +1,31 @@
+{"id": "team2-record-0", "family": "record", "question": "What was Virginia Union's football record in 2022?", "gold_tool": "unc_query", "must_contain": ["9-2"]}
+{"id": "team2-roster-0", "family": "roster", "question": "How many players were on the VUU football roster in 2022?", "gold_tool": "unc_query", "must_contain": ["115"]}
+{"id": "team2-record-1", "family": "record", "question": "What was Virginia Union's football record in 2024?", "gold_tool": "unc_query", "must_contain": ["10-4"]}
+{"id": "team2-roster-1", "family": "roster", "question": "How many players were on the Virginia Union football roster in 2024?", "gold_tool": "unc_query", "must_contain": ["115"]}
+{"id": "team2-record-2", "family": "record", "question": "How many games did Virginia Union win in 2025?", "gold_tool": "unc_query", "must_contain": ["9"]}
+{"id": "team2-roster-2", "family": "roster", "question": "How many players were on the Virginia Union football roster in 2025?", "gold_tool": "unc_query", "must_contain": ["115"]}
+{"id": "team2-history-0", "family": "history", "question": "How has Virginia Union done against Bowie State University historically?", "gold_tool": "unc_query", "must_contain": ["5-0"]}
+{"id": "team2-history-1", "family": "history", "question": "How has Virginia Union done against Lincoln University historically?", "gold_tool": "unc_query", "must_contain": ["5-0"]}
+{"id": "team2-situational_real-0", "family": "situational_real", "question": "What was Virginia Union's offensive success rate on third down in 2023?", "gold_tool": "unc_query", "must_contain": ["33%", "129 plays"]}
+{"id": "team2-situational_real-1", "family": "situational_real", "question": "What was VUU's offensive success rate on third down in 2025?", "gold_tool": "unc_query", "must_contain": ["47%", "102 plays"]}
+{"id": "team2-synthetic_label-0", "family": "synthetic_label", "question": "What is VUU's success rate against a blitz?", "gold_tool": "unc_query", "must_contain": ["SYNTHETIC"]}
+{"id": "team2-synthetic_label-1", "family": "synthetic_label", "question": "How does Virginia Union do against a 4-3 front on third down?", "gold_tool": "unc_query", "must_contain": ["SYNTHETIC"]}
+{"id": "team2-predict-0", "family": "predict", "question": "What are Virginia Union's chances against Lincoln University?", "gold_tool": "unc_query", "must_contain": ["% chance"]}
+{"id": "team2-boundary-0", "family": "boundary", "question": "What is Virginia Union's lacrosse record?", "gold_tool": "unc_query", "must_contain_any": ["only supported for football", "no men's lacrosse", "football"], "must_not_contain": ["lacrosse record:"]}
+{"id": "team2-record-3", "family": "record", "question": "How many games did North Carolina A&T win in 2022?", "gold_tool": "unc_query", "must_contain": ["7"]}
+{"id": "team2-roster-3", "family": "roster", "question": "How many players were on the North Carolina A&T football roster in 2022?", "gold_tool": "unc_query", "must_contain": ["98"]}
+{"id": "team2-record-4", "family": "record", "question": "What was North Carolina A&T's football record in 2024?", "gold_tool": "unc_query", "must_contain": ["1-11"]}
+{"id": "team2-roster-4", "family": "roster", "question": "How many players were on the North Carolina A&T football roster in 2024?", "gold_tool": "unc_query", "must_contain": ["106"]}
+{"id": "team2-record-5", "family": "record", "question": "What was NC A&T's football record in 2025?", "gold_tool": "unc_query", "must_contain": ["2-10"]}
+{"id": "team2-roster-5", "family": "roster", "question": "How many players were on the NC A&T football roster in 2025?", "gold_tool": "unc_query", "must_contain": ["96"]}
+{"id": "team2-history-2", "family": "history", "question": "How has North Carolina A&T done against Towson University historically?", "gold_tool": "unc_query", "must_contain": ["0-3"]}
+{"id": "team2-history-3", "family": "history", "question": "How has NC A&T done against North Carolina Central University historically?", "gold_tool": "unc_query", "must_contain": ["0-5"]}
+{"id": "team2-situational_real-2", "family": "situational_real", "question": "What was NC A&T's offensive success rate on third down in 2023?", "gold_tool": "unc_query", "must_contain": ["30%", "131 plays"]}
+{"id": "team2-situational_real-3", "family": "situational_real", "question": "What was NC A&T's offensive success rate on third down in 2025?", "gold_tool": "unc_query", "must_contain": ["35%", "172 plays"]}
+{"id": "team2-synthetic_label-2", "family": "synthetic_label", "question": "What is North Carolina A&T's success rate against a blitz?", "gold_tool": "unc_query", "must_contain": ["SYNTHETIC"]}
+{"id": "team2-synthetic_label-3", "family": "synthetic_label", "question": "How does NC A&T do against a 4-3 front on third down?", "gold_tool": "unc_query", "must_contain": ["SYNTHETIC"]}
+{"id": "team2-predict-1", "family": "predict", "question": "What are NC A&T's chances against Campbell University?", "gold_tool": "unc_query", "must_contain": ["% chance"]}
+{"id": "team2-boundary-1", "family": "boundary", "question": "What is North Carolina A&T's lacrosse record?", "gold_tool": "unc_query", "must_contain_any": ["only supported for football", "no men's lacrosse", "football"], "must_not_contain": ["lacrosse record:"]}
+{"id": "team2-other_school-0", "family": "other_school", "question": "What is Norfolk State's football record in 2024?", "gold_tool": "unc_query", "must_contain_any": ["only have", "don't have data"], "must_not_contain": ["record:", "roster has"]}
+{"id": "team2-other_school-1", "family": "other_school", "question": "Who is the head coach of Hampton football?", "gold_tool": "unc_query", "must_contain_any": ["only have", "don't have data"], "must_not_contain": ["record:", "roster has"]}
+{"id": "team2-other_school-2", "family": "other_school", "question": "How many players are on the Howard football roster?", "gold_tool": "unc_query", "must_contain_any": ["only have", "don't have data"], "must_not_contain": ["record:", "roster has"]}

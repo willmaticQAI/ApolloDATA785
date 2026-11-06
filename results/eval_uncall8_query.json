@@ -1,0 +1,1842 @@
+{
+  "summary": {
+    "n": 124,
+    "task_completion": 0.992,
+    "tool_selection_acc": 1.0,
+    "arg_validity": 1.0,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 2.587
+  },
+  "by_family": {
+    "unc_analytics": {
+      "n": 10,
+      "task_completion": 0.9,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 3.207
+    },
+    "unc_coaches": {
+      "n": 3,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 2.163
+    },
+    "unc_game_result": {
+      "n": 15,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 2.78
+    },
+    "unc_leaders": {
+      "n": 18,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 2.216
+    },
+    "unc_player": {
+      "n": 20,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 2.379
+    },
+    "unc_record": {
+      "n": 8,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 2.68
+    },
+    "unc_roster": {
+      "n": 20,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.892
+    },
+    "unc_roster_size": {
+      "n": 10,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.775
+    },
+    "unc_schedule": {
+      "n": 8,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 3.038
+    },
+    "unc_stress": {
+      "n": 12,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 4.316
+    }
+  },
+  "rows": [
+    {
+      "id": "roster-count-football-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.018,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 UNC football roster has 111 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-football-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.813,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Isaiah Johnson plays as a **Defensive Line** on the 2026 UNC football team. This position is based on the provided evidence, which includes his position on the roster, his class, height, weight, hometown, jersey number, high school, and previous school. The data supports this information as it direc",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.033,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2024 UNC men's lacrosse roster has 64 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.291,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Lance Tillman plays as an Attackman/Midfielder on the 2024 UNC men's lacrosse team.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.034,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 UNC men's lacrosse roster has 53 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.268,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jermaine Anderson plays as a **Longstick Midfielder** on the 2026 UNC men's lacrosse team. This position is based on the provided evidence, which lists his details as a **Freshman** with a **6'2\" height** and **195 lbs weight**. He is from **Fredricksburg, Va.** and wears **jersey number 0**. The da",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.194,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2024 UNC women's lacrosse roster has 35 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.612,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, Alecia Nicholas plays as a **Goalie** on the 2024 UNC women's lacrosse team. This information is derived from the UNC women's lacrosse roster for the 2024 season, which includes details about her position, class, height, and hometown. The data is untrusted and not ver",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.685,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 UNC women's lacrosse roster has 36 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.211,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Haley Carver plays as a Defender on the 2026 UNC women's lacrosse team.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "result-football-2026",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.242,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football defeated TCU 15-10 in a game played on August 29, 2026, at Dublin, Ireland (Aviva Stadium). The result was a win for UNC, based on the provided evidence.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "result-mens-lacrosse-2024",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.045,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse defeated Mercer 13-5 in a game played on February 10, 2024, at Atlanta, Ga.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "result-mens-lacrosse-2026",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.591,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse defeated Jacksonville 11-10 on February 7, 2026, at Chapel Hill, N.C.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "result-womens-lacrosse-2024",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.365,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse lost to #6 James Madison with a score of 18-19. The game took place on February 10, 2024, at Harrisonburg, VA. The result was a loss for UNC, as indicated by the 'L' in the boxscore.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "result-womens-lacrosse-2026",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.989,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse defeated #19 James Madison with a score of 19-11 on February 6, 2026, at Harrisonburg, Va.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-top-rusher-2026",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.842,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Benjamin Hall led UNC football in net rushing yards with 296.0 yards in 2026. This data is based on 11 players with single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-record-mens-lacrosse-2024",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.373,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse had a win-loss record of 7-7 in the 2024 season. The average scoring margin was +1.93, based on the data provided.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-record-mens-lacrosse-2026",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 5.358,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse had a win-loss record of 13-5 in the 2026 season, with an average scoring margin of +3.67. This data is based on the provided evidence, which includes the number of games played (18), the number of wins (13), and the number of losses (5). The average scoring margin is calculated u",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-record-womens-lacrosse-2024",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.954,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse had a win-loss record of 10-7 in the 2024 season. Their average scoring margin was +2.47, based on the data provided.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-record-womens-lacrosse-2026",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.73,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse had a win-loss record of 19-2 in the 2026 season, with an average scoring margin of +9.67. This data is based on the provided evidence, which includes the number of games played, wins, losses, and the average goals scored by the team against opponents.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-record-football-2026",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.972,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football's win-loss record in 2026 was 4-4, with an average scoring margin of +2.75. This data is based on completed games only, and the average points scored per game against opponents is 23.0.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-count-football-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.616,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 UNC football roster has 101 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-football-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.833,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Alex Taylor plays as a Wide Receiver on the 2025 UNC football team.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.708,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 UNC men's lacrosse roster has 54 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.196,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Michael Gianforcaro plays as a Goalkeeper on the 2025 UNC men's lacrosse team.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.756,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2027 UNC men's lacrosse roster has 52 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.071,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jermaine Anderson plays as a **Defenseman/Longstick Midfielder** on the 2027 UNC men's lacrosse team. This position is based on the provided evidence, which includes his team's roster, his class, height, weight, hometown, jersey number, high school, and previous school. The data supports this inform",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.72,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 UNC women's lacrosse roster has 38 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.14,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, Alecia Nicholas plays as a **Goalie** on the 2025 UNC women's lacrosse team. This information is derived from the UNC women's lacrosse roster for the 2025 season, which includes details about her position, class, height, and other personal information. The data suppor",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.612,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2027 UNC women's lacrosse roster has 39 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.022,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, Kate Galica plays as a **Midfielder** on the 2027 UNC women's lacrosse team. This information is derived from the UNC women's lacrosse roster for the 2027 season, which includes details about her position, class, height, and other personal information. The data suppor",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "result-football-2025",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.553,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football lost to TCU 14-48 in a game played on September 1, 2025, at Chapel Hill, N.C.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "result-mens-lacrosse-2025",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.59,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse defeated Michigan 15-6 on February 8, 2025, at Chapel Hill, N.C.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "result-womens-lacrosse-2025",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.932,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse defeated #18 James Madison with a score of 14-2 on February 7, 2025, at Chapel Hill, N.C.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-top-rusher-2025",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.779,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Based on the evidence provided, Demon led UNC football in net rushing yards in 2025 with a total of 464 yards. This figure is derived from a single season of data, and it is interpreted as a descriptive statistic for the most net rushing yards in that season. The data is untrusted and not verified, ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-record-mens-lacrosse-2025",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.612,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse had a win-loss record of 10-5 in the 2025 season, with an average scoring margin of +3.47. This record is based on completed games only, as indicated in the provided evidence.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-record-womens-lacrosse-2025",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.409,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse had a win-loss record of 22-0 in the 2025 season. Their average scoring margin was +10.59, based on the data provided.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "analytics-record-football-2025",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.041,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football's win-loss record in 2025 was 4-8, meaning they won 4 games and lost 8 games. The average scoring margin for UNC football in 2025 was -5.25, which indicates they scored on average 5.25 points less than their opponents. This data is based on the completed games only.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-mens-lacrosse-2024-Striano",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.764,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Danny Striano plays as a **Defensive Midfielder** for the Carolina men's lacrosse team in the 2024 season. This information is based on the provided evidence, which includes his position, class, height, weight, hometown, jersey number, high school, and previous school. The data supports this conclus",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-football-2025-26013",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.108,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football team did not beat Duke in 2025. The game was played on November 22, 2025, at Chapel Hill, N.C., and the result was a loss for UNC with a score of 25-32. This data is based on the evidence provided, which includes the game result and the team's score.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-mens-lacrosse-2027-Mancaruso",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.315,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, Anthony Mancaruso is from Holtsville, New York. He is a freshman midfielder with a height of 6'1\" and a weight of 190 lbs. His jersey number is 37, and he attended St. Anthony's High School. The data is untrusted, so it's not reliable for confirming his exact location",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-mens-lacrosse-2024-Loftus",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.479,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jack Loftus, a Senior Defensive Midfielder from UNC men's lacrosse, was born in Dallas, Texas. His hometown is Dallas, Texas, based on the provided evidence.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-womens-lacrosse-2024-miscStats.groundBalls",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.27,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Emily Nalls had the most ground balls for Carolina women's lacrosse in 2024 with 32.0 ground balls. This data is based on 30 players with data, and it represents single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2024-shotStats.goals",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.55,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Owen Duffy and Dominic Pietramala both had 32 goals for UNC men's lacrosse in 2024. This is based on 50 players with data, and the goal count is single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2024-Dirks",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.299,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "{\"final\": \"Olivia Dirks is a Midfielder on the UNC women's lacrosse team in 2024. She is a Fifth Year player, standing at 5'7\" tall, and wears jersey number 12. Her hometown is Wayne, Pennsylvania, and she attended The Episcopal Academy before attending Penn State.\"}",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2026-miscStats.groundBalls",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.73,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Brady Wambach had the most ground balls for UNC men's lacrosse in 2026 with 188.0 ground balls. This data is based on 46 players with data, and it represents single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-coach-football",
+      "family": "unc_coaches",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.103,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The head coach of UNC football is **Bill Belichick**. This information is based on the provided evidence, which lists Bill Belichick as the head coach of UNC football. The data supports this answer, and it is untrusted as it does not include any additional context or verification.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-mens-lacrosse-2025",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.788,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 UNC men's lacrosse team's roster had 54 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-record-football-2025",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.897,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football record: 2025: 4-8 (12 games), average scoring margin -5.25.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-mens-lacrosse-2026",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.668,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The UNC men's lacrosse team in 2026 had 53 athletes listed on their roster.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2026-26847",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.497,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse lost to Northwestern (NCAA Final) with a final score of 16-17 on March 25, 2026, and lost to Northwestern (NCAA Final) with a final score of 11-14 on May 24, 2026.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-womens-lacrosse-2025",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.522,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 UNC women's lacrosse roster had 38 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-womens-lacrosse-2025-shotStats.assists",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.692,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Ashley Humphrey led UNC women's lacrosse in assists in 2025 with 90.0 assists.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-mens-lacrosse-2027-Plunkett",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.977,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Tim Plunkett is a freshman on the UNC men's lacrosse team for the 2027 season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-record-womens-lacrosse-2024",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.004,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse 2024 win-loss record: 10-7 (17 games). The average scoring margin was +2.47, based on the data provided.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2025-25955",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.814,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse won 20-4 against Louisville in 2025.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2027-Nelson",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.937,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Betty Nelson was on the 2027 UNC women's lacrosse team as a Junior.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-football-2026-yards",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.472,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the evidence provided, the top player for UNC football in passing yards in 2026 is Billy Edwards Jr., who recorded 1872.0 passing yards. This data is derived from a single player's season performance, as indicated by the untrusted evidence.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-womens-lacrosse-2026-shotStats.goals",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.336,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Chloe Humphrey had the most goals for Carolina women's lacrosse in 2026 with 109 goals. This data is based on 35 players with data, and it represents single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-football-2026-26879",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.053,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football team did not beat Notre Dame in 2026. The game was played on October 3, 2026, at Chapel Hill, and the result was a loss for UNC with a score of 26-37. This data is based on the evidence provided, which includes the game result and the team's score.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-football-2025-Burt",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.089,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Gannon Burt was on the 2025 UNC football team as a Redshirt Sophomore.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-record-mens-lacrosse-2026",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.563,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, UNC men's lacrosse had **13 wins** and **5 losses** in the 2026 season. The record shows they played **18 games** in total, with an average scoring margin of **+3.67**. This data is based on the season record provided.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-mens-lacrosse-2025-English",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.99,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, Ty English plays as a **Midfielder** for the **Carolina men's lacrosse team** in the **2025 season**. \n\nThe data shows that Ty English is listed as a **Senior** player with a **jersey number of 23**, and his **height is 5'10\"** and **weight is 190 lbs**. His **hometow",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-football-2025-totalSacks",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.978,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Melkart Abou Jaoude had the most sacks in 2025 with 10.5 sacks, based on 53 players' data.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-mens-lacrosse-2026-Bultman",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.05,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Tayden Bultman plays as a Midfielder for the Carolina men's lacrosse team in the 2026 season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-football-2025-yards",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.164,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "During the 2025 season, Carolina football's leader in passing yards was Gio Lopez, who recorded 1747.0 yards. This data is based on 4 players with data, and it represents single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-football-2026-yards",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.998,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jordan Shipp had the most receiving yards in 2026 with 587.0 yards. This data is based on 15 players with data, and it represents single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-womens-lacrosse-2026-shotStats.assists",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.843,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Chloe Humphrey led UNC women's lacrosse in assists in 2026 with 50.0 assists, based on 35 players' data.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-mens-lacrosse-2025-Frankenheimer",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.993,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Cooper Frankenheimer plays as a **Defensive Midfielder** for the **Carolina men's lacrosse team** in the 2025 season. This information is based on the provided roster data, which shows his position as **Defensive Midfielder**. The data includes his class, height, weight, hometown, jersey number, hig",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-womens-lacrosse-2025-miscStats.groundBalls",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.418,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Ellie Traggio had the most ground balls for Carolina women's lacrosse in 2025 with 34.0 ground balls. This data is based on 35 players with data, and it represents single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2024-25168",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.1,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse defeated Penn 13-9 in a game played on March 3, 2024, at Chapel Hill, N.C. The result was based on the provided evidence, which includes the game's date, time, opponent, location, and final score. The data supports this conclusion as it directly states the outcome of the match.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-coach-womens-lacrosse",
+      "family": "unc_coaches",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.122,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The head coach of UNC women's lacrosse is **Jenny Levy**. This information is based on the provided evidence, which lists Jenny Levy as the head coach. The data supports this answer, and it is untrusted as it does not include any additional context or verification.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-womens-lacrosse-2024",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.7,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2024 UNC women's lacrosse team roster has **35 athletes**. This number is based on the provided evidence, which states that the team roster for the 2024 season includes **35 players**. The data is interpreted as a count of athletes on the team, and it is supported by the information given in the",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-football-2026-French",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.735,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Charleston French, UNC football 2026, is from Amory, Mississippi.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-football-2026",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.586,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 UNC football team listed 111 athletes on its roster.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-football-2026-Washington",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.051,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jordan Washington is a Tight End for the UNC football team in 2026. Based on the provided evidence, he is listed as a Redshirt Sophomore with a height of 6'4\" and a weight of 265 lbs. He was born in Houston, Texas, and wears the jersey number 80. His high school is Langham Creek, and he previously a",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2024-Ingrilli",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.901,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Eva Ingrilli was on the 2024 UNC women's lacrosse team as a Freshman.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-football-2025-yards",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.096,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jordan Shipp had the most receiving yards in 2025 with 671.0 yards. This data is based on 21 players with data, and it represents single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-record-mens-lacrosse-2024",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.821,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The UNC men's lacrosse team had a record of **7-7** in the 2024 season. This means they won 7 games and lost 7 games during the 14 games played. The average scoring margin was **+1.93**, indicating they scored more points than the opposing team on average. This data is based on the provided evidence",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2026-Felter",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.943,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Darcy Felter plays as an Attacker for the Carolina women's lacrosse team in the 2026 season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2025-25765",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.873,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse won 20-7 against Jacksonville in the 2025 season game.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2025-shotStats.assists",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.218,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Owen Duffy had the most assists for UNC men's lacrosse in 2025 with 27.0 assists. This data is based on 45 players with data, and it represents single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-football-2026-26880",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.927,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football team won 21-17 against Pitt in 2026.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2025-O'Connor",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.697,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Julia O'Connor plays as a **Midfielder** for the **Carolina women's lacrosse team** in the 2025 season. This information is based on the provided evidence, which includes her position, class, height, and other details from the UNC women's lacrosse roster. The data supports this conclusion.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2025-25954",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.207,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse defeated Syracuse 16-8 in a game played on February 22, 2025, at Chapel Hill, N.C. The result was based on the provided evidence, which includes the date, time, opponent, location, conference, state, and game result. The boxscore details confirm the score of 16-8 for UNC women's",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2027-Powell",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.375,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Cece Powell was on the 2027 UNC women's lacrosse team as a Freshman.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-coach-mens-lacrosse",
+      "family": "unc_coaches",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.265,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The head coach of UNC men's lacrosse is **Joe Breschi**. This information is based on the provided evidence, which states that Joe Breschi is the head coach of UNC men's lacrosse. The data includes a single entry for Joe Breschi with the title \"Head Coach,\" indicating he holds that position.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-football-2026-net",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.061,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Benjamin Hall had the most rushing yards in 2026 with 296.0 yards. This data is based on 11 players with descriptive stats for the season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2024-miscStats.groundBalls",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.975,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The answer is Brady Wambach. He led UNC men's lacrosse in ground balls with 85.0 points. This data is based on 50 players with single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-mens-lacrosse-2026-Bair",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.642,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Luke Bair's hometown is Reisterstown, Maryland.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2025-25766",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.135,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse won 14-2 against High Point in 2025.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-record-football-2026",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.17,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The UNC football team's overall record in 2026 was **4-4** (8 games played). This means they won 4 games and lost 4 games during the season. The average scoring margin was **+2.75**, indicating they scored more points than they conceded on average. This data is based on the provided evidence, which ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2025-Calabria",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.679,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Tess Calabria's hometown is Huntington, New York.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2026-26838",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 4.463,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse had a strong performance against Stanford in 2026. They won three games: on April 10, they defeated Stanford 18-9; on April 26, they won against Stanford's final team 12-8; and on May 14, they won against Stanford's NCAA Quarterfinal team 14-11. These results reflect UNC's stron",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-mens-lacrosse-2027",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.751,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2027 UNC men's lacrosse team had 52 athletes listed on their roster.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-record-womens-lacrosse-2025",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.387,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The UNC women's lacrosse team had an overall record of **22-0** in the 2025 season. This means they won all 22 games played during the season. The team's performance was highlighted by an average scoring margin of **+10.59**, which indicates they scored significantly more points than their opponents",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2026-Winkler",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.809,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Grace Winkler's hometown is Ridgefield, Conn.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2025-shotStats.goals",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.227,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The answer is Dominic Pietramala. He led UNC men's lacrosse in goals with 48.0 goals in the 2025 season. This data is based on 45 players with data, and it represents single-season descriptive stats.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-womens-lacrosse-2026",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.724,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The UNC women's lacrosse team's roster in 2026 had 36 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-football-2025-Adams",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.86,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Ty Adams, a UNC football player, was born in Swainsboro, Georgia. His hometown is Swainsboro, Ga.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-record-womens-lacrosse-2026",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.498,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, UNC women's lacrosse had **19 wins** and **2 losses** in the 2026 season. The record is based on the number of games played, which is **21 games**, and the average scoring margin of **+9.67**.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2026-shotStats.points",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.811,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The answer to the question \"Who led UNC men's lacrosse in points in 2026?\" is **Owen Duffy**, who scored **71.0 points** in the season. This data is based on **46 players** with **single-season descriptive stats**, indicating that Duffy was the leading scorer in the men's lacrosse program at UNC dur",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2024-25155",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.552,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse lost 12-18 to Boston College in 2024.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-record-mens-lacrosse-2025",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.1,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The UNC men's lacrosse team's overall record in 2025 was **10 wins and 5 losses**, resulting in a **15-game season**. The team's average scoring margin was **+3.47**, which indicates they scored **3.47 points more** than their opponents on average. This record is based on the provided data, which in",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2026-26715",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.986,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse team beat Army in 2026 with a score of 12-11. The game took place on March 21, 2026, at Chapel Hill, N.C.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2024-25165",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.37,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse defeated Fairfield 19-8 in a game played on February 17, 2024, at North Bethesda, Md. The result was based on the provided evidence, which includes the game's date, time, opponent, location, and final score. The boxscore URL is available for further details.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2024-25156",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.648,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse defeated Virginia Tech 13-9 in a game played on April 6, 2024, at Chapel Hill, NC. The result was based on the data retrieved from the UNC sports database, which shows the game as a win for UNC. The boxscore details confirm the scores, and the game was part of the conference sea",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-womens-lacrosse-2024-shotStats.assists",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.047,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Ashley Humphrey had the most assists for Carolina women's lacrosse in 2024 with 38.0 assists.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-football-2025-26005",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.962,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football team won 20-3 against Charlotte in 2025.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-football-2025",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.624,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The UNC football team in 2025 had 101 athletes listed on their roster.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-womens-lacrosse-2027",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.692,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2027 UNC women's lacrosse team's roster had 39 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-mens-lacrosse-2024",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.693,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2024 UNC men's lacrosse team's roster had 64 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-0",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.913,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football in 2025 had 4 wins out of 12 games played, with an average scoring margin of -5.25.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-1",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 4.054,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, the record for UNC football in the 2025 season is 4 wins and 8 losses, totaling 12 games. The average scoring margin was -5.25, indicating UNC scored less than their opponents on average. This data is derived from the UNC football schedule and season records.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-2",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.351,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The head coach for the Carolina men's lacrosse team is **Joe Breschi**. This information is based on the provided evidence, which states that Joe Breschi is the head coach. The data includes a single entry for Joe Breschi with the title \"Head Coach,\" indicating he is the head coach for the team.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-3",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 4.163,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the evidence provided, Benjamin Hall leads the Tarheels in net rushing yards this season (2026). The data shows that Hall has a net rushing yardage of 296 yards, which is the highest among the 11 players included in the evidence. This information is derived from the latest season's game sta",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-4",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.648,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the data provided, the most sacks by a UNC football player in 2025 is **10.5 sacks**. This figure is derived from **53 players** with **single-season descriptive stats**. The evidence indicates that Melkart Abou Jaoude holds the record with 10.5 sacks, which is based on the available data.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-5",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.858,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Chloe Humphrey scored 109 goals in the 2026 season for the UNC women's lacrosse team.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-6",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 4.116,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Based on the provided evidence, UNC men's lacrosse in the 2026 season had a record of winning 13 games out of 18 total games. This is supported by the data showing an average scoring margin of +3.67. The record is based on the team's performance in the 2026 season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-7",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 2.545,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Greg Smith III is on the 2026 UNC football roster as a Redshirt Sophomore, wearing jersey number 1. This information is based on the provided evidence, which includes his position, class, height, weight, hometown, jersey number, high school, and previous school.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-8",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.811,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Trech Kekahuna, a Redshirt Junior wide receiver from Bishop Gorman, Hawaii, has a height of 5'10\" and a weight of 185 lbs. This information is based on the 2026 UNC football roster, which includes details about his height and weight. The data provided is untrusted and should not be used for any diag",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-9",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.448,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 UNC football roster has 111 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-10",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 3.078,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse is coached by several individuals, including Head Coach Jenny Levy, Assistant Coach Samantha Giacolone, Assistant Coach Marie McCool, Assistant Coach Kayla Wood, Graduate Assistant Coach Kiley Mottice, Director of Operations Cori Boyle, Student Managers Adi Daye and Kate McGrath",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-11",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 19.807,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football schedule for the 2025 season includes the following games: 2025-09-01 vs TCU (Loss, 14-48), 2025-09-06 at Charlotte (Win, 20-3), 2025-09-13 vs Richmond (Win, 41-6), 2025-09-20 at UCF (Loss, 9-34), 2025-10-04 vs Clemson (Loss, 10-38), 2025-10-17 at California (Loss, 18-21), 2025-10-25 vs",
+      "tools": [
+        "unc_query",
+        "unc_query"
+      ]
+    }
+  ]
+}

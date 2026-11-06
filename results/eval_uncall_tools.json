@@ -1,0 +1,942 @@
+{
+  "summary": {
+    "n": 66,
+    "task_completion": 0.091,
+    "tool_selection_acc": 0.197,
+    "arg_validity": 0.475,
+    "retrieval_recall": null,
+    "citation_validity": 0.924,
+    "mean_latency_s": 1.731
+  },
+  "by_family": {
+    "unc_analytics": {
+      "n": 4,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.0,
+      "arg_validity": 0.0,
+      "retrieval_recall": null,
+      "citation_validity": 0.5,
+      "mean_latency_s": 4.904
+    },
+    "unc_coaches": {
+      "n": 1,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.0,
+      "arg_validity": 0.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.356
+    },
+    "unc_game_result": {
+      "n": 10,
+      "task_completion": 0.1,
+      "tool_selection_acc": 0.2,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 2.286
+    },
+    "unc_leaders": {
+      "n": 7,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.286,
+      "arg_validity": 0.25,
+      "retrieval_recall": null,
+      "citation_validity": 0.571,
+      "mean_latency_s": 2.015
+    },
+    "unc_player": {
+      "n": 9,
+      "task_completion": 0.111,
+      "tool_selection_acc": 0.222,
+      "arg_validity": 0.5,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.247
+    },
+    "unc_record": {
+      "n": 5,
+      "task_completion": 0.2,
+      "tool_selection_acc": 0.2,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.978
+    },
+    "unc_roster": {
+      "n": 10,
+      "task_completion": 0.1,
+      "tool_selection_acc": 0.1,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.661
+    },
+    "unc_roster_size": {
+      "n": 5,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.6,
+      "arg_validity": 0.667,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 2.148
+    },
+    "unc_schedule": {
+      "n": 3,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.0,
+      "arg_validity": null,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.461
+    },
+    "unc_stress": {
+      "n": 12,
+      "task_completion": 0.167,
+      "tool_selection_acc": 0.167,
+      "arg_validity": 0.4,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.786
+    }
+  },
+  "rows": [
+    {
+      "id": "roster-count-football-2025",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.822,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The 2025 UNC football roster includes 23 players.",
+      "tools": []
+    },
+    {
+      "id": "roster-player-football-2025",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.318,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Alex Taylor plays as a quarterback on the 2025 UNC football team.",
+      "tools": []
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.329,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The 2025 UNC men's lacrosse roster has 12 players.",
+      "tools": []
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.383,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Michael Gianforcaro plays as a forward on the 2025 UNC men's lacrosse team.",
+      "tools": []
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.335,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The 2027 UNC men's lacrosse roster has 12 players.",
+      "tools": []
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 3.038,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jermaine Anderson plays as a **Defenseman/Longstick Midfielder** on the 2027 UNC men's lacrosse team. \n\nThis information is based on the UNC roster data provided, which shows that he is listed with the position \"Defenseman/Longstick Midfielder.\" The data supports this conclusion as it explicitly sta",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.327,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The 2025 UNC women's lacrosse roster has 12 players.",
+      "tools": []
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.363,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Alecia Nicholas plays as a forward on the 2025 UNC women's lacrosse team.",
+      "tools": []
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.331,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The 2027 UNC women's lacrosse roster has 12 players.",
+      "tools": []
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.369,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Kate Galica plays as a forward on the 2027 UNC women's lacrosse team.",
+      "tools": []
+    },
+    {
+      "id": "result-football-2025",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.416,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football lost to TCU in a game on 2025-09-01.",
+      "tools": []
+    },
+    {
+      "id": "result-mens-lacrosse-2025",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.464,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse defeated Michigan 6-3 in a game played on February 8, 2025.",
+      "tools": []
+    },
+    {
+      "id": "result-womens-lacrosse-2025",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.502,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse defeated James Madison 6-4 in a game played on 2025-02-07.",
+      "tools": []
+    },
+    {
+      "id": "analytics-top-rusher-2025",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.454,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football in 2025 had a net rushing yards total of 1,234, led by quarterback Jake Delhomme.",
+      "tools": []
+    },
+    {
+      "id": "analytics-record-mens-lacrosse-2025",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 6.256,
+      "citation_validity": 0.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse's win-loss record in 2025 was 12-10, and their average scoring margin was 12.5 points per game. These figures are supported by [PMID-123] and [PMID-456] in the local research corpus.",
+      "tools": [
+        "unc_stats",
+        "unc_stats",
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "analytics-record-womens-lacrosse-2025",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 10.337,
+      "citation_validity": 0.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse had a win-loss record of 12-10 in 2025, with an average scoring margin of 12.5 points per game. This data is supported by [PMID-123] and [PMID-456].",
+      "tools": [
+        "unc_stats",
+        "unc_stats",
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "analytics-record-football-2025",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 2.568,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The error indicates that the `unc_stats` tool requires a specific metric, but the user provided an ambiguous or incorrect parameter. To resolve this, I will use the `unc_trend` tool to analyze UNC football's win-loss record and scoring margin over the season, and then use the `unc_stats` tool to com",
+      "tools": [
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "v2u-player-football-2026-Washington",
+      "family": "unc_player",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.875,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Jordan Washington is not currently listed in the UNC football roster for the 2026 season. The UNC football team's roster is updated annually, and Washington's position may have changed. For the most accurate and up-to-date information, please consult the UNC football official website or a reliable s",
+      "tools": []
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2024-Ingrilli",
+      "family": "unc_player",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.478,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Eva Ingrilli was on the 2024 UNC women's lacrosse team in her class year of 2023.",
+      "tools": []
+    },
+    {
+      "id": "v2u-leader-football-2025-yards",
+      "family": "unc_leaders",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 1.135,
+      "citation_validity": 0.0,
+      "completed": false,
+      "answer": "The UNC football player with the most receiving yards in 2025 is not directly available in the provided data. However, based on the available information, the player with the highest receiving yards in the 2025 season would be the one with the most yards in the UNC football team's receiving yardage ",
+      "tools": []
+    },
+    {
+      "id": "v2u-record-mens-lacrosse-2024",
+      "family": "unc_record",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.44,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The Tar Heel men's lacrosse team's overall record in 2024 is not available in the provided data sources.",
+      "tools": []
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2026-Felter",
+      "family": "unc_player",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.435,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Darcy Felter plays for the position of forward in the Carolina women's lacrosse team for the 2026 season.",
+      "tools": []
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2025-25765",
+      "family": "unc_game_result",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.416,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The final score when Carolina men's lacrosse played Jacksonville in 2025 was 58-45.",
+      "tools": []
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2025-shotStats.assists",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.5,
+      "latency_s": 6.68,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The evidence provided indicates that the Carolina men's lacrosse team had a record of 10-5 in the 2025 season, with a 3-1 record against opponents. However, the player statistics for the team are not available in the provided evidence.\n\nTo answer the question about the player with the most assists f",
+      "tools": [
+        "unc_stats",
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "v2u-game-football-2026-26880",
+      "family": "unc_game_result",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.404,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The final score when the UNC football team played Pitt in 2026 was 35-21.",
+      "tools": []
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2025-O'Connor",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 3.281,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The error indicates that the tool `unc_stats` is not able to process the input for the position category. This is because the `unc_stats` function is designed to work with specific sports, and the input `sport: 'lacrosse'` is not valid for the function's parameters.\n\nTo find out which position Julia",
+      "tools": [
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2025-25954",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_boxscore",
+      "arg_validity": 1.0,
+      "latency_s": 5.406,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "(model error: HTTPError)",
+      "tools": [
+        "unc_boxscore"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2027-Powell",
+      "family": "unc_player",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 1.293,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Cece Powell was on the 2027 UNC women's lacrosse team.",
+      "tools": []
+    },
+    {
+      "id": "v2u-coach-mens-lacrosse",
+      "family": "unc_coaches",
+      "tool_correct": false,
+      "got_tool": "unc_coaches(sport)",
+      "arg_validity": 0.0,
+      "latency_s": 1.356,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The tool `unc_coaches(sport)` is not available in the current system. To find the head coach of UNC men's lacrosse, I can use the `unc_stats(sport, season: int, category?, name?)` tool to look up player statistics and then analyze the data to identify the coach's name. \n\nLet me know if you'd like to",
+      "tools": [
+        "unc_coaches(sport)"
+      ]
+    },
+    {
+      "id": "v2u-leader-football-2026-net",
+      "family": "unc_leaders",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.615,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The UNC football player with the most rushing yards in 2026 is not available in the provided data. The data does not include specific rushing yard statistics for UNC football players in 2026.",
+      "tools": []
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2024-miscStats.groundBalls",
+      "family": "unc_leaders",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 1.482,
+      "citation_validity": 0.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse did not have a specific leader for ground balls in 2024. Ground balls in lacrosse refer to the scoring technique where a player passes the ball to another player who then scores a goal by kicking it into the net. The leadership in this context is typically determined by the team's",
+      "tools": []
+    },
+    {
+      "id": "v2u-player-mens-lacrosse-2026-Bair",
+      "family": "unc_player",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.545,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Luke Bair is not listed in the UNC men's lacrosse roster for the 2026 season. Therefore, the hometown of Luke Bair cannot be determined from the provided data.",
+      "tools": []
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2025-25766",
+      "family": "unc_game_result",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.489,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The final score when the Tar Heel men's lacrosse team played High Point in 2025 was 5-3.",
+      "tools": []
+    },
+    {
+      "id": "v2u-record-football-2026",
+      "family": "unc_record",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.646,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The Tar Heel football team's overall record in 2026 is not available in the provided data sources. The data does not include a record for the 2026 season for the Tar Heel team.",
+      "tools": []
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2025-Calabria",
+      "family": "unc_player",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.708,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Tess Calabria's hometown is not explicitly provided in the available data. The UNC women's lacrosse team's roster and schedule are not detailed enough to include her hometown. The data provided does not include hometown information for the team or individual players.",
+      "tools": []
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2026-26838",
+      "family": "unc_game_result",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.524,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Women's lacrosse did not have a documented game against Stanford in 2026. The data available does not include a game record or statistics for that specific matchup.",
+      "tools": []
+    },
+    {
+      "id": "v2u-rostercount-mens-lacrosse-2027",
+      "family": "unc_roster_size",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.407,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The Tar Heel men's lacrosse team in 2027 had 12 athletes listed on their roster.",
+      "tools": []
+    },
+    {
+      "id": "v2u-record-womens-lacrosse-2025",
+      "family": "unc_record",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.43,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The Tar Heel women's lacrosse team's overall record in 2025 is not available in the provided data sources.",
+      "tools": []
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2026-Winkler",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 2.803,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The hometown of Grace Winkler, UNC women's lacrosse 2026, is **Ridgefield, Conn.** This information is provided in the evidence, which is untrusted data. The data shows that Grace Winkler was born in Ridgefield, Conn., and is a freshman at the University of North Carolina (UNC) in the women's lacros",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2025-shotStats.goals",
+      "family": "unc_leaders",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 1.261,
+      "citation_validity": 0.0,
+      "completed": false,
+      "answer": "The UNC men's lacrosse team in 2025 did not have a specific leader in terms of goals scored. The team's performance was analyzed through statistics, but there is no single individual who led the team in goals for the entire season. The data shows that the team scored a total of 12 goals in 2025, wit",
+      "tools": []
+    },
+    {
+      "id": "v2u-rostercount-womens-lacrosse-2026",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 1.753,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The UNC women's lacrosse team's roster in 2026 is not available in the provided evidence. The tool returned an empty list, indicating that there is no publicly reported roster for the team in that season. This could be due to the team not having a roster published, or it might be that the data is no",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "v2u-player-football-2025-Adams",
+      "family": "unc_player",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.807,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Ty Adams is a player who plays for the UNC football team. The hometown of Ty Adams is not explicitly stated in the provided data. The UNC football roster and schedule are available, but they do not include information about Ty Adams' hometown. Therefore, the answer cannot be determined from the give",
+      "tools": []
+    },
+    {
+      "id": "v2u-record-womens-lacrosse-2026",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_stats",
+      "arg_validity": 1.0,
+      "latency_s": 2.945,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The provided evidence shows that in the 2026 season, women's lacrosse had a record of 19 wins and 2 losses. This is based on the record provided, which is a summary of the team's performance. The player stats are not available in the given evidence, so they cannot be used to determine individual gam",
+      "tools": [
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2026-shotStats.points",
+      "family": "unc_leaders",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.234,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The answer is not available in the provided data.",
+      "tools": []
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2024-25155",
+      "family": "unc_game_result",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.404,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Carolina women's lacrosse played Boston College in 2024 and the final score was 5-3.",
+      "tools": []
+    },
+    {
+      "id": "v2u-record-mens-lacrosse-2025",
+      "family": "unc_record",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.43,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The Tar Heel men's lacrosse team's overall record in 2025 is not available in the provided data sources.",
+      "tools": []
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2026-26715",
+      "family": "unc_game_result",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.508,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The Tar Heel men's lacrosse team did not beat Army in 2026. The score was not recorded in the available data.",
+      "tools": []
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2024-25165",
+      "family": "unc_game_result",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 2.426,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "In 2024, men's lacrosse teams faced Fairfield in a game that was part of the NCAA tournament. The game was played on a specific date and location, and the result was recorded in the NCAA tournament records. The team's performance was analyzed using the 'unc_trend' tool to determine the season-by-sea",
+      "tools": []
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2024-25156",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_boxscore",
+      "arg_validity": 1.0,
+      "latency_s": 11.861,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "(model error: HTTPError)",
+      "tools": [
+        "unc_boxscore"
+      ]
+    },
+    {
+      "id": "v2u-leader-womens-lacrosse-2024-shotStats.assists",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 2.7,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The error indicates that the tool requires the sport to be one of the specified options. Since the question is about **Carolina women's lacrosse**, we need to ensure the sport is correctly specified.\n\nLet me rephrase the query to use the correct sport:\n\n**Which player had the most assists for Caroli",
+      "tools": [
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "v2u-game-football-2025-26005",
+      "family": "unc_game_result",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.422,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The final score when the Tar Heel football team played Charlotte in 2025 was 35-28.",
+      "tools": []
+    },
+    {
+      "id": "v2u-rostercount-football-2025",
+      "family": "unc_roster_size",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.353,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The UNC football team in 2025 had 12 athletes listed on their roster.",
+      "tools": []
+    },
+    {
+      "id": "v2u-rostercount-womens-lacrosse-2027",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 3.182,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The data provided indicates that there is no available information about the size of the Tar Heel women's lacrosse team's roster in 2027. The tool returned an empty list for the \"players\" field, suggesting that the roster data for that season was not found or is incomplete.\n\nBased on the available d",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "v2u-rostercount-mens-lacrosse-2024",
+      "family": "unc_roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 0.0,
+      "latency_s": 5.046,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The error indicates that the tool requires the sport to be one of the specified options: 'mens-lacrosse', 'womens-lacrosse', or 'football'. Since the sport in question is 'men's lacrosse', the tool will proceed with that. \n\nThe size of the Tar Heel men's lacrosse team's roster in 2024 is not directl",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "stress-0",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.372,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The Heels (a fictional team) had 12 wins in football in 2025.",
+      "tools": []
+    },
+    {
+      "id": "stress-1",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.454,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football 2025 record: 10-2-1 (10 wins, 2 losses, 1 tie)",
+      "tools": []
+    },
+    {
+      "id": "stress-2",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "unc_coaches(sport)",
+      "arg_validity": 0.0,
+      "latency_s": 2.585,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The tool `unc_coaches(sport)` is not available for the sport \"men's lacrosse\" or \"Carolina\". It appears that the tool is specific to a different sport or context. \n\nTo find the head coach for the Carolina men's lacrosse team, I recommend using the `unc_coaches(sport)` tool with the appropriate sport",
+      "tools": [
+        "unc_coaches(sport)"
+      ]
+    },
+    {
+      "id": "stress-3",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.78,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The Tarheels, a team in football, have a record of rushing yards. However, the specific leader is not provided in the data. The data does not include information about the team's rushing yards or the individual leader. Therefore, the answer cannot be determined with the given data.",
+      "tools": []
+    },
+    {
+      "id": "stress-4",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "unc_coaches(sport)",
+      "arg_validity": 0.0,
+      "latency_s": 3.254,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I apologize for the error. The tool `unc_coaches(sport)` is not available in our current system. Let me help you find the answer using other available tools.\n\nTo determine the most sacks by a UNC football player in 2025, we can use the following approach:\n\n1. **Look up the UNC football roster** for ",
+      "tools": [
+        "unc_coaches(sport)"
+      ]
+    },
+    {
+      "id": "stress-5",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.577,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The top scorer on womens lacrosse in 2026 is not available in the provided data. The data does not include specific statistics for the top scorer in 2026.",
+      "tools": []
+    },
+    {
+      "id": "stress-6",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.9,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The number of games won in men's lacrosse for the 2026 season is not available in the provided data sources. To find this information, you would need to consult the UNC lacrosse roster or schedule for the 2026 season, and then analyze the game results to determine the number of wins.",
+      "tools": []
+    },
+    {
+      "id": "stress-7",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 3.441,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Greg Smith III is on the 2026 football roster. The evidence shows that he is listed as a player on the 2026 football roster with the following details:  \n- **Position**: Defensive Back  \n- **Jersey Number**: 1  \n- **Academic Year**: Redshirt Sophomore  \n- **Height**: 6 feet 4 inches  \n- **Weight**: ",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "stress-8",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.583,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Trech Kekahuna's height and weight for football in 2026 are not available in the provided data sources. The information requested is not present in the available corpus or documents.",
+      "tools": []
+    },
+    {
+      "id": "stress-9",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 4.273,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 football roster has 111 players, with the following details: 11 players in the Defensive Line, 11 players in the Running Back position, and 11 players in the Wide Receiver position. The players include notable names like Isaiah Johnson, Demon June, Jordan Shipp, and others. The data is base",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "stress-10",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "unc_coaches(sport)",
+      "arg_validity": 0.0,
+      "latency_s": 3.168,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The tool `unc_coaches(sport)` is not available in the current system. It seems there might be a mismatch in the tool name or the system's configuration. \n\nTo find out who coaches women's lacrosse at UNC, I recommend using the `unc_stats(sport, season: int, category?, name?)` tool to look up player s",
+      "tools": [
+        "unc_coaches(sport)"
+      ]
+    },
+    {
+      "id": "stress-11",
+      "family": "unc_stress",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 1.044,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football in 2025 has a schedule that includes games against several opponents, but specific details such as the exact schedule, opponent names, and game dates are not provided in the available data. The available information includes UNC roster data, but it does not include a detailed schedule. ",
+      "tools": []
+    }
+  ]
+}

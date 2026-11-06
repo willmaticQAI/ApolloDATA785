@@ -1,0 +1,37 @@
+#!/bin/zsh
+# apollo: start the local model if needed, then open APOLLO's chat.   apollo | apollo ask "..." | apollo web URL | apollo stop | apollo status
+# Project folder: $APOLLO_ROOT, else the folder this script was installed from (scripts/setup.sh records it), else the checkout this file sits in.
+SELF="${${(%):-%x}:A}"
+ROOT="${APOLLO_ROOT:-}"
+[[ -z "$ROOT" && -f "$HOME/.apollo/root" ]] && ROOT="$(<"$HOME/.apollo/root")"
+[[ -z "$ROOT" && -f "${SELF:h:h}/src/apollo/cli.py" ]] && ROOT="${SELF:h:h}"
+[[ -z "$ROOT" ]] && { echo "apollo: project folder not found (set APOLLO_ROOT)"; exit 1; }
+PY="${APOLLO_PYTHON:-$HOME/.apollo-venv/bin/python}"; [[ -x "$PY" ]] || PY="$(command -v python3)"
+SERVER="${APOLLO_SERVER:-$HOME/.apollo/runtime/prism-llama/build/bin/llama-server}"
+MODEL="${APOLLO_MODEL:-$HOME/.apollo/models/Ternary-Bonsai-1.7B-PQ2_0.gguf}"
+PORT="${APOLLO_PORT:-8080}"
+LOG="$HOME/.apollo/logs/llama-server.log"; mkdir -p "$HOME/.apollo/logs"
+up() { curl -s -m 2 "http://127.0.0.1:$PORT/health" 2>/dev/null | grep -q '"ok"'; }
+case "$1" in
+  stop) pkill -f "llama-server -m $MODEL" && echo "model server stopped" || echo "model server was not running"; exit 0;;
+  status) up && echo "model server: running on :$PORT" || echo "model server: not running"; echo "project: $ROOT"; exit 0;;
+esac
+STARTED=0
+if ! up; then
+  [[ -x "$SERVER" && -f "$MODEL" ]] || { echo "apollo: model runtime or model file missing ($SERVER / $MODEL)"; exit 1; }
+  printf "Starting the local model"
+  nohup "$SERVER" -m "$MODEL" -c 8192 --port "$PORT" >"$LOG" 2>&1 &
+  STARTED=1
+  for i in {1..60}; do up && break; printf "."; sleep 1; done
+  echo
+  up || { echo "apollo: the model server did not start; see $LOG"; exit 1; }
+fi
+cd "$ROOT" || exit 1
+export PYTHONPATH="$ROOT/src"
+[[ -n "$APOLLO_PORT" ]] && ARGS=(--url "http://127.0.0.1:$PORT") || ARGS=()
+CMD="${1:-chat}"; [[ $# -gt 0 ]] && shift
+"$PY" -m apollo.cli "${ARGS[@]}" "$CMD" "$@"
+RC=$?
+# stop the model only if this command started it, so one-off use leaves nothing running
+if [[ $STARTED -eq 1 && -z "$APOLLO_KEEP_SERVER" ]]; then pkill -f "llama-server -m $MODEL" 2>/dev/null; fi
+exit $RC

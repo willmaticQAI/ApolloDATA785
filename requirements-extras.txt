@@ -1,0 +1,6 @@
+# Optional: terminal UI (python -m apollo.tui) and the embedding retrieval ablation (src/apollo/rag.py).
+-r requirements.txt
+textual==8.2.8
+rich==15.0.0
+sentence-transformers==6.2.0
+numpy==2.5.4

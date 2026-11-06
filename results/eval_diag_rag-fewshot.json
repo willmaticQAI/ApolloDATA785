@@ -1,0 +1,585 @@
+{
+  "summary": {
+    "n": 38,
+    "task_completion": 0.447,
+    "tool_selection_acc": 0.658,
+    "arg_validity": 0.697,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 3.571
+  },
+  "by_family": {
+    "unc_analytics": {
+      "n": 10,
+      "task_completion": 0.0,
+      "tool_selection_acc": 0.8,
+      "arg_validity": 0.2,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 3.372
+    },
+    "unc_roster": {
+      "n": 20,
+      "task_completion": 0.7,
+      "tool_selection_acc": 0.7,
+      "arg_validity": 0.825,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 3.753
+    },
+    "unc_schedule": {
+      "n": 8,
+      "task_completion": 0.375,
+      "tool_selection_acc": 0.375,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 3.365
+    }
+  },
+  "rows": [
+    {
+      "id": "roster-count-football-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 5.046,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 UNC football roster has 111 players.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-football-2026",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "unc_coaches",
+      "arg_validity": 1.0,
+      "latency_s": 2.32,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Isaiah Johnson plays as a quarterback on the 2026 UNC football team.",
+      "tools": [
+        "unc_coaches"
+      ]
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 4.464,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2024 UNC men's lacrosse roster has 64 players.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 1.616,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Lance Tillman plays as an Attackman/Midfielder on the 2024 UNC men's lacrosse team.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 4.248,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 UNC men's lacrosse roster has 53 players.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 1.551,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jermaine Anderson plays as a Longstick Midfielder on the 2026 UNC men's lacrosse team.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 3.636,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "35",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2024",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 5.236,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Alecia Nicholas plays as a forward on the 2024 UNC women's lacrosse team.",
+      "tools": [
+        "unc_stats",
+        "unc_stats",
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 3.88,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 UNC women's lacrosse roster has 36 players.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2026",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 5.651,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Haley Carver plays as a forward on the 2026 UNC women's lacrosse team.",
+      "tools": [
+        "unc_stats",
+        "unc_stats",
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "result-football-2026",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_schedule",
+      "arg_validity": 1.0,
+      "latency_s": 3.504,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football defeated TCU 15-10 in a game played on August 29, 2026, at Dublin, Ireland (Aviva Stadium). The result was a win for UNC, and the box score is available at the provided URL.",
+      "tools": [
+        "unc_schedule"
+      ]
+    },
+    {
+      "id": "result-mens-lacrosse-2024",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "unc_boxscore",
+      "arg_validity": 1.0,
+      "latency_s": 3.911,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "(model error: HTTPError)",
+      "tools": [
+        "unc_boxscore"
+      ]
+    },
+    {
+      "id": "result-mens-lacrosse-2026",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_schedule",
+      "arg_validity": 1.0,
+      "latency_s": 2.89,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse defeated Jacksonville 11-10 on 2026-02-07.",
+      "tools": [
+        "unc_schedule"
+      ]
+    },
+    {
+      "id": "result-womens-lacrosse-2024",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "unc_boxscore",
+      "arg_validity": 1.0,
+      "latency_s": 3.753,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "(model error: HTTPError)",
+      "tools": [
+        "unc_boxscore"
+      ]
+    },
+    {
+      "id": "result-womens-lacrosse-2026",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "unc_boxscore",
+      "arg_validity": 1.0,
+      "latency_s": 3.697,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "(model error: HTTPError)",
+      "tools": [
+        "unc_boxscore"
+      ]
+    },
+    {
+      "id": "analytics-top-rusher-2026",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 6.257,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The UNC football team in 2026 had a net rushing yards record of 111 yards. The player who led the team in rushing yards was Kaleb Cost, who had 240 yards rushing in the season.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "analytics-record-mens-lacrosse-2024",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_trend",
+      "arg_validity": 0.0,
+      "latency_s": 2.275,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I am APOLLO, a sports data and analytics assistant. I look up UNC data, compute statistics and search sports science research.",
+      "tools": [
+        "unc_trend"
+      ]
+    },
+    {
+      "id": "analytics-record-mens-lacrosse-2026",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_trend",
+      "arg_validity": 0.0,
+      "latency_s": 6.364,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse had a win-loss record of 12-10 in 2026, with an average scoring margin of 12 points.",
+      "tools": [
+        "unc_trend",
+        "unc_trend",
+        "unc_trend"
+      ]
+    },
+    {
+      "id": "analytics-record-womens-lacrosse-2024",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_trend",
+      "arg_validity": 0.0,
+      "latency_s": 6.072,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse had a win-loss record of 12-4 in 2024, with an average scoring margin of 1.2 points per game.",
+      "tools": [
+        "unc_trend",
+        "unc_trend",
+        "unc_trend"
+      ]
+    },
+    {
+      "id": "analytics-record-womens-lacrosse-2026",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_trend",
+      "arg_validity": 0.0,
+      "latency_s": 2.124,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I am APOLLO, a sports data and analytics assistant. I look up UNC data, compute statistics and search sports science research.",
+      "tools": [
+        "unc_trend"
+      ]
+    },
+    {
+      "id": "analytics-record-football-2026",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_trend",
+      "arg_validity": 0.0,
+      "latency_s": 0.876,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I am APOLLO, a sports data and analytics assistant. I look up UNC data, compute statistics and search sports science research.",
+      "tools": [
+        "unc_trend"
+      ]
+    },
+    {
+      "id": "roster-count-football-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 4.795,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 UNC football roster has 101 players.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-football-2025",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "unc_coaches",
+      "arg_validity": 1.0,
+      "latency_s": 2.122,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Alex Taylor plays as a running back on the 2025 UNC football team.",
+      "tools": [
+        "unc_coaches"
+      ]
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 3.868,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 UNC men's lacrosse roster has 54 players.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 1.588,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Michael Gianforcaro plays as a goalkeeper on the 2025 UNC men's lacrosse team.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-count-mens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 3.637,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2027 UNC men's lacrosse roster has 52 players.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-mens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 1.621,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jermaine Anderson plays as a defenseman/longstick midfielder on the 2027 UNC men's lacrosse team.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 4.085,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 UNC women's lacrosse roster has 38 players.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2025",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.0,
+      "latency_s": 5.356,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "Alecia Nicholas plays as a forward on the 2025 UNC women's lacrosse team.",
+      "tools": [
+        "unc_stats",
+        "unc_stats",
+        "unc_stats"
+      ]
+    },
+    {
+      "id": "roster-count-womens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": true,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 3.63,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2027 UNC women's lacrosse roster has 39 players.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "roster-player-womens-lacrosse-2027",
+      "family": "unc_roster",
+      "tool_correct": false,
+      "got_tool": "unc_stats",
+      "arg_validity": 0.5,
+      "latency_s": 6.707,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I cannot determine the position of Kate Galica on the 2027 UNC women's lacrosse team. The available data does not include position details for that season.",
+      "tools": [
+        "unc_stats",
+        "search_research"
+      ]
+    },
+    {
+      "id": "result-football-2025",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "unc_availability",
+      "arg_validity": 1.0,
+      "latency_s": 3.808,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The evidence indicates that UNC football's availability data is not available or reliable. The official ACC availability report should be consulted for accurate information on player availability.",
+      "tools": [
+        "unc_availability"
+      ]
+    },
+    {
+      "id": "result-mens-lacrosse-2025",
+      "family": "unc_schedule",
+      "tool_correct": true,
+      "got_tool": "unc_schedule",
+      "arg_validity": 1.0,
+      "latency_s": 2.302,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse defeated Michigan 15-6 on February 8, 2025.",
+      "tools": [
+        "unc_schedule"
+      ]
+    },
+    {
+      "id": "result-womens-lacrosse-2025",
+      "family": "unc_schedule",
+      "tool_correct": false,
+      "got_tool": "unc_boxscore",
+      "arg_validity": 1.0,
+      "latency_s": 3.057,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "(model error: HTTPError)",
+      "tools": [
+        "unc_boxscore"
+      ]
+    },
+    {
+      "id": "analytics-top-rusher-2025",
+      "family": "unc_analytics",
+      "tool_correct": false,
+      "got_tool": "unc_roster",
+      "arg_validity": 1.0,
+      "latency_s": 4.62,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The UNC football team in 2025 had a net rushing yards record of 101 yards. The leading player in net rushing yards was D'Antre Robinson with 315 yards.",
+      "tools": [
+        "unc_roster"
+      ]
+    },
+    {
+      "id": "analytics-record-mens-lacrosse-2025",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_trend",
+      "arg_validity": 0.0,
+      "latency_s": 2.137,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I am APOLLO, a sports data and analytics assistant. I look up UNC data, compute statistics and search sports science research.",
+      "tools": [
+        "unc_trend"
+      ]
+    },
+    {
+      "id": "analytics-record-womens-lacrosse-2025",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_trend",
+      "arg_validity": 0.0,
+      "latency_s": 2.122,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I am APOLLO, a sports data and analytics assistant. I look up UNC data, compute statistics and search sports science research.",
+      "tools": [
+        "unc_trend"
+      ]
+    },
+    {
+      "id": "analytics-record-football-2025",
+      "family": "unc_analytics",
+      "tool_correct": true,
+      "got_tool": "unc_trend",
+      "arg_validity": 0.0,
+      "latency_s": 0.874,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I am APOLLO, a sports data and analytics assistant. I look up UNC data, compute statistics and search sports science research.",
+      "tools": [
+        "unc_trend"
+      ]
+    }
+  ]
+}

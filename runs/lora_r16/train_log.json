@@ -1,0 +1,32 @@
+{
+  "args": {
+    "model": "prism-ml/Ternary-Bonsai-1.7B-unpacked",
+    "data": "data/sft",
+    "out": "runs/lora_r16",
+    "rank": 16,
+    "epochs": 3,
+    "lr": 0.0002,
+    "batch": 8,
+    "micro": 2,
+    "max_len": 1536,
+    "seed": 7,
+    "dry_run": false
+  },
+  "log": [
+    {
+      "epoch": 1,
+      "last_train_loss": 0.00015174654254224151,
+      "val_loss": 0.02692349202295779
+    },
+    {
+      "epoch": 2,
+      "last_train_loss": 2.563096313679125e-05,
+      "val_loss": 0.006584123411598471
+    },
+    {
+      "epoch": 3,
+      "last_train_loss": 3.4025200875476e-05,
+      "val_loss": 0.0053994589676970945
+    }
+  ]
+}

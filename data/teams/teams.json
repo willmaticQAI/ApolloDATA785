@@ -1,0 +1,7 @@
+{
+  "unc": {"name": "North Carolina (UNC Chapel Hill)", "short": "UNC", "aliases": ["unc", "north carolina", "carolina", "tar heels", "tar heel", "chapel hill"], "sports": ["football", "mens-lacrosse", "womens-lacrosse"], "data_dir": "data/unc", "kind": "home"},
+  "vuu": {"name": "Virginia Union University", "short": "VUU", "aliases": ["virginia union", "virginia union university", "vuu", "vuu panthers", "virginia union panthers"], "sports": ["football"], "data_dir": "data/teams/vuu", "conference": "CIAA",
+          "base": "https://vuusports.com", "real_dataset": "vuu_public", "synthetic_dataset": "vuu_synthetic", "playbook": {"offense": "Spread", "defense": "4-2-5"}, "kind": "added"},
+  "ncat": {"name": "North Carolina A&T State University", "short": "NC A&T", "aliases": ["nc a&t", "n.c. a&t", "north carolina a&t", "north carolina a and t", "a&t", "nc a and t", "aggies", "ncat", "n.c. a&t aggies", "north carolina a&t state university"], "sports": ["football"], "data_dir": "data/teams/ncat",
+           "base": "https://ncataggies.com", "real_dataset": "ncat_public", "synthetic_dataset": "ncat_synthetic", "playbook": {"offense": "Air Raid", "defense": "4-3"}, "kind": "added"}
+}

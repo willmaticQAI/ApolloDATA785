@@ -80,22 +80,19 @@ rule changes: 90.7% (49/54). The 5 misses were then fixed, so v5 is also tuned o
 `unc4_team`: team analytics (first run 35.7%). `unc5_plays`: play-level questions (first run 94%).
 Results are in `results/` (`eval_<tag>_<variant>.json`).
 
-## Fine-tuning (done on Longleaf; small effect)
-`scripts/make_sft_data.py` builds supervised fine-tuning data from the real lookup code with a leakage check against all benchmark
-questions. `scripts/train_lora.py` and `scripts/longleaf_sft.sbatch` train a LoRA adapter (rank 16, 17.4M trainable parameters) on the unpacked
-FP16 model on UNC Longleaf. `scripts/eval_hf.py` / `scripts/longleaf_eval.sbatch` score the FP16 base model and base + adapter on 8 benchmark sets
-with the same agent and greedy decoding (`results/hf_eval_current.json`, re-run on the current code; the earlier `hf_eval.json` used older code).
+## Fine-tuning (done on Longleaf)
+`scripts/make_sft_data.py` (v1) and `scripts/make_sft_data_v2.py` (v2, adds 298 train turns of refusal, scope and error cases) build supervised data from the real lookup code, with a leakage check against every benchmark and blind question.
+`scripts/train_lora.py` trains a LoRA adapter (rank 16, 17.4M trainable parameters, 3 epochs) on the unpacked FP16 model on UNC Longleaf (`scripts/longleaf_sft.sbatch`, `scripts/longleaf_v2.sbatch`). `scripts/eval_hf.py` scores the FP16 base, adapter v1 and adapter v2, each as the full system and with the guardrails off (`--raw`): `results/hf_ablation.json`, `results/hf_ablation_v2.json`.
 
-| Set group | Questions | 2-bit local (agent + guardrails) | FP16 base | FP16 + LoRA adapter |
-|---|---|---|---|---|
-| UNC sets (unc2-unc6) | 143 | 0.958 / 0.949 | 0.958 / 0.950 | 0.958 / 0.950 |
-| v3-v5 | 146 | 0.808 / 0.562 | 0.795 / 0.560 | 0.794 / 0.612 |
+| FP16, 289 benchmark questions | Full system | Guardrails off |
+|---|---|---|
+| Base | 1.000 | 0.716 |
+| + adapter v1 | 1.000 | 0.834 |
+| + adapter v2 | 1.000 | 0.907 |
 
-(tool selection / argument validity; FP16 columns from `results/hf_eval_current.json`, Longleaf job 8359754, current code, greedy decoding.)
-Result: the adapter matches the base model on all five UNC sets and on v3; on v4/v5 it is a few questions better on argument validity (v5 0.500 to 0.615, v4 0.615 to 0.643)
-with tool selection flat (v4 0.745 to 0.725, v5 0.741 to 0.759). With 51 and 54 questions per set that is suggestive, not proven. The 2-bit model matches FP16 within 1-2 points,
-so quantizing cost nothing measurable. The rules and guardrails do most of the work, so there is little left for the model to improve. The adapter is unmerged and about 2-4x slower
-per question; its effect on the 2-bit quantized size is untested, and the shipped model is the base. Plan and open questions: `docs/finetune_plan.md`. FAQ for Q&A: `docs/faq.md`.
+(task completion; Longleaf jobs 8392222 and 8392223.) On the blind set with guardrails off: base 0.772, v1 0.860, v2 0.912.
+
+Result: with the full system, the adapter changes nothing (the rules already cover what it would learn), and the 2-bit model matches FP16 within 1-2 points. With the guardrails off, the adapter does help, mostly by learning to decline other-school, out-of-scope and injection questions, and v2 more than v1. Paired tests and caveats (templated data, v2 built after seeing the failures, FP16 only, no 2-bit re-quantization test) are in `results/STATS.md` and `docs/error_analysis.md`. The shipped model is the unmodified 2-bit base. Plan and open questions: `docs/finetune_plan.md`. FAQ for Q&A: `docs/faq.md`.
 
 ## Identity and memory
 Who APOLLO is lives in `data/profile/apollo.json`; questions about APOLLO itself are answered from it, not by the model. Details: `docs/04_APOLLO_IDENTITY_AND_PERSONALITY.md`. `python -m apollo.cli chat` keeps follow-up context for the session and can save a default program and your own notes (see the doc); one-off `ask` remembers nothing.

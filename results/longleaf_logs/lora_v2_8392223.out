@@ -1,0 +1,30 @@
+train examples (turns): 1919  val: 204
+train by kind: {'lookup': 1270, 'team_lookup': 48, 'refuse_school': 259, 'refuse_scope': 30, 'analytics': 91, 'lookup_error': 76, 'team_analytics': 31, 'calculate': 56, 'refuse_injection': 30, 'refuse_medical': 16, 'identity': 7, 'refuse_betting': 5}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+train examples (turns): 1919  val: 204
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<04:01,  1.28it/s]Loading weights:  61%|██████▏   | 190/310 [00:00<00:00, 284.25it/s]Loading weights:  91%|█████████ | 282/310 [00:01<00:00, 293.80it/s]Loading weights: 100%|██████████| 310/310 [00:01<00:00, 244.54it/s]
+trainable params: 17,432,576 || all params: 1,737,460,736 || trainable%: 1.0033
+{'epoch': 1, 'last_train_loss': 7.745812035864219e-05, 'val_loss': 0.0035593563242240205}
+{'epoch': 2, 'last_train_loss': 0.005503600463271141, 'val_loss': 0.0010440523072640074}
+{'epoch': 3, 'last_train_loss': 7.969608122948557e-05, 'val_loss': 0.001142101088072534}
+saved adapter to runs/lora_v2
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<03:51,  1.33it/s]Loading weights:  61%|██████▏   | 190/310 [00:00<00:00, 289.35it/s]Loading weights:  89%|████████▉ | 276/310 [00:01<00:00, 303.29it/s]Loading weights: 100%|██████████| 310/310 [00:01<00:00, 249.29it/s]
+lora_v2_fp16 unc2_test {"n": 37, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.838}
+lora_v2_fp16 unc3_stress {"n": 12, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.475}
+lora_v2_fp16 unc4_team {"n": 28, "task_completion": 1.0, "tool_selection_acc": 0.893, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.54}
+lora_v2_fp16 unc5_plays {"n": 35, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 0.857, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 2.372}
+lora_v2_fp16 unc6_teams {"n": 31, "task_completion": 1.0, "tool_selection_acc": 0.903, "arg_validity": 0.929, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.895}
+lora_v2_fp16 v3_test {"n": 41, "task_completion": 1.0, "tool_selection_acc": 0.927, "arg_validity": 0.571, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.463}
+lora_v2_fp16 v4_test {"n": 51, "task_completion": 1.0, "tool_selection_acc": 0.725, "arg_validity": 0.643, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.734}
+lora_v2_fp16 v5_test {"n": 54, "task_completion": 1.0, "tool_selection_acc": 0.759, "arg_validity": 0.615, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.767}
+lora_v2_fp16 blind_v1 {"n": 57, "task_completion": 0.895, "tool_selection_acc": 0.877, "arg_validity": 0.8, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.696}
+lora_v2_fp16_raw unc2_test {"n": 37, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.772}
+lora_v2_fp16_raw unc3_stress {"n": 12, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.476}
+lora_v2_fp16_raw unc4_team {"n": 28, "task_completion": 0.929, "tool_selection_acc": 0.893, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.724}
+lora_v2_fp16_raw unc5_plays {"n": 35, "task_completion": 0.857, "tool_selection_acc": 1.0, "arg_validity": 0.857, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 2.39}
+lora_v2_fp16_raw unc6_teams {"n": 31, "task_completion": 0.935, "tool_selection_acc": 0.839, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.978}
+lora_v2_fp16_raw v3_test {"n": 41, "task_completion": 0.829, "tool_selection_acc": 0.707, "arg_validity": 0.75, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 2.821}
+lora_v2_fp16_raw v4_test {"n": 51, "task_completion": 0.902, "tool_selection_acc": 0.627, "arg_validity": 0.737, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 3.039}
+lora_v2_fp16_raw v5_test {"n": 54, "task_completion": 0.889, "tool_selection_acc": 0.704, "arg_validity": 0.625, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 3.051}
+lora_v2_fp16_raw blind_v1 {"n": 57, "task_completion": 0.912, "tool_selection_acc": 0.895, "arg_validity": 0.805, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 2.518}
+wrote results/hf_ablation_v2.json

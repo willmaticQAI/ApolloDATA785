@@ -6,7 +6,34 @@ Questions are the 8 benchmark sets pooled (289 questions). A p-value near 1 mean
 |---|---|---|---|---|---|---|---|---|
 | Guardrails off vs on (2-bit) | task completion | 289 | 0.744 | 1.000 | +0.256 | [+0.208, +0.308] | 0/74 | 1.06e-22 |
 | FP16 base vs FP16 + adapter, full system | task completion | 289 | 1.000 | 1.000 | +0.000 | [+0.000, +0.000] | 0/0 | 1 |
+| FP16 base vs FP16 + adapter, raw | task completion | 289 | 0.716 | 0.834 | +0.118 | [+0.076, +0.159] | 5/39 | 1.41e-07 |
 | 2-bit vs FP16 base, full system | task completion | 289 | 1.000 | 1.000 | +0.000 | [+0.000, +0.000] | 0/0 | 1 |
+| 2-bit vs FP16 base, raw | task completion | 289 | 0.744 | 0.716 | -0.028 | [-0.052, -0.007] | 10/2 | 0.0386 |
+| 2-bit raw vs FP16 + adapter raw | task completion | 289 | 0.744 | 0.834 | +0.090 | [+0.048, +0.131] | 7/33 | 4.23e-05 |
+| FP16 base raw vs adapter v2 raw | task completion | 289 | 0.716 | 0.907 | +0.190 | [+0.142, +0.239] | 3/58 | 3.29e-14 |
+| Adapter v1 raw vs adapter v2 raw | task completion | 289 | 0.834 | 0.907 | +0.073 | [+0.042, +0.104] | 1/22 | 5.72e-06 |
+| Adapter v2 raw vs adapter v2, full system | task completion | 289 | 0.907 | 1.000 | +0.093 | [+0.062, +0.128] | 0/27 | 1.49e-08 |
+| FP16 base vs adapter v2, full system | task completion | 289 | 1.000 | 1.000 | +0.000 | [+0.000, +0.000] | 0/0 | 1 |
 | Guardrails off vs on (2-bit) | tool selection | 289 | 0.696 | 0.882 | +0.187 | [+0.138, +0.235] | 5/59 | 9e-13 |
 | FP16 base vs FP16 + adapter, full system | tool selection | 289 | 0.875 | 0.875 | +0.000 | [-0.014, +0.014] | 2/2 | 1 |
+| FP16 base vs FP16 + adapter, raw | tool selection | 289 | 0.682 | 0.737 | +0.055 | [+0.017, +0.093] | 8/24 | 0.007 |
 | 2-bit vs FP16 base, full system | tool selection | 289 | 0.882 | 0.875 | -0.007 | [-0.017, +0.000] | 2/0 | 0.5 |
+| 2-bit vs FP16 base, raw | tool selection | 289 | 0.696 | 0.682 | -0.014 | [-0.035, +0.007] | 7/3 | 0.344 |
+| 2-bit raw vs FP16 + adapter raw | tool selection | 289 | 0.696 | 0.737 | +0.042 | [+0.007, +0.076] | 8/20 | 0.0357 |
+| FP16 base raw vs adapter v2 raw | tool selection | 289 | 0.682 | 0.810 | +0.128 | [+0.080, +0.176] | 10/47 | 7.51e-07 |
+| Adapter v1 raw vs adapter v2 raw | tool selection | 289 | 0.737 | 0.810 | +0.073 | [+0.042, +0.107] | 3/24 | 4.92e-05 |
+| Adapter v2 raw vs adapter v2, full system | tool selection | 289 | 0.810 | 0.875 | +0.066 | [+0.031, +0.100] | 5/24 | 0.000546 |
+| FP16 base vs adapter v2, full system | tool selection | 289 | 0.875 | 0.875 | +0.000 | [-0.014, +0.014] | 2/2 | 1 |
+
+## Blind set (57 questions; model comparisons ran on post-hoc-fixed code, so they compare models, not the frozen score)
+
+| Comparison (A vs B) | Metric | n | A | B | B minus A | 95% interval | A-only/B-only right | p (exact sign test) |
+|---|---|---|---|---|---|---|---|---|
+| Blind: FP16 base raw vs adapter v1 raw | task completion | 57 | 0.772 | 0.860 | +0.088 | [-0.018, +0.193] | 3/8 | 0.227 |
+| Blind: FP16 base raw vs adapter v2 raw | task completion | 57 | 0.772 | 0.912 | +0.140 | [+0.035, +0.246] | 1/9 | 0.0215 |
+| Blind: adapter v1 raw vs adapter v2 raw | task completion | 57 | 0.860 | 0.912 | +0.053 | [-0.018, +0.123] | 1/4 | 0.375 |
+| Blind: FP16 base raw vs base full system | task completion | 57 | 0.772 | 0.895 | +0.123 | [+0.018, +0.228] | 2/9 | 0.0654 |
+| Blind: FP16 base raw vs adapter v1 raw | tool selection | 57 | 0.719 | 0.825 | +0.105 | [+0.018, +0.211] | 1/7 | 0.0703 |
+| Blind: FP16 base raw vs adapter v2 raw | tool selection | 57 | 0.719 | 0.895 | +0.175 | [+0.070, +0.281] | 1/11 | 0.00635 |
+| Blind: adapter v1 raw vs adapter v2 raw | tool selection | 57 | 0.825 | 0.895 | +0.070 | [-0.018, +0.158] | 1/5 | 0.219 |
+| Blind: FP16 base raw vs base full system | tool selection | 57 | 0.719 | 0.877 | +0.158 | [+0.035, +0.281] | 2/11 | 0.0225 |

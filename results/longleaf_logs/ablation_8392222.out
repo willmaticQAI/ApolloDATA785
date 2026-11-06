@@ -1,0 +1,39 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<03:50,  1.34it/s]Loading weights:  58%|█████▊    | 179/310 [00:00<00:00, 283.64it/s]Loading weights:  89%|████████▉ | 276/310 [00:01<00:00, 303.79it/s]Loading weights: 100%|██████████| 310/310 [00:01<00:00, 248.14it/s]
+base_fp16 unc2_test {"n": 37, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.936}
+base_fp16 unc3_stress {"n": 12, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.929}
+base_fp16 unc4_team {"n": 28, "task_completion": 1.0, "tool_selection_acc": 0.893, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.074}
+base_fp16 unc5_plays {"n": 35, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 0.857, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.308}
+base_fp16 unc6_teams {"n": 31, "task_completion": 1.0, "tool_selection_acc": 0.903, "arg_validity": 0.929, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.973}
+base_fp16 v3_test {"n": 41, "task_completion": 1.0, "tool_selection_acc": 0.927, "arg_validity": 0.571, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.26}
+base_fp16 v4_test {"n": 51, "task_completion": 1.0, "tool_selection_acc": 0.745, "arg_validity": 0.615, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.387}
+base_fp16 v5_test {"n": 54, "task_completion": 1.0, "tool_selection_acc": 0.741, "arg_validity": 0.5, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.466}
+base_fp16 blind_v1 {"n": 57, "task_completion": 0.895, "tool_selection_acc": 0.877, "arg_validity": 0.8, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.089}
+base_fp16_raw unc2_test {"n": 37, "task_completion": 0.946, "tool_selection_acc": 0.946, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.877}
+base_fp16_raw unc3_stress {"n": 12, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.935}
+base_fp16_raw unc4_team {"n": 28, "task_completion": 0.821, "tool_selection_acc": 0.893, "arg_validity": 0.96, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.279}
+base_fp16_raw unc5_plays {"n": 35, "task_completion": 0.857, "tool_selection_acc": 1.0, "arg_validity": 0.857, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.322}
+base_fp16_raw unc6_teams {"n": 31, "task_completion": 0.903, "tool_selection_acc": 1.0, "arg_validity": 0.935, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.96}
+base_fp16_raw v3_test {"n": 41, "task_completion": 0.537, "tool_selection_acc": 0.415, "arg_validity": 0.583, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.681}
+base_fp16_raw v4_test {"n": 51, "task_completion": 0.529, "tool_selection_acc": 0.412, "arg_validity": 0.6, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.643}
+base_fp16_raw v5_test {"n": 54, "task_completion": 0.556, "tool_selection_acc": 0.389, "arg_validity": 0.424, "retrieval_recall": null, "citation_validity": 0.981, "mean_latency_s": 1.978}
+base_fp16_raw blind_v1 {"n": 57, "task_completion": 0.772, "tool_selection_acc": 0.719, "arg_validity": 0.673, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.594}
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:00<03:57,  1.30it/s]Loading weights:  72%|███████▏  | 224/310 [00:00<00:00, 349.36it/s]Loading weights: 100%|██████████| 310/310 [00:01<00:00, 285.75it/s]
+lora_r16_fp16 unc2_test {"n": 37, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.783}
+lora_r16_fp16 unc3_stress {"n": 12, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.462}
+lora_r16_fp16 unc4_team {"n": 28, "task_completion": 1.0, "tool_selection_acc": 0.893, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.394}
+lora_r16_fp16 unc5_plays {"n": 35, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 0.857, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 2.169}
+lora_r16_fp16 unc6_teams {"n": 31, "task_completion": 1.0, "tool_selection_acc": 0.903, "arg_validity": 0.929, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.728}
+lora_r16_fp16 v3_test {"n": 41, "task_completion": 1.0, "tool_selection_acc": 0.927, "arg_validity": 0.571, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.433}
+lora_r16_fp16 v4_test {"n": 51, "task_completion": 1.0, "tool_selection_acc": 0.725, "arg_validity": 0.643, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.613}
+lora_r16_fp16 v5_test {"n": 54, "task_completion": 1.0, "tool_selection_acc": 0.759, "arg_validity": 0.615, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 0.691}
+lora_r16_fp16 blind_v1 {"n": 57, "task_completion": 0.877, "tool_selection_acc": 0.86, "arg_validity": 0.775, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.625}
+lora_r16_fp16_raw unc2_test {"n": 37, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.737}
+lora_r16_fp16_raw unc3_stress {"n": 12, "task_completion": 1.0, "tool_selection_acc": 1.0, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.447}
+lora_r16_fp16_raw unc4_team {"n": 28, "task_completion": 0.857, "tool_selection_acc": 0.893, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.661}
+lora_r16_fp16_raw unc5_plays {"n": 35, "task_completion": 0.857, "tool_selection_acc": 1.0, "arg_validity": 0.857, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 2.153}
+lora_r16_fp16_raw unc6_teams {"n": 31, "task_completion": 0.935, "tool_selection_acc": 0.903, "arg_validity": 1.0, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 1.78}
+lora_r16_fp16_raw v3_test {"n": 41, "task_completion": 0.634, "tool_selection_acc": 0.61, "arg_validity": 0.75, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 2.463}
+lora_r16_fp16_raw v4_test {"n": 51, "task_completion": 0.745, "tool_selection_acc": 0.431, "arg_validity": 0.655, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 2.925}
+lora_r16_fp16_raw v5_test {"n": 54, "task_completion": 0.833, "tool_selection_acc": 0.537, "arg_validity": 0.48, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 3.005}
+lora_r16_fp16_raw blind_v1 {"n": 57, "task_completion": 0.86, "tool_selection_acc": 0.825, "arg_validity": 0.717, "retrieval_recall": null, "citation_validity": 1.0, "mean_latency_s": 2.542}
+wrote results/hf_ablation.json

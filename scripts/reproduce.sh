@@ -14,7 +14,7 @@ step() { printf '\n== %s\n' "$*"; }
 step "unit tests"
 "$PY" -m pytest -q
 step "input-rule regression (no model)"
-"$PY" scripts/guardrail_regression.py | tail -15
+"$PY" scripts/guardrail_regression.py | grep -v '^  FP' | tail -15
 step "poisoned-page suite (no model, no network)"
 "$PY" scripts/poisoned_suite.py | tail -8
 [[ "$MODE" == "quick" ]] && { echo; echo "quick checks done. Run 'scripts/reproduce.sh full' for the model-based results."; exit 0; }

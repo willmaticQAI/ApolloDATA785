@@ -157,7 +157,7 @@ class UncQuery:
     def season_of(self, q: str, sport: str, kind: str) -> Optional[int]:
         if re.search(r"\bsince 20[0-3]\d\b|all[- ]time|over the years|historically", q, re.I):
             return None  # a span of seasons, not one season
-        years = [int(y) for y in re.findall(r"\b(20[0-3]\d)\b", q)]
+        years = [int(y) for y in re.findall(r"\b(19[5-9]\d|20[0-3]\d)\b", q)]
         have = self.data.seasons(kind, sport)
         if years:
             return years[0]
@@ -226,16 +226,16 @@ class UncQuery:
             return "history"
         if re.search(r"which (opponents?|teams)|toughest|struggl|best record against|most often|repeat opponents|common opponents|nemesis", ql):
             return "opponent_table"
-        if re.search(r"how many (players|athletes|people|guys|girls|student)|roster size|size of .*roster|roster (count|total|number)|players? (are )?on the roster|how big|head ?count|carried|how deep", ql):
+        if re.search(r"how many (players|athletes|people|guys|girls|student)|roster size|size of .*roster|roster (count|total|number)|players? (are )?on the roster|how big|head ?count|carried|how deep|(count|number of) (the )?(players|guys|athletes|girls)", ql):
             return "roster_count"
         if has_player and not re.search(r"who (led|has|had)|most|top\b", ql):
             if stat and re.search(r"how many|how much|total|stats?|did .* (score|have|record|throw|catch|rush)|yards|goals|assists|points|tackles|sacks", ql):
                 return "player_stat"
             return "player_info"
-        explicit_record = re.search(r"win-?loss|record\b|how many wins|wins? did|win count|games did .* win|wins?\b.*losses|win percentage|win rate|winning percentage|scoring margin|point differential|season summary", ql)
+        explicit_record = re.search(r"win[- /]?loss|\bw-l\b|\bwl\b|record\b|how many wins|wins? did|win count|games did .* win|wins?\b.*losses|win percentage|win rate|winning percentage|scoring margin|point differential|season summary", ql)
         if has_opp and not explicit_record:
             return "game_result"
-        if re.search(r"win-?loss|win/loss|tally|record\b|how many wins|wins? did|win count|games did .* win|wins?\b.*losses|how many (games|matches) (did|have|has).*(win|won|lose|lost)|win percentage|win rate|winning percentage|average scoring margin|scoring margin|point differential|season summary|how did .* (do|finish|fare)", ql):
+        if re.search(r"win[- /]?loss|\bw-l\b|tally|record\b|how many wins|wins? did|win count|games did .* win|wins?\b.*losses|how many (games|matches) (did|have|has).*(win|won|lose|lost)|win percentage|win rate|winning percentage|average scoring margin|scoring margin|point differential|season summary|how (did|'?d) .* (do|finish|fare)", ql):
             return "record"
         if has_opp and re.search(r"score|result|against|vs\.?|versus|beat|beaten|lose|lost|win|won|game|match|play", ql):
             return "game_result"
@@ -389,7 +389,7 @@ class UncQuery:
         if sport is None and re.search(r"success rate|successful play|explosive|which down|best down|worst down|each down|by down", question.lower()):
             sport = "football"
         if sport is None:
-            sport = self._sport_from_staff(question) or self._sport_from_roster(question)
+            sport = self._sport_from_staff(question) or self._sport_from_roster(question) or self._sport_from_stat(question)
         if sport is None and not re.search(r"\bunc\b|carolina|tar ?heels?|chapel hill|virginia union|vuu|a&t|aggies|coach|belichick", question.lower()):
             return {"error": "I only have data for UNC Chapel Hill football, men's lacrosse and women's lacrosse, plus Virginia Union University and North Carolina A&T "
                              "State University football. I don't have data for that."}
@@ -431,6 +431,14 @@ class UncQuery:
 
 
     # ---------------- helpers for the added intents ----------------
+    @staticmethod
+    def _sport_from_stat(q: str) -> Optional[str]:
+        """A statistic that only exists in one sport names the sport: 'rushing yards' or 'sacks' mean football; 'goals' or 'ground balls' mean lacrosse (which one is still asked)."""
+        ql = q.lower()
+        if re.search(r"rushing|passing|\bsacks?\b|tackles?|receptions?|interceptions?|quarterback|receiving|touchdown|field goals?|punt|\bsnaps?\b", ql) and not re.search(r"\bgoals?\b|assists?|ground balls?|saves?|face-?offs?|caused turnovers?|shots?\b|lacrosse|\blax\b", ql):
+            return "football"
+        return None
+
     def _sport_from_staff(self, q: str) -> Optional[str]:
         """No sport named, but a coach is: 'Is Belichick still the coach?' -> football."""
         ql = " " + _norm(q) + " "
@@ -482,7 +490,11 @@ class UncQuery:
         st = self.data.load("stats", sport, season) if season else None
         if not st:
             raise LookupError(f"No season stats for {label} {season}.")
-        ts = st["team_stats"]
+        ts = st.get("team_stats")
+        if not ts:  # added programs have play-by-play but no official season team-stat table: send down questions to the play-level answer
+            if re.search(r"\b(1st|2nd|3rd|4th|first|second|third|fourth)[- ]down|conversion", q.lower()):
+                return self._do_situational(q, sport, label, season, opp, player, stat, games)
+            raise LookupError(f"There is no official season team-stat table for {label} in this program's data. Down-and-distance success rates from the play-by-play are available.")
         if kind == "lax":
             raise LookupError("Name the team statistic, e.g. 'team goals per game' or 'faceoff percentage'.")
         ours, theirs = ts.get("our" + key + ("Conversions" if kind == "conv" else "")), ts.get("opponent" + key + ("Conversions" if kind == "conv" else ""))
@@ -756,7 +768,8 @@ class UncQuery:
                          "avg_against": round(sum(pa) / len(pa), 2), "avg_margin": round(marg, 2)})
             lines.append(f"{s}: {w}-{len(gs) - w} ({len(gs)} games), average scoring margin {marg:+.2f}")
         if not outs:
-            raise LookupError(f"No completed games for {label}" + (f" in {season}." if season else "."))
+            have_ = self.data.seasons("schedule", sport)
+            raise LookupError(f"I don't have any completed {label} games" + (f" for {season}" if season else "") + (f". My {label} data covers {have_[0]}-{have_[-1]}." if have_ else "."))
         return {"answer": f"UNC {label} record: " + "; ".join(lines) + ". (Completed games only.)", "data": outs}
 
     def _do_game_result(self, q, sport, label, season, opp, player, stat, games):
@@ -885,7 +898,7 @@ class UncQuery:
         if terms and cds and not family and "off_formation" not in f:
             have = [r_[0] for r_ in con.execute(f"SELECT off_formation FROM plays WHERE dataset IN ({','.join('?' * len(cds))}) AND off_formation IS NOT NULL GROUP BY 1 ORDER BY COUNT(*) DESC LIMIT 8", cds)] if cds else []
             raise LookupError(f"'{' / '.join(terms)}' isn't a formation in the charted data I have." + (f" Formations in it: {', '.join(have)}." if have else ""))
-        if (re.search(r"\bformations?\b|personnel|\bcoverages?\b", ql) or terms) and not charted:
+        if (re.search(r"\bformations?\b|personnel|\bcoverages?\b|\bcover[- ]?(0|1|2|3|4|6|zero|one|two|three|four|six)\b|man[- ]to[- ]man|\bman coverage|\bzone (coverage|defen[cs]e)|quarters coverage", ql) or terms) and not charted:
             raise LookupError("Formation, personnel and coverage are not in the public play-by-play, so I can't tell you how often a formation is used or how well it works. "
                               "I can give down-and-distance success rates (for example '3rd and long in 2024'), or you can upload charted plays (docs/charting_guide.md).")
         rows = _plays.situation_stats(con, f)
@@ -922,7 +935,19 @@ class UncQuery:
             if synthetic:
                 use = "SYNTHETIC DATA (simulated for testing, not real games): " + use
             return {"answer": use, "data": {"filters": {k: v for k, v in f.items()}, "n": r["n"], "total": tot, "share": r["n"] / tot}, "verbatim": True}
-        if re.search(r"how many (plays|snaps|[a-z0-9 ]{0,20} plays)|number of (plays|snaps)|play count", ql):
+        if re.search(r"how often|how many times|how much|what (percent|percentage|share)|split|ratio|\bvs\.?\b|versus|\bor\b|rate", ql) and re.search(r"\b(run|ran|running|rush(ed|ing)?|pass|passed|passing|throw|threw)\b", ql) and not re.search(r"success|explosive|yards", ql):
+            sp_ = _plays.situation_stats(con, {k: v for k, v in dict(f, dist_min=exact or f.get("dist_min"), dist_max=exact or f.get("dist_max")).items() if v is not None}, group_by=["play_type"])
+            if len(sp_) > 1 and not charted:
+                tot_ = sum(x["n"] for x in sp_)
+                bits = [f"{x['play_type']} {x['n'] / tot_ * 100:.0f}% ({x['n']})" for x in sorted(sp_, key=lambda x: -x["n"])]
+                ans_ = f"UNC football {who}, {where}, {span} ({src}): of {tot_} scored plays, " + ", ".join(bits) + ". Sacks are counted as their own type; penalties, kicks and unscored plays are left out."
+                return {"answer": ans_, "data": {"filters": {k: v for k, v in f.items()}, "split": {x["play_type"]: x["n"] for x in sp_}}, "verbatim": True}
+        if re.search(r"how many (plays|snaps|[a-z0-9 ]{0,20} plays)|number of\b.{0,30}\b(plays|snaps)|play count|\bcount\b.{0,30}\b(plays|snaps)", ql):
+            if exact and parts and any("widened" in x for x in parts):  # a count must be exact: rerun at the exact distance and say so
+                ex = _plays.situation_stats(con, dict(f, dist_min=exact, dist_max=exact))
+                r = ex[0] if ex else {"n": 0}
+                parts = [x for x in parts if "widened" not in x] + [f"exactly {exact} yards to go"]
+                where = ", ".join(parts)
             cnt = f"UNC football {who}, {where}, {span} ({src}): {r['n']} plays with a scored result. Penalties, kicks and plays without a success rating are not counted."
             return {"answer": cnt, "data": {"filters": {k: v for k, v in f.items()}, "n": r["n"]}, "verbatim": True}
         ans = (f"UNC football {who}, {where}, {span} ({src}, {yrs[2]} games): success rate {r['success_rate'] * 100:.0f}% on {r['n']} plays "

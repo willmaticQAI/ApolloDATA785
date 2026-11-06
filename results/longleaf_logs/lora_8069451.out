@@ -1,0 +1,12 @@
+name, memory.total [MiB]
+NVIDIA L40S, 46068 MiB
+train examples (turns): 1603  val: 169
+train by kind: {'lookup': 1270, 'team_lookup': 48, 'refuse_school': 43, 'refuse_scope': 5, 'analytics': 91, 'lookup_error': 40, 'team_analytics': 31, 'calculate': 56, 'refuse_injection': 7, 'refuse_medical': 4, 'identity': 7, 'refuse_betting': 1}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+train examples (turns): 1603  val: 169
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   0%|          | 1/310 [00:04<20:51,  4.05s/it]Loading weights:  58%|█████▊    | 179/310 [00:04<00:02, 59.20it/s]Loading weights:  76%|███████▋  | 237/310 [00:05<00:01, 61.79it/s]Loading weights:  88%|████████▊ | 272/310 [00:05<00:00, 64.23it/s]Loading weights:  95%|█████████▌| 296/310 [00:05<00:00, 66.42it/s]Loading weights: 100%|██████████| 310/310 [00:06<00:00, 51.28it/s]
+trainable params: 17,432,576 || all params: 1,737,460,736 || trainable%: 1.0033
+{'epoch': 1, 'last_train_loss': 0.00015174654254224151, 'val_loss': 0.02692349202295779}
+{'epoch': 2, 'last_train_loss': 2.563096313679125e-05, 'val_loss': 0.006584123411598471}
+{'epoch': 3, 'last_train_loss': 3.4025200875476e-05, 'val_loss': 0.0053994589676970945}
+saved adapter to runs/lora_r16

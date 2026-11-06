@@ -51,6 +51,10 @@ ssh <you>@longleaf.unc.edu 'cd ~/apollo && sbatch scripts/longleaf_eval.sbatch' 
 Training the adapter: `scripts/make_sft_data.py`, then `scripts/longleaf_sft.sbatch` (`scripts/train_lora.py`). The base weights are `prism-ml/Ternary-Bonsai-1.7B-unpacked`.
 The FP16 comparison is already saved in `results/hf_eval_current.json`, so the table builds without re-running it.
 
+## What is in the repo, and what is not
+In: all code, the scraped raw pages (`data/unc/raw`, 262 files), parsed data, play-by-play database, benchmark sets, the fine-tuning data (`data/sft`), the trained LoRA adapter (`runs/lora_r16`, with its training log), every result file, and the Longleaf job logs (`results/longleaf_logs`).
+Not in: the 463 MB model file (downloaded and hash-checked by `scripts/setup.sh`), the llama.cpp build, and training checkpoints other than the final adapter.
+
 ## 4. Rebuilding the data (optional)
 The repo includes the fetched UNC and team data so the results above reproduce without scraping. To refetch: `scripts/fetch_unc.py`, `scripts/fetch_unc_extra.py`,
 `scripts/fetch_teams.py`, `scripts/fetch_missing_boxscore_pages.py`. Live sites change, so refetched data (and answers about in-progress seasons) will differ from the committed snapshot.

@@ -1,0 +1,8 @@
+# Keep GitHub's language bar about the code: the scraped pages and datasets are data, not source.
+data/** linguist-vendored
+results/** linguist-generated
+demo/** linguist-generated
+docs/** linguist-documentation
+*.html linguist-detectable=false
+*.json linguist-detectable=false
+*.jsonl linguist-detectable=false

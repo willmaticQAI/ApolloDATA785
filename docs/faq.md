@@ -9,7 +9,7 @@ Ternary Bonsai 1.7B from PrismML: a 1.7-billion-parameter language model whose w
 
 **What does "quantized size" mean?**
 Quantization stores each weight with fewer bits. A normal 16-bit (FP16) copy of this model is about 3.4 GB **(measured, file size)**.
-The packed 2-bit file I run (PQ2_0 GGUF) is about 436 MiB **(measured)**, roughly 8x smaller. That is why it runs on a laptop with no GPU and no paid API.
+The packed 2-bit file I run (PQ2_0 GGUF) is 463,290,464 bytes, about 442 MiB **(measured)**, roughly 8x smaller. That is why it runs on a laptop with no GPU and no paid API.
 
 **What is a bit?**
 A bit is the smallest piece of computer data: a single 0 or 1. With n bits you can write 2^n different values. A model's "weights" are the millions of numbers
@@ -23,9 +23,9 @@ More bits means each weight can be stored more precisely, but the file is bigger
 | 16 (FP16) | 65,536 | 3.4 GB **(measured)** | Full quality, the reference |
 | 8 | 256 | about 1.7 GB (estimate) | Usually almost the same as 16-bit |
 | 4 | 16 | about 0.85 GB (estimate) | Usually a small loss |
-| 2 | 4 | about 0.43 GB (estimate); my file is 436 MiB **(measured)** | Often a large loss unless the model was built for it |
+| 2 | 4 | about 0.43 GB (estimate); my file is about 442 MiB **(measured)** | Often a large loss unless the model was built for it |
 
-The 436 MiB file is a little above the bare math because it also stores scaling numbers and some layers that are kept at higher precision (my reading of the format, not verified).
+The 442 MiB file is a little above the bare math because it also stores scaling numbers and some layers that are kept at higher precision (my reading of the format, not verified).
 
 An analogy: 16 bits is a photo with millions of colors, 8 bits is 256 colors, and 2 bits is 4 colors. Fewer colors means a smaller file, and detail gets lost.
 
@@ -74,7 +74,7 @@ Two unknowns, both specific to this model:
 2. I don't know how the fine-tuned model's size will change once it is turned back into the 2-bit format, or whether accuracy survives that step.
 
 **What are the options for keeping the size small?**
-- **Option A, separate adapter (my first try):** leave the 436 MiB base alone and load the LoRA adapter next to it at run time (llama.cpp supports this).
+- **Option A, separate adapter (my first try):** leave the 442 MiB base alone and load the LoRA adapter next to it at run time (llama.cpp supports this).
   Adapter size should be tens of MB **(estimate)**, so the total stays small. Risk: a little extra compute per token, and the adapter is trained against FP16 weights while
   running on 2-bit ones, so quality may drop.
 - **Option B, merge and re-quantize:** merge the adapter into the FP16 weights, then re-quantize to 2 bits. The file returns to about 436 MiB, but re-quantizing

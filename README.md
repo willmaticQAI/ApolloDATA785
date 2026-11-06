@@ -10,13 +10,14 @@ and analytics, tested on UNC Athletics data (football, men's and women's lacross
 
 ## Run
 ```bash
-pip install -r requirements.txt
-# start a local model server (PrismML's llama.cpp fork is required for the Bonsai GGUF format):
-llama-server -m <Ternary-Bonsai-1.7B-PQ2_0.gguf> -c 8192 --port 8080
-PYTHONPATH=src python -m apollo.cli ask "Who led UNC football in rushing yards in 2026?"
-PYTHONPATH=src python -m apollo.cli eval --variant query --cases data/benchmark/unc2_test.jsonl
-PYTHONPATH=src python -m pytest -q          # no model needed
+scripts/setup.sh                 # once: venv, PrismML llama.cpp fork (pinned), model file (463 MB, hash-checked), `apollo` command
+apollo                           # chat; starts the local model, stops it when you quit
+apollo ask "Who led UNC football in rushing yards in 2025?"
+scripts/reproduce.sh quick       # no model: 166 tests, input rules, poisoned-page suite
+scripts/reproduce.sh full        # + 8 benchmark sets, area checks, flag rate -> results/RESULTS.md
 ```
+Step by step, expected numbers and the Longleaf part: [docs/REPRODUCE.md](docs/REPRODUCE.md). Manual route: `PYTHONPATH=src python -m apollo.cli ask "..."` against a
+`llama-server -m <Ternary-Bonsai-1.7B-PQ2_0.gguf> -c 8192 --port 8080` from PrismML's fork.
 Variants: `base` (no tools), `tools`/`rag-fewshot` (structured tools, optional paper search), `query` (main system).
 
 ## UNC data
@@ -100,7 +101,7 @@ per question; its effect on the 2-bit quantized size is untested, and the shippe
 Who APOLLO is lives in `data/profile/apollo.json`; questions about APOLLO itself are answered from it, not by the model. Details: `docs/04_APOLLO_IDENTITY_AND_PERSONALITY.md`. `python -m apollo.cli chat` keeps follow-up context for the session and can save a default program and your own notes (see the doc); one-off `ask` remembers nothing.
 
 ## Command line
-After one-time setup, just type `apollo` in a terminal: it starts the local model if needed, opens the chat, and stops the model when you quit (`apollo ask "..."`, `apollo web URL`, `apollo status`, `apollo stop` also work). The launcher lives at `~/.local/bin/apollo` and uses `~/.apollo-venv`; set `APOLLO_ROOT` to point it at another copy of this folder.
+After one-time setup, just type `apollo` in a terminal: it starts the local model if needed, opens the chat, and stops the model when you quit (`apollo ask "..."`, `apollo web URL`, `apollo status`, `apollo stop` also work). The launcher is `bin/apollo` (setup links it into `~/.local/bin`) and uses `~/.apollo-venv`; set `APOLLO_ROOT` to point it at another copy of this folder.
 ```
 PYTHONPATH=src python -m apollo.cli ask "UNC football 3rd and long success rate in 2024"
 PYTHONPATH=src python -m apollo.cli chat         # interactive: follow-ups ("what about 2024?"), /default, /remember, /memory, /help

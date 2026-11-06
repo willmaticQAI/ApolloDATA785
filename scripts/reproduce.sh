@@ -2,7 +2,7 @@
 # Reproduce APOLLO's reported results.   scripts/reproduce.sh quick | full
 #   quick  no model needed, about 1-2 minutes: unit tests, input-rule regression, 40-attack poisoned-page suite
 #   full   quick + starts the local model and runs all 8 benchmark sets, the 5 area checks and the flag-rate check,
-#          then writes results/RESULTS.md (about 20-40 minutes on a laptop)
+#          then writes results/RESULTS.md (about 4-5 minutes on a laptop)
 # The FP16 base vs adapter comparison needs a GPU (UNC Longleaf): see docs/REPRODUCE.md.
 set -euo pipefail
 MODE="${1:-quick}"

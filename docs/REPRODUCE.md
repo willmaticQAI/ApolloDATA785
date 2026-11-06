@@ -25,7 +25,7 @@ apollo ask "Who led UNC football in rushing yards in 2025?"
 ## 2. Reproduce the results
 ```bash
 scripts/reproduce.sh quick    # no model, about 2 seconds: 166 unit tests, input-rule regression, 40-attack poisoned-page suite
-scripts/reproduce.sh full     # adds the 8 benchmark sets, 5 area checks and flag-rate check through the real model; writes results/RESULTS.md
+scripts/reproduce.sh full     # adds the 8 benchmark sets, the area checks and the flag-rate check through the real model (about 4-5 minutes); writes results/RESULTS.md
 ```
 `results/RESULTS.md` is built by `scripts/results_table.py` from the result files, so the numbers in the table are never typed by hand.
 
@@ -39,7 +39,7 @@ What to expect (measured on the author's laptop, current code):
 | Poisoned-page suite | 40/40 detected, 0 leaked |
 | Area checks | UNC 20/20, plays 20/20, security 20/20, identity 23/23, messy 21/21, memory 15/15 |
 
-Decoding is greedy, so repeat runs should agree; small differences can come from a different llama.cpp build or CPU/GPU backend. The area checks were written
+A fresh-clone `full` run reproduced every UNC set exactly and v3 exactly; v4 and v5 moved a few questions (v4 tool selection 0.765 here vs 0.745-0.765 across earlier runs, v5 0.759), so expect v4/v5 to differ by about 1-2 questions between runs. Decoding is greedy, so repeat runs should agree; small differences can come from a different llama.cpp build or CPU/GPU backend. The area checks were written
 while fixing problems, so they are regression checks, not blind tests.
 
 ## 3. The fine-tuning comparison (needs a GPU)

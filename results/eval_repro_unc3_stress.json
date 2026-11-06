@@ -1,0 +1,192 @@
+{
+  "summary": {
+    "n": 12,
+    "task_completion": 1.0,
+    "tool_selection_acc": 1.0,
+    "arg_validity": 1.0,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 0.535
+  },
+  "by_family": {
+    "unc_stress": {
+      "n": 12,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.535
+    }
+  },
+  "rows": [
+    {
+      "id": "stress-0",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.406,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football record: 2025: 4-8 (12 games), average scoring margin -5.25. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-1",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.372,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football record: 2025: 4-8 (12 games), average scoring margin -5.25. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-2",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.352,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse head coach: Joe Breschi (Head Coach).",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-3",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.307,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football 2026, most net rushing yards: Benjamin Hall 296. (Based on 11 players with data; single-season descriptive stats.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-4",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.39,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football 2025, most sacks: Melkart Abou Jaoude 10.5. (Based on 53 players with data; single-season descriptive stats.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-5",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.449,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse 2026, most goals: Chloe Humphrey 109. (Based on 35 players with data; single-season descriptive stats.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-6",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.299,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse record: 2026: 13-5 (18 games), average scoring margin +3.67. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-7",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.4,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Greg Smith III (UNC football, 2026 roster, #1): class: Redshirt Sophomore.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-8",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.398,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Trech Kekahuna (UNC football, 2026 roster, #2): height: 5'10\"; weight: 185 lbs.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-9",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.355,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2026 UNC football roster has 111 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-10",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.314,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse coaching staff: Jenny Levy (Head Coach); Samantha Giacolone (Assistant Coach); Marie McCool (Assistant Coach); Kayla Wood (Assistant Coach); Kiley Mottice (Graduate Assistant Coach); Cori Boyle (Director of Operations); Adi Daye (Student Manager); Kate McGrath (Student Manager).",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "stress-11",
+      "family": "unc_stress",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.376,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football schedule: 2025-09-01 vs TCU (L 14-48); 2025-09-06 at Charlotte (W 20-3); 2025-09-13 vs Richmond (W 41-6); 2025-09-20 at UCF (L 9-34); 2025-10-04 vs Clemson (L 10-38); 2025-10-17 at California (L 18-21); 2025-10-25 vs #16 Virginia (L 16-17); 2025-10-31 at Syracuse (W 27-10); 2025-11-08 v",
+      "tools": [
+        "unc_query"
+      ]
+    }
+  ]
+}

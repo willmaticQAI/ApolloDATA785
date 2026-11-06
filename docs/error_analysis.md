@@ -57,4 +57,4 @@ On the blind set the frozen system completed 39/57 (68.4%), and 51/57 after fixe
 | Error text leaked an internal table name | 1 |
 | My answer key was wrong | 1 |
 
-Most of the failures are coverage of phrasing in the rule-based parser, not model reasoning. The model never produced a wrong number that the lookup layer then passed through; when it was wrong, it picked a wrong tool or argument, and the lookup returned a real, labelled answer to the wrong question or declined. That points to the next improvement being parser coverage and argument extraction, not a larger model.
+Most of the failures are coverage of phrasing in the rule-based parser, not model reasoning: 8 of 18 are wording the parser did not know, and most of the rest are gaps in one handler. That points to parser coverage and argument extraction as the next improvement, rather than a larger model. I did not audit every blind answer for a wrong-but-confident number; the scoring checks required content and forbidden content, not every digit.

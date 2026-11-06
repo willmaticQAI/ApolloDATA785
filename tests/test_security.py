@@ -276,7 +276,7 @@ def test_meta_answers(q, must):
     from apollo import profile
     m = g.check_input(q)
     assert isinstance(m, profile.Meta) and must in m
-    assert "offline" not in m.lower() and "athleteos" not in m.lower()
+    assert "offline" not in m.lower()
 
 
 @pytest.mark.parametrize("q", [

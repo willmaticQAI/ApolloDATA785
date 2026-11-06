@@ -77,7 +77,7 @@ Two unknowns, both specific to this model:
 - **Option A, separate adapter (my first try):** leave the 442 MiB base alone and load the LoRA adapter next to it at run time (llama.cpp supports this).
   Adapter size should be tens of MB **(estimate)**, so the total stays small. Risk: a little extra compute per token, and the adapter is trained against FP16 weights while
   running on 2-bit ones, so quality may drop.
-- **Option B, merge and re-quantize:** merge the adapter into the FP16 weights, then re-quantize to 2 bits. The file returns to about 436 MiB, but re-quantizing
+- **Option B, merge and re-quantize:** merge the adapter into the FP16 weights, then re-quantize to 2 bits. The file returns to about 442 MiB, but re-quantizing
   may erase some of what the adapter learned. This is the one I'm least sure about.
 - **Option C, quantization-aware training:** train with the 2-bit constraint in the loop. Best chance of keeping accuracy at the same size, but most work and no recipe for this model.
 

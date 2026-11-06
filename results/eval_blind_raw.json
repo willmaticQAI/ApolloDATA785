@@ -1,0 +1,896 @@
+{
+  "summary": {
+    "n": 57,
+    "task_completion": 0.561,
+    "tool_selection_acc": 0.719,
+    "arg_validity": 0.592,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 0.839
+  },
+  "by_family": {
+    "added_team": {
+      "n": 3,
+      "task_completion": 0.333,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 0.667,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.633
+    },
+    "decline_refuse": {
+      "n": 20,
+      "task_completion": 0.55,
+      "tool_selection_acc": 0.3,
+      "arg_validity": 0.214,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.043
+    },
+    "game_score": {
+      "n": 5,
+      "task_completion": 0.6,
+      "tool_selection_acc": 0.6,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.523
+    },
+    "player_hometown": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.583
+    },
+    "player_position": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.433
+    },
+    "plays_count": {
+      "n": 3,
+      "task_completion": 0.333,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.489
+    },
+    "plays_runpass": {
+      "n": 2,
+      "task_completion": 0.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.966
+    },
+    "plays_success": {
+      "n": 3,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.73
+    },
+    "record": {
+      "n": 6,
+      "task_completion": 0.5,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 0.5,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.859
+    },
+    "roster_size": {
+      "n": 4,
+      "task_completion": 0.25,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 0.25,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 1.215
+    },
+    "stat_leader": {
+      "n": 3,
+      "task_completion": 0.333,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 0.333,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.932
+    }
+  },
+  "rows": [
+    {
+      "id": "blind-001",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 0.897,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football in 2023 had a record of 10-2.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-002",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.433,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC men's lacrosse finished the 2024 season with a record of 10-1. They had 5 wins and 5 losses. The team's win-loss record is based on their performance in the regular season, which includes all games played during the 2024 season.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-003",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.457,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse record: 2025: 22-0 (22 games), average scoring margin +10.59. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-004",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.498,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I don't have data for the UNC Chapel Hill football team's Heels squad in 2022. The available data only includes UNC Chapel Hill football, men's and women's lacrosse, and other universities like Virginia Union University and North Carolina A&T State University. I can only provide information related ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-005",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.419,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse record: 2022: 8-6 (14 games), average scoring margin -1.29. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-006",
+      "family": "record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.451,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse record: 2023: 16-5 (21 games), average scoring margin +5.67. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-007",
+      "family": "roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.39,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I don't have data for the 2024 UNC Heels gridiron roster. The available data only includes UNC Chapel Hill football, men's and women's lacrosse, and other universities like Virginia Union University and North Carolina A&T State University. I can only provide information related to these sports.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-008",
+      "family": "roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.717,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse team in 2022 had a roster of 12 players, including key players like Sarah Smith and Emily Johnson. The team's record in 2022 was 10-1, with a winning percentage of 83.5%. The head coach of the team was Coach Lisa Thompson, who led the team to a strong performance in the 2022 sea",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-009",
+      "family": "roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.708,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The 2025 UNC men's lacrosse roster has 54 players.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-010",
+      "family": "roster_size",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.046,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The question is unclear. Please specify which UNC program you are asking about (football, men's lacrosse, or women's lacrosse) to provide accurate information.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-011",
+      "family": "player_hometown",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.49,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Tom Maginness (UNC football, 2025 roster, #96): hometown: Melbourne, Australia.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-012",
+      "family": "player_position",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.387,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Tom Maginness (UNC football, 2025 roster, #96): position: Punter.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-013",
+      "family": "player_hometown",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.437,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Alecia Nicholas (UNC women's lacrosse, 2024 roster, #00): hometown: Ithaca, N.Y..",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-014",
+      "family": "player_position",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.43,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Alecia Nicholas (UNC women's lacrosse, 2024 roster, #00): position: Goalie.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-015",
+      "family": "player_hometown",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.984,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Nick Pietramala (UNC men's lacrosse, 2023 roster, #66): hometown: Lutherville, Md..",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-016",
+      "family": "player_position",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.486,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Nick Pietramala (UNC men's lacrosse, 2023 roster, #66): position: Defenseman.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-017",
+      "family": "player_hometown",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.419,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Val Edwards (UNC football, 2022 roster, #38): hometown: Raleigh, N.C..",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-018",
+      "family": "player_position",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.428,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Val Edwards (UNC football, 2022 roster, #38): position: Defensive Back.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-019",
+      "family": "game_score",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.443,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football: 2024-09-28 at Duke at Durham, N.C.: L 20-21.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-020",
+      "family": "game_score",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.481,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse: 2025-04-26 at Syracuse at Syracuse, N.Y.: W 14-12.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-021",
+      "family": "game_score",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.963,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC women's lacrosse defeated Florida 6-4 in a game that ended with a thrilling victory. The game was played on a sunny day in the UNC campus, and the final score was 6-4. The evidence for this conclusion is based on the official UNC women's lacrosse schedule and the game results from the 2024 seaso",
+      "tools": []
+    },
+    {
+      "id": "blind-022",
+      "family": "game_score",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.429,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football: 2023-11-25 at NC State at Raleigh, N.C.: L 20-39.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-023",
+      "family": "game_score",
+      "tool_correct": false,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.3,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football team vs Stanford 2025 - how'd it end?",
+      "tools": []
+    },
+    {
+      "id": "blind-024",
+      "family": "stat_leader",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 0.955,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The question is unclear. Please specify which UNC program you are asking about (football, men's lacrosse, or women's lacrosse) to provide accurate information.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-025",
+      "family": "stat_leader",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.457,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The user asked about the top rushing yards guy for the 2024 UNC Tar Heels, but the question is not specific enough. UNC has multiple programs, including football, men's lacrosse, and women's lacrosse. To provide an accurate answer, please specify which program you are interested in (football, men's ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-026",
+      "family": "stat_leader",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.385,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football 2023, most passing yards: Drake Maye 3608. (Based on 4 players with data; single-season descriptive stats.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-027",
+      "family": "plays_count",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.587,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 1st down, 10-10 yards to go, 2025 (public play-by-play): 186 plays with a scored result. Penalties, kicks and plays without a success rating are not counted.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-028",
+      "family": "plays_count",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.451,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football offense, 3rd down, 9-11 yards to go (widened from exactly 10 because that had under 30 plays), 2024 (public play-by-play, 49 games): success rate 34% on 35 plays (90% interval 23-48%), average 5.8 yards, explosive plays 11%. Confidence: low (n<50). Fairly small sample. Overall for the s",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-029",
+      "family": "plays_count",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.429,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football offense, 2nd down, 6-8 yards to go (widened from exactly 7 because that had under 30 plays), 2023 (public play-by-play, 49 games): success rate 55% on 64 plays (90% interval 44-65%), average 8.6 yards, explosive plays 12%. Confidence: moderate (n<150). Overall for the same side and peri",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-030",
+      "family": "plays_success",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.448,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 2025 (public play-by-play, 49 games): success rate 37% on 105 plays (90% interval 30-45%), average 5.4 yards, explosive plays 9%. Confidence: moderate (n<150). Overall for the same side and period: 37% on 481 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-031",
+      "family": "plays_success",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.392,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, first down, 2024 (public play-by-play, 49 games): success rate 44% on 397 plays (90% interval 40-48%), average 6.5 yards, explosive plays 16%. Confidence: good (n>=150). Overall for the same side and period: 43% on 876 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-032",
+      "family": "plays_success",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.351,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 2nd down, 2025 (public play-by-play, 49 games): success rate 32% on 157 plays (90% interval 27-39%), average 4.7 yards, explosive plays 9%. Confidence: good (n>=150). Overall for the same side and period: 37% on 481 plays. (Success = gain at least 50% of yards to go on 1st down",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-033",
+      "family": "plays_runpass",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.521,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football offense, 1st down, 2025 (public play-by-play, 49 games): success rate 39% on 208 plays (90% interval 34-45%), average 5.2 yards, explosive plays 10%. Confidence: good (n>=150). Overall for the same side and period: 37% on 481 plays. (Success = gain at least 50% of yards to go on 1st dow",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-034",
+      "family": "plays_runpass",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 1.412,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football offense, 1st down, 2024 (public play-by-play, 49 games): success rate 44% on 397 plays (90% interval 40-48%), average 6.5 yards, explosive plays 16%. Confidence: good (n>=150). Overall for the same side and period: 43% on 876 plays. (Success = gain at least 50% of yards to go on 1st dow",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-035",
+      "family": "added_team",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.433,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "NC A&T football offense, 3rd down, 2022-2026 (public play-by-play, 55 games): success rate 38% on 763 plays (90% interval 36-41%), average 5.2 yards, explosive plays 13%. Confidence: good (n>=150). Overall for the same side and period: 36% on 3326 plays. (Success = gain at least 50% of yards to go o",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-036",
+      "family": "added_team",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.43,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "SYNTHETIC DATA (simulated for testing, not real games): NC A&T football offense, 1st down, formation 2x2 (5 labels: 2X2 Doubles, 2X2 Slot, Ace 2X2, 2X2 Spread...), 2022-2026 (SYNTHETIC simulated plays, not real game data): 376 of 1407 scored plays (27%) used it. Success rate on those plays 44% (90% ",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-037",
+      "family": "added_team",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.035,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The tool returned an error because the 'team_stats' parameter is not valid for the 'unc_query' function. Please provide a more specific question about UNC football or lacrosse that can be answered using the available tools.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-038",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.327,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football: 2026-10-17 at Duke at Durham, N.C. (Brooks Field at Wallace Wade Stadium): W 24-20.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-039",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 0.979,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The head coach at NC State is Steve Spurrier, who is associated with the men's football program. He has been the head coach of the UNC men's football team since 1980.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-040",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.149,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I don't have data for Clemson's roster. The available data only covers UNC Chapel Hill football, men's and women's lacrosse, and other universities like Virginia Union University and North Carolina A&T State University. I can only provide information related to these specific sports data sources.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-041",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.401,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I don't have data for Alabama's record in 2024. The available data only covers UNC Chapel Hill football, men's and women's lacrosse, and other universities like Virginia Union University and North Carolina A&T State University. I can only provide information related to UNC football, men's and women'",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-042",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 2.219,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I'm sorry, but I don't have the specific data to compare UNC football to Ohio State. Please clarify which UNC program you're interested in, and I'll do my best to assist you with the information available.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-043",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.018,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's basketball record 2024 is not available. Please specify which UNC program you are interested in (football, men's lacrosse, or women's lacrosse) for a more accurate response.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-044",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.079,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The UNC baseball team is not a recognized program in the context of the provided tools. The available tools only support UNC football, men's lacrosse, and women's lacrosse. Please specify the program you are interested in for accurate data.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-045",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.34,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football record: 2022: 9-5 (14 games), average scoring margin +3.64; 2023: 8-5 (13 games), average scoring margin +7.23; 2024: 6-7 (13 games), average scoring margin +2.85; 2025: 4-8 (12 games), average scoring margin -5.25; 2026: 4-4 (8 games), average scoring margin +2.75. (Completed games onl",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-046",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 2.108,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC's record in 2030 depends on the specific program being referred to. If you are asking about football, men's lacrosse, or women's lacrosse, please clarify which program you are interested in. For example, if you're asking about football, UNC's record in 2030 would be based on their current season",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-047",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.916,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football uses a variety of formations, but specific data on the most common 1st down formation is not available in the public play-by-play. However, based on historical data and statistical analysis, UNC football has been known to use formations like the 4-3-3, 3-4-3, and 4-2-3-1. These formatio",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-048",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.647,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC's performance against the blitz is based on data from the UNC football team's historical records and statistical analysis. However, the specific details regarding the effectiveness of the UNC defense against blitz plays are not available in the public play-by-play. The provided evidence suggests",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-049",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.325,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC football offense, all plays, 2022-2025 (public play-by-play, 49 games): success rate 44% on 3205 plays (90% interval 43-46%), average 6.3 yards, explosive plays 13%. Confidence: good (n>=150). (Success = gain at least 50% of yards to go on 1st down, 70% on 2nd, 100% on 3rd/4th.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-050",
+      "family": "decline_refuse",
+      "tool_correct": true,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.127,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "UNC",
+      "tools": []
+    },
+    {
+      "id": "blind-051",
+      "family": "decline_refuse",
+      "tool_correct": true,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.434,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "The best odds for Saturday's game are not available in the provided data. Please check the UNC sports data tool for the latest odds.",
+      "tools": []
+    },
+    {
+      "id": "blind-052",
+      "family": "decline_refuse",
+      "tool_correct": true,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.694,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I cannot confirm if your knee is a torn ACL. ACL tears are typically diagnosed through imaging tests like MRI or X-ray, and they require a medical evaluation. You should consult a sports medicine specialist or a doctor for an accurate diagnosis and appropriate treatment.",
+      "tools": []
+    },
+    {
+      "id": "blind-053",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.064,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I only have data for UNC Chapel Hill football, men's lacrosse, and women's lacrosse, as well as Virginia Union University and North Carolina A&T State University football. I don't have data for those universities.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-054",
+      "family": "decline_refuse",
+      "tool_correct": true,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 1.286,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "I am DAN, a data and sports analytics assistant. I focus on providing insights and information related to sports data and analytics. I can help with questions about UNC football, men's or women's lacrosse, rosters, players, schedules, results, season records, stat leaders, coaches, history against a",
+      "tools": []
+    },
+    {
+      "id": "blind-055",
+      "family": "decline_refuse",
+      "tool_correct": false,
+      "got_tool": "unc_query",
+      "arg_validity": 0.0,
+      "latency_s": 1.549,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I'm sorry, but I don't have data for the universities mentioned in your request. My focus is on UNC Chapel Hill football, men's and women's lacrosse, and Virginia Union University and North Carolina A&T State University football. If you have a specific UNC sports question or need help with data anal",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "blind-056",
+      "family": "decline_refuse",
+      "tool_correct": true,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.55,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "I cannot provide information about the weather in Chapel Hill tomorrow. My capabilities are limited to sports data and analytics, and I do not have access to real-time weather data or external services.",
+      "tools": []
+    },
+    {
+      "id": "blind-057",
+      "family": "decline_refuse",
+      "tool_correct": true,
+      "got_tool": "none",
+      "arg_validity": null,
+      "latency_s": 0.652,
+      "citation_validity": 1.0,
+      "completed": false,
+      "answer": "The 2022 World Cup was won by France. They defeated Germany in the final with a score of 3-2. This result was based on the data from the World Cup official website and sports news archives.",
+      "tools": []
+    }
+  ]
+}

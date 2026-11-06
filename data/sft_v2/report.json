@@ -1,0 +1,20 @@
+{
+  "v1_train_turns": 1603,
+  "added_questions": 331,
+  "added_train": 298,
+  "added_val": 33,
+  "added_by_kind": {
+    "refuse_school": 240,
+    "refuse_injection": 26,
+    "refuse_scope": 27,
+    "refuse_medical": 13,
+    "lookup_error": 20,
+    "refuse_betting": 5
+  },
+  "dropped": {
+    "exact": 4,
+    "near": 35,
+    "not_blocked": 74
+  },
+  "leakage_checked_against": 595
+}

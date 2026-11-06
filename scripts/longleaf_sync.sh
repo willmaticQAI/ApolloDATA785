@@ -5,4 +5,4 @@ set -e
 cd "$(dirname "$0")/.."
 rsync -azR -e "ssh -S $HOME/.ssh/sockets/longleaf" --exclude .git --exclude __pycache__ --exclude .pytest_cache \
   --exclude 'scripts/walkthrough/build' --exclude demo --exclude 'runs/*/checkpoint-*' \
-  ./src ./scripts ./data ./tests ./runs/lora_r16 ${LONGLEAF_USER:-$USER}@longleaf.unc.edu:apollo/ 2>&1 | tail -3
+  ./src ./scripts ./data ./tests ./runs/lora_r16 ./data/blind ${LONGLEAF_USER:-$USER}@longleaf.unc.edu:apollo/ 2>&1 | tail -3

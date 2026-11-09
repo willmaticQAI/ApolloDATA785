@@ -55,57 +55,102 @@ I have not compared against a larger model, so I can't say how much accuracy the
 **Does the model's speed suffer?**
 No. Average latency was about 0.4 to 0.6 seconds per question on the benchmark **(measured)**, because the parser and guardrails do most of the work.
 
+## How the system was built
+
+**What is the architecture in one paragraph?**
+A question goes through input guardrails, then a bounded agent loop (at most 3 tool calls) around Ternary Bonsai 1.7B. The model only emits JSON actions. Schema-validated code runs the tools. The main tool, `unc_query`, takes the question as written and a rule-based parser extracts sport, season, player and stat, then runs SQL or a lookup over the collected data. Output checks scrub the final answer. Every answer states its sample size and source.
+
+**Why one tool that takes the whole question instead of many tools with arguments?**
+**(measured)** Asking the 1.7B model to fill in several structured arguments (sport, season, stat, player) failed: accuracy on 66 held-out UNC questions was 9%. With one natural-language tool plus the parser it was 97%. The model's job shrinks to choosing the tool and passing the question through.
+
+**What does the model do, then, versus the rules?**
+The model chooses the action and writes the explanation. Rules do the lookup, the safety checks and the forced lookup for UNC questions. With the rules switched off, the model alone completes about 72% of the benchmark; with them on, 100%. The deep learning contribution is measured by that gap (see below).
+
+**How was it tested?**
+Eight benchmark sets (289 questions) that I wrote and tuned against, so they compare systems but are not an honest accuracy. A separate 57-question blind set was written after the code was frozen (git tag `blind-freeze`) and scored once. Everything is in `results/`, and `scripts/reproduce.sh full` rebuilds the tables from a fresh clone in about 4 minutes.
+
 ## Fine-tuning
 
-**Has fine-tuning been done?**
-Yes. A LoRA adapter (rank 16) was trained on UNC Longleaf on the unpacked FP16 model and scored against the FP16 base model on 8 benchmark sets with the same agent
-**(measured, `results/hf_eval_current.json`, re-run on the current code)**. The adapter was identical to the base on the five UNC sets and v3. On v4 and v5 argument validity rose
-(v5 0.500 to 0.615, v4 0.615 to 0.643) while tool selection stayed flat; with 51 and 54 questions per set that is suggestive, not proven. The 2-bit model matched FP16 within 1-2 points.
-The deterministic parser and guardrails carry most of the accuracy, so there was little for the adapter to add. I did not test the adapter after converting to the 2-bit format.
+**What was fine-tuned and how?**
+A LoRA adapter (rank 16, 17.4M trainable parameters out of 1.7B, 3 epochs, learning rate 2e-4, seed 7) on the unpacked FP16 copy of Ternary Bonsai (`prism-ml/Ternary-Bonsai-1.7B-unpacked`), on UNC's Longleaf GPU cluster. LoRA trains small add-on matrices instead of all the weights, so it fits on one GPU.
 
-**What do you plan to fine-tune, and why?**
-Supervised fine-tuning (SFT) with LoRA so the model writes the structured tool call itself and follows the refusal behavior, instead of relying on rules for
-everything. LoRA trains small adapter matrices rather than all 1.7B weights, which fits UNC's Longleaf cluster easily. Longleaf training itself is well established.
+**What was the training data?**
+Supervised examples (question, then the JSON tool call or the refusal) generated from the project's own lookup code and from the guardrail messages. v1: 1,603 training turns, only about 60 of them refusals. v2: v1 plus 298 more training turns of refusals, out-of-scope, injection and lookup-error cases. Every example was checked against all benchmark and blind questions to avoid leakage (v2 dropped 4 exact and 35 near duplicates).
 
-**What is the actual problem then?**
-Two unknowns, both specific to this model:
-1. There are no published instructions for fine-tuning Ternary Bonsai. The released weights are already quantized, so it is unclear whether LoRA should train on
-   the FP16 version, the packed one, or need quantization-aware training.
-2. I don't know how the fine-tuned model's size will change once it is turned back into the 2-bit format, or whether accuracy survives that step.
+**Why did you make a v2?**
+The first comparison showed the adapter did nothing in the full system. The raw comparison (guardrails off) showed the base model's real weakness was declining, and v1 had too few refusal examples. v2 targets exactly that. I built it after seeing those failures, which is a limit on how much to read into it (see below).
+
+**What did fine-tuning change?** **(measured, `results/STATS.md`)**
+Task completion on 289 benchmark questions, FP16:
+
+| | Guardrails off | Full system |
+|---|---|---|
+| Base | 0.716 | 1.000 |
+| + adapter v1 | 0.834 | 1.000 |
+| + adapter v2 | 0.907 | 1.000 |
+
+Base to v1 is +0.118 (95% interval +0.076 to +0.159, p about 1e-7); v1 to v2 is +0.073 (p about 6e-6). In the full system nothing changes, because the rules already catch what the adapter learned. Tool selection moves the same way raw (0.682, 0.737, 0.810).
+
+**What does "guardrails off" mean exactly?**
+Same model, same prompt, same tool. Removed: input checks, forced lookups, the profile route and output checks. Kept: passing the user's wording into the tool. It isolates what the model can do by itself.
+
+**Did the adapter help on the held-out blind set?**
+Guardrails off, completion: base 0.772, v1 0.860, v2 0.912. Base to v2 is +0.140 (p = 0.02). The v1 to v2 step alone is not significant at 57 questions (p = 0.38). Tool selection base to v2: 0.719 to 0.895 (p = 0.006). These model comparisons ran on code that had post-hoc parser fixes, so they compare models, not the frozen score.
+
+**So is the adapter useful?**
+For the shipped agent, no measurable gain: the rules plus the base model already complete everything on the benchmark. Its value is that the model itself learns to decline other-school, out-of-scope and injection questions, which is the deep learning contribution. The honest summary is "it helps the model, not the product".
+
+**Where does the adapter still fail?**
+With guardrails off, v2 still misses 17 of 41 other-school questions and all 5 "this is not in the public data" questions. Those need the lookup layer, which is why the rules stay.
+
+**What are the limits of the fine-tuning result?**
+- The data is templated, so training loss is near zero (about 1e-4). Validation loss for v2 went from 0.0036 to 0.0011, which is fit to the templates, not general language skill.
+- v2 was designed after seeing the raw failures, and shares phrasing with the benchmark refusal families.
+- The result is FP16 only. I did not test whether the adapter survives conversion back to the 2-bit format, and the shipped model is the unmodified 2-bit base.
+- One seed, greedy decoding, small sets.
+
+**How do you know 2-bit costs nothing?**
+**(measured)** On the full system, 2-bit and FP16 base complete the same 289 questions (tool selection 0.882 vs 0.875, p = 0.5). With guardrails off, 2-bit scores 0.744 and FP16 0.716 (the 2-bit model is, if anything, a little better, p = 0.04).
+
+**Was there a fine-tuning guide for this model?**
+No. That was the stated challenge. The approach was standard LoRA on the FP16 copy; it worked in the sense that training ran and the adapter measurably changed behavior, but I have not proven it carries over to the 2-bit file.
 
 **What are the options for keeping the size small?**
-- **Option A, separate adapter (my first try):** leave the 442 MiB base alone and load the LoRA adapter next to it at run time (llama.cpp supports this).
-  Adapter size should be tens of MB **(estimate)**, so the total stays small. Risk: a little extra compute per token, and the adapter is trained against FP16 weights while
-  running on 2-bit ones, so quality may drop.
-- **Option B, merge and re-quantize:** merge the adapter into the FP16 weights, then re-quantize to 2 bits. The file returns to about 442 MiB, but re-quantizing
-  may erase some of what the adapter learned. This is the one I'm least sure about.
-- **Option C, quantization-aware training:** train with the 2-bit constraint in the loop. Best chance of keeping accuracy at the same size, but most work and no recipe for this model.
-
-**How will you know which one worked?**
-Same benchmarks, same scoring, before and after: the 66 UNC questions, plus the fresh guardrail sets. I will report file size, accuracy and latency for each option, and
-train only on data that is checked not to contain benchmark questions (a leakage check).
-
-**What if fine-tuning doesn't help?**
-That is still a result. The system already works without it, and the report can say what was tried and what blocked it. The rubric asks for analysis,
-not a guaranteed win.
+- **Separate adapter:** keep the 442 MiB base and load the roughly 70 MB adapter at run time. Risk: it was trained against FP16 weights, so quality may drop on 2-bit.
+- **Merge and re-quantize:** merge into FP16, then re-quantize to 2-bit. Size returns to about 442 MiB, but re-quantizing may erase what was learned. Untested.
+- **Quantization-aware training:** best chance of keeping accuracy, most work, no recipe for this model.
 
 ## Results and limits
 
 **How accurate is it?**
-UNC data questions: 99% on 66 questions **(measured)**. Guardrails: 57% to 100% on the set I tuned on; 88% and 91% on the first run of two fresh sets **(measured)**. Those fresh-set numbers are the honest ones.
+Three different numbers, and they mean different things:
+- Tuned benchmarks: 100% completion across 289 questions. I tuned against these, so this is a regression check, not accuracy.
+- Fresh sets, first run: 88% and 91% (before fixes).
+- Blind set, scored once on frozen code: 39 of 57 (68.4%). After fixes I made while looking at the failures: 51 of 57 (89.5%), clearly labeled post-hoc. The blind 68% is the honest held-out number.
+
+**Why is the blind score so much lower than the benchmarks?**
+The benchmark questions were written by the same person who built the parser. The blind questions were generated from the raw data with different wording. Most of the 18 failures were wording the parser had never seen (8), plus a few unsupported question types and two deliberate cautious refusals. One failure was my own wrong answer key.
+
+**What did the guardrails buy?** **(measured)**
+Guardrails off vs on, pooled over 289 questions: completion 0.744 to 1.000 (+0.256, 95% interval +0.208 to +0.308, p about 1e-22) and tool selection 0.696 to 0.882. On the blind set: 56% raw vs 68% guarded on the frozen code. Declines: 11 of 20 raw vs 18 of 20 guarded.
 
 **Why not trust the 100%?**
-I wrote the rules after seeing those failures, so the set is used up. Only first runs on fresh questions count.
+The fixes were written after seeing those failures, so the set is used up. Only first runs on fresh or blind questions count.
 
 **What are the biggest weaknesses?**
-- Small benchmarks, my own questions, keyword-based scoring, single runs at temperature 0.
-- The parser does much of the work, so accuracy depends on its rules.
-- Guardrails are rules, so a creative rephrasing can get through. The 91% run found real gaps.
-- The model sometimes skips the lookup. I added a forced lookup for UNC questions to catch this.
+- Small benchmarks I wrote myself, keyword-based scoring, single runs at temperature 0.
+- The parser does much of the work, so accuracy depends on its rules and on wording it has seen.
+- Guardrails are rules, so a creative rephrasing can get through. The blind set found real gaps.
+- The blind set is the author's design. An independent set of questions from someone else would be a stronger test.
 
 **Is this really deep learning if rules do the work?**
-Fair challenge. The model chooses the action and writes the answer; rules handle lookup and safety. Fine-tuning is the deep learning contribution that would
-move more of that work into the model, which is why it is the next step.
+Fair challenge. The answer is in the numbers: the model carries the action choice and the explanation, and fine-tuning measurably moves its standalone behavior (0.72 to 0.91 completion without rules). The final product still leans on rules for reliability, and I say so. The contribution is the measured gap and how much of it fine-tuning closes, not a claim that the model is sufficient alone.
+
+**How reproducible is it?**
+`scripts/setup.sh` builds the pinned llama.cpp fork and downloads the model with a SHA-256 check. `scripts/reproduce.sh quick` runs the tests and security suites; `full` reruns all eight sets and rebuilds `results/RESULTS.md` (4 minutes 19 seconds from a fresh clone). Training and the FP16 evaluation are on Longleaf (`scripts/longleaf_*.sbatch`, logs in `results/longleaf_logs/`). Python dependencies are pinned in `requirements*.txt`.
+
+**What would you do next?**
+Test the adapter after re-quantizing to 2-bit, get an independent blind set written by someone else, and widen the parser to the wording the blind set exposed.
 
 ## Tools and the data pipeline
 

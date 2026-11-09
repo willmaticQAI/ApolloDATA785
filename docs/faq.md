@@ -2,6 +2,22 @@
 
 Numbers marked **(measured)** come from runs in this repo. Numbers marked **(estimate)** are my expectations, not results.
 
+## Quick answers
+
+**What kind of model is this?**
+Ternary Bonsai 1.7B, from PrismML. It is a small decoder-only language model (a transformer, like GPT or Qwen) with about 1.7 billion parameters. "Ternary" means each weight is stored as one of three values (-1, 0, +1) with a scale factor, which is why the file is only about 442 MiB in the 2-bit format I run, versus about 3.4 GB at 16-bit. It is a general chat/instruct model, not a sports model: it was not trained on sports data, and everything sports-specific comes from the tools and my data. I serve it locally with PrismML's fork of llama.cpp. For fine-tuning I used its unpacked FP16 copy (`prism-ml/Ternary-Bonsai-1.7B-unpacked`).
+
+**How big is the dataset?**
+There are three different datasets, and it helps to keep them apart:
+
+| Dataset | Size | What it is |
+|---|---|---|
+| Sports data the tools query | about 670 MB in `data/`; about 41,000 play-by-play rows; 3 UNC programs plus Virginia Union and N.C. A&T (the added programs partly synthetic and labeled) | Rosters, schedules, coaches, season stats, box scores, play-by-play, collected from public athletics sites. This is what answers questions; the model never trains on it |
+| Fine-tuning data | v1: 1,603 train and 169 validation examples; v2: 1,919 train and 204 validation | Question-to-JSON-tool-call or refusal pairs, generated from my own lookup code, checked for leakage against the test questions |
+| Evaluation questions | 289 benchmark questions (8 sets) plus 57 blind questions | Written by me; the blind set was written after freezing the code |
+
+So the model is small, the fine-tuning set is small (a couple thousand templated examples), and the data it looks up is larger but kept outside the model.
+
 ## The model and its size
 
 **What is the model?**

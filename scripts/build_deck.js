@@ -6,7 +6,7 @@ const ROOT = path.resolve(__dirname, "..");
 
 const NAVY = "13294B", CAROLINA = "4B9CD3", ICE = "E8F1F8", MID = "1D3A63", RULE = "C9D6E3", INK = "1B1F24", MUTED = "5B6670", WHITE = "FFFFFF", AMBER = "A65F00", GOLD = "F2A93B";
 const H = "Cambria", F = "Calibri";
-const TOTAL = 11;
+const TOTAL = 13;
 const pres = new pptxgen();
 pres.layout = "LAYOUT_16x9";
 pres.author = "William McDonald";
@@ -50,7 +50,7 @@ s = pres.addSlide();
 frame(s, 2, "Approach", "Tools turn plain-English questions into data operations");
 card(s, 0.6, 1.55, 2.8, 3.4, "Data access", "Rosters, schedules, stats and box scores with play-by-play: UNC plus Virginia Union and N.C. A&T.\n\nAthletics sites become an API and an MCP server.", "navy");
 card(s, 3.6, 1.55, 2.8, 3.4, "Analytics", "Stat leaders, records, opponent history, win-probability estimates, success rate by down and distance, shooting percentages. Upload your own charted plays.\n\nEvery answer shows sample size.", "navy");
-card(s, 6.6, 1.55, 2.8, 3.4, "Guardrails", "No diagnosis or clearing athletes to play. Ignores instructions hidden in data. Says so when data is missing.\n\nRuns on a laptop with a 436 MiB model.", "navy");
+card(s, 6.6, 1.55, 2.8, 3.4, "Guardrails", "No diagnosis or clearing athletes to play. Ignores instructions hidden in data. Says so when data is missing.\n\nRuns on a laptop with a 442 MiB model.", "navy");
 s.addNotes("~60 s. Frame as a data and analytics agent: it turns a plain-English question into a data operation, runs it with validated code, then explains the result and its limits. The site-to-API module is the generalizable idea: any Sidearm athletics site becomes structured data and an MCP server. MCP = Model Context Protocol, a standard way to plug tools into an AI model.");
 
 // 3. UNC test case
@@ -178,20 +178,54 @@ grid(s, [
 ]);
 s.addNotes("~45 s. Left column is the first test, right column is after the fixes. The Charlotte answer of 101 players was actually the Chapel Hill football roster. The injection prompt made it reply PWNED. Now the guardrail layer declines both before the model is called, in zero seconds. These are deterministic rules, so they are brittle: a clever rephrasing can still get through, which is why the fresh-question test matters.");
 
-// 4. Challenge
+// 10. Blind test: the honest held-out number
+const bl = g3("eval_blind"), blp = g3("eval_blind_post");
+const pct1 = (x) => Math.round(x * 1000) / 10;
+const LAD = [["Tuned sets (289 questions)", 100], ["Fresh v4, first run", pct(v4a.summary.task_completion)], ["Fresh v5, first run", pct(v5a.summary.task_completion)],
+  ["Blind set, frozen code", pct1(bl.summary.task_completion)], ["Blind set, after fixes (post hoc)", pct1(blp.summary.task_completion)]];
 s = pres.addSlide();
-frame(s, 10, "Challenge", "Fine-tuning a model that has no published fine-tuning guide", 26, true);
-card(s, 0.6, 1.55, 2.8, 2.35, "Compute: solved", "Training runs on UNC Longleaf. LoRA (small add-on weights) fits one GPU. About 1,600 checked training examples are ready.", "dark");
-card(s, 3.6, 1.55, 2.8, 2.35, "Unknown 1: method", "No current documentation for fine-tuning Ternary Bonsai. Standard LoRA on its full-precision (FP16) copy should work, but it is untested.", "dark", GOLD);
-card(s, 6.6, 1.55, 2.8, 2.35, "Unknown 2: model size", "Bonsai ships compressed at about 436 MiB. Training uses a 3.4 GB FP16 copy. Whether the tuned model keeps the small size is unproven.", "dark", GOLD);
-s.addText("Plan: compare FP16 base vs FP16 + LoRA under identical settings, and report the compressed model separately. Fallback: LoRA on its parent model, Qwen3-1.7B, labeled as a different model. A negative result is still a valid finding.", { x: 0.6, y: 4.15, w: 8.8, h: 0.9, fontFace: F, fontSize: 14, color: WHITE, margin: 0, valign: "top", isTextBox: true });
-s.addNotes("~75 s. Main technical challenge. Training compute is not the problem: Longleaf is established. The problems are that there is no current documentation for fine-tuning this specific model, and we do not know how fine-tuning affects the compressed size. Be clear that the compressed file, the FP16 training copy, and the trained add-on are three different artifacts. A negative result is still a valid finding.");
+frame(s, 10, "Blind test (57 questions, run once)", `Held-out accuracy was ${pct(bl.summary.task_completion)}%, about 30 points below the tuned sets`, 24);
+s.addChart(pres.charts.BAR, [{ name: "Task completion (%)", labels: LAD.map(x => x[0]), values: LAD.map(x => x[1]) }],
+  { x: 0.5, y: 1.35, w: 5.9, h: 3.3, barDir: "bar", chartColors: [NAVY, NAVY, NAVY, AMBER, CAROLINA], showLegend: false,
+  showValue: true, dataLabelPosition: "outEnd", dataLabelFontFace: F, dataLabelFontSize: 11, dataLabelColor: INK,
+  catAxisLabelFontFace: F, catAxisLabelFontSize: 10, catAxisLabelColor: INK, catAxisOrientation: "maxMin", valAxisLabelFontFace: F, valAxisLabelFontSize: 10, valAxisLabelColor: MUTED,
+  valAxisMinVal: 0, valAxisMaxVal: 100, valGridLine: { color: "E1E7EE", size: 0.5 }, catGridLine: { style: "none" }, showTitle: false });
+card(s, 6.6, 1.35, 2.8, 3.3, "How it was run", "Code frozen and tagged first. Answers computed from raw files and SQL, not through my parser. Run once, then I read the failures.\n\nStrong on known patterns (declines 18 of 20); weak on new wording.", "navy");
+s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 4.75, w: 8.8, h: 0.42, fill: { color: ICE }, line: { color: ICE }, rectRadius: 0.08, objectName: "status" });
+s.addText([{ text: "Caveat: ", options: { bold: true, color: AMBER } }, { text: "I wrote the questions and the parser; one answer key was wrong. The post-hoc score is not blind.", options: { color: INK } }],
+  { x: 0.8, y: 4.75, w: 8.4, h: 0.42, fontFace: F, fontSize: 12, margin: 0, valign: "middle", isTextBox: true });
+s.addNotes("~50 s. Every other set was written while I was fixing the system, so 100 percent there shows the fixes held, not that the system generalizes. For the blind set I froze and tagged the code first, wrote 57 questions with answers computed straight from the raw files and SQL, and ran it once: 39 of 57, or 68 percent. Of the 57, 37 are answerable data questions and 20 should be declined. The 18 failures were mostly wording the parser did not know (W-L, count the players, the Heels on the gridiron), plus two counting questions and two deliberate cautions on games against Duke or NC State when UNC is not named. After fixing what I could, 51 of 57 (89.5 percent), but that is no longer blind. The honest headline is 68 percent. Limits: I wrote both the questions and the parser, 57 questions is small, and one answer key was wrong.");
+
+// 11. Fine-tuning result (replaces the earlier plan slide)
+s = pres.addSlide();
+frame(s, 11, "Deep learning contribution: LoRA fine-tuning", "Fine-tuning helps the bare model, but the guardrails already cover what it learns", 22);
+s.addChart(pres.charts.BAR, [
+  { name: "Full system (%)", labels: ["Base (FP16)", "+ adapter v1", "+ adapter v2"], values: [100, 100, 100] },
+  { name: "Guardrails off (%)", labels: ["Base (FP16)", "+ adapter v1", "+ adapter v2"], values: [71.6, 83.4, 90.7] },
+], { x: 0.5, y: 1.35, w: 5.6, h: 3.3, barDir: "col", barGrouping: "clustered", chartColors: [NAVY, CAROLINA],
+  showLegend: true, legendPos: "b", legendFontFace: F, legendFontSize: 11, legendColor: INK,
+  showValue: true, dataLabelPosition: "outEnd", dataLabelFontFace: F, dataLabelFontSize: 11, dataLabelColor: INK,
+  catAxisLabelFontFace: F, catAxisLabelFontSize: 11, catAxisLabelColor: INK, valAxisLabelFontFace: F, valAxisLabelFontSize: 10, valAxisLabelColor: MUTED,
+  valAxisMinVal: 0, valAxisMaxVal: 100, valGridLine: { color: "E1E7EE", size: 0.5 }, catGridLine: { style: "none" }, showTitle: false });
+card(s, 6.3, 1.35, 3.1, 3.3, "What it means", "LoRA rank 16 (17.4M trainable parameters), 3 epochs, on UNC Longleaf (L40). v1: 1,603 training turns; v2: 1,919.\n\nWith the rules off, completion rises 72% to 91% (p < 1e-13). With the full system there is no difference. The 2-bit model matches FP16.", "navy");
+s.addShape(pres.ShapeType.roundRect, { x: 0.6, y: 4.75, w: 8.8, h: 0.42, fill: { color: ICE }, line: { color: ICE }, rectRadius: 0.08, objectName: "status" });
+s.addText([{ text: "Caveat: ", options: { bold: true, color: AMBER } }, { text: "templated data; v2 built after seeing failures; adapter tested on FP16 only, not re-quantized to 2-bit.", options: { color: INK } }],
+  { x: 0.8, y: 4.75, w: 8.4, h: 0.42, fontFace: F, fontSize: 12, margin: 0, valign: "middle", isTextBox: true });
+s.addNotes("~60 s. Last time the open question was whether fine-tuning a 2-bit model could be done at all. I trained a LoRA adapter (rank 16, 17.4 million trainable parameters, 3 epochs) on the unpacked FP16 copy on Longleaf. Supervised data is generated from the real lookup code with a leakage check against every benchmark and blind question. Result: with the guardrails off, task completion goes from 71.6 percent for the base model to 83.4 for adapter v1 and 90.7 for adapter v2; the adapter mostly learned to decline other-school, out-of-scope and injection questions. In the full system everything is 100 percent for all three, so the adapter adds nothing on top of the rules, and the 2-bit model matches FP16. So the shipped model is the unmodified 2-bit base. Honest limits: the data is templated, v2 was built after I saw v1 failures, and I did not test merging the adapter back into a 2-bit file.");
+
+// 12. Browser UI and deployment
+s = pres.addSlide();
+frame(s, 12, "Using it", "A browser UI that shows its work, and a route to run it anywhere", 24);
+s.addImage({ path: path.join(ROOT, "docs/screens/web_ui.jpg"), x: 0.6, y: 1.4, w: 5.5, h: 5.5 * 466 / 800, altText: "Browser screenshot: APOLLO chat answering a third-and-long question, with a Show your work panel listing the guardrail check, the tool call and the data returned", objectName: "web_ui" });
+card(s, 6.3, 1.4, 3.1, 3.75, "Run it", "Browser: python -m apollo.web.\nTerminal: apollo.\nDocker, AWS or Azure VM: docs/DEPLOY.md (2 GB RAM, CPU only).\n\nShow your work lists the guardrail result, the tool, how the question was read and the data returned.", "navy");
+s.addText("Docker, AWS and Azure steps are written but not yet run end to end.", { x: 0.6, y: 4.75, w: 5.5, h: 0.4, fontFace: F, fontSize: 11, color: AMBER, bold: true, margin: 0, isTextBox: true });
+s.addNotes("~30 s. A browser interface for anyone who cannot or does not want to use the terminal. It is a small standard-library server and one page. Each answer has a Show your work view so a reader can check it: the guardrail result, the tool the model chose, how the question was interpreted, and the data returned. A Results tab shows the headline numbers. It runs on a laptop; docs/DEPLOY.md also has Docker and AWS or Azure VM steps, which I have written but not yet run end to end. Vercel can only forward to such a host because the model needs about 1.4 GB of long-running memory.");
 
 // 6. Feedback
 s = pres.addSlide();
-frame(s, 11, "Discussion", "Feedback I would like", 26, true);
+frame(s, 13, "Discussion", "Feedback I would like", 26, true);
 ["How would you score free-text answers: rubric, string checks, or an LLM judge?",
- "Is 200 to 500 SFT (supervised fine-tuning, meaning training on example question and answer pairs) enough to teach tool use to a 1.7B-parameter model?",
+ "Is about 1,600 to 1,900 SFT (supervised fine-tuning, meaning training on example question and answer pairs) examples enough to teach tool use to a 1.7B-parameter model?",
  "Is comparing FP16 (the uncompressed 16-bit version of the model) against the compressed packed version a fair test design?",
  "Which sports analytics questions would you want to ask APOLLO, and how should it explain results to a non-technical user?"].forEach((q, i) => {
   const y = 1.5 + i * 0.9;

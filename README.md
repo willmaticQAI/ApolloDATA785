@@ -13,9 +13,10 @@ and analytics, tested on UNC Athletics data (football, men's and women's lacross
 scripts/setup.sh                 # once: venv, PrismML llama.cpp fork (pinned), model file (463 MB, hash-checked), `apollo` command
 apollo                           # chat; starts the local model, stops it when you quit
 apollo ask "Who led UNC football in rushing yards in 2025?"
-scripts/reproduce.sh quick       # no model: 166 tests, input rules, poisoned-page suite
+scripts/reproduce.sh quick       # no model: 170 tests, input rules, poisoned-page suite
 scripts/reproduce.sh full        # + 8 benchmark sets, area checks, flag rate -> results/RESULTS.md
 ```
+**Browser UI:** `PYTHONPATH=src python -m apollo.web` then open http://127.0.0.1:8000 (chat, a "show your work" panel and a results tab; needs the model server). **Docker, AWS, Azure, Vercel and Linux/WSL:** [docs/DEPLOY.md](docs/DEPLOY.md).
 Step by step, expected numbers and the Longleaf part: [docs/REPRODUCE.md](docs/REPRODUCE.md). Manual route: `PYTHONPATH=src python -m apollo.cli ask "..."` against a
 `llama-server -m <Ternary-Bonsai-1.7B-PQ2_0.gguf> -c 8192 --port 8080` from PrismML's fork.
 Variants: `base` (no tools), `tools`/`rag-fewshot` (structured tools, optional paper search), `query` (main system).
@@ -59,6 +60,9 @@ Answers are checked for prompt leaks, image/link exfiltration and ungrounded num
 allowlist (.edu, .gov, listed athletics sites; other hosts need a confirm), blocks private addresses and unsafe redirects, and keeps only
 cleaned table cells, never page text. Uploads are size-capped and sanitized. Tests: `tests/test_security.py`,
 `scripts/poisoned_suite.py` (40 hidden-text/obfuscation pages, 0 leaks; written by me, so a regression suite, not an independent test).
+
+## Browser UI (`src/apollo/web.py`, `web/`)
+A small standard-library server and a single page in UNC colors. Each answer has a "Show your work" view: the guardrail result, the tool the model chose, how the question was read, and the data returned. A Results tab shows the tool-design, tuned-vs-held-out and fine-tuning numbers (copied from `results/`). Chats live in memory only; an optional `APOLLO_WEB_ACCESS_CODE` and a per-client rate limit protect a shared deployment. Tests: `tests/test_web.py`.
 
 ## Terminal UI
 `pip install textual` then `PYTHONPATH=src python -m apollo.tui` (needs the local model server). `scripts/tui_screenshots.py` captures

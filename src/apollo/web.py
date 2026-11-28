@@ -1,0 +1,235 @@
+"""Browser UI for APOLLO: a small standard-library HTTP server in front of the same agent the terminal uses.
+
+    PYTHONPATH=src python -m apollo.web [--host 127.0.0.1] [--port 8000]      (needs the model server on :8080, see README)
+
+Endpoints:  GET /  (the page)   GET /api/status   GET /api/results   POST /api/ask {question, session}   POST /api/reset {session}
+Nothing is stored on disk: chat context lives in memory per browser session and is dropped after an hour idle.
+Environment: APOLLO_WEB_ACCESS_CODE (optional; if set, the page asks for it with HTTP Basic auth, any user name),
+APOLLO_SERVER_URL (model server, default http://127.0.0.1:8080), APOLLO_WEB_RATE (questions per minute per client, default 12).
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import hmac
+import json
+import os
+import re
+import sys
+import tempfile
+import threading
+import time
+from collections import defaultdict, deque
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+STATIC = ROOT / "web"
+MAX_Q = 500
+SESSION_TTL = 3600
+
+# Web sessions never read or write the saved default program / notes of the terminal chat.
+os.environ.setdefault("APOLLO_MEMORY_DIR", tempfile.mkdtemp(prefix="apollo-web-"))
+
+from .agent import QUERY_PROMPT, Agent  # noqa: E402
+from .llm import LlamaServerLLM  # noqa: E402
+from .memory import Memory  # noqa: E402
+from .retrieval import BM25Index  # noqa: E402
+from .tools import ToolRegistry  # noqa: E402
+from . import guardrails, sanitize  # noqa: E402
+
+_lock = threading.Lock()            # one question at a time: the model server is single-stream on a small machine
+_sessions: dict = {}                # id -> (Memory, last_used)
+_hits = defaultdict(deque)          # client -> recent request times
+_agent = None
+
+
+def agent() -> Agent:
+    global _agent
+    if _agent is None:
+        _agent = Agent(LlamaServerLLM(), ToolRegistry(BM25Index([])), max_steps=3, use_guardrails=True, prompt=QUERY_PROMPT)
+    return _agent
+
+
+def model_up() -> bool:
+    try:
+        return LlamaServerLLM().available()
+    except Exception:
+        return False
+
+
+def _memory(sid: str) -> Memory:
+    now = time.time()
+    for k in [k for k, (_, t) in _sessions.items() if now - t > SESSION_TTL]:
+        _sessions.pop(k, None)
+    mem = _sessions.get(sid, (None, 0))[0] or Memory()
+    mem.prefs, mem.notes = {}, []   # web chats keep follow-up context only
+    _sessions[sid] = (mem, now)
+    return mem
+
+
+def _short(v, n=1400):
+    s = json.dumps(v, default=str, ensure_ascii=False)
+    return s if len(s) <= n else s[:n] + f" ... ({len(s) - n} more characters)"
+
+
+def answer(question: str, sid: str) -> dict:
+    """Same turn as `apollo chat`, but returns the trace so the page can show the work."""
+    q = re.sub(r"\s+", " ", question).strip()
+    if not q:
+        return {"error": "Type a question first."}
+    if len(q) > MAX_Q:
+        return {"error": f"Questions are limited to {MAX_Q} characters."}
+    if q.startswith("/"):
+        if q.lower() == "/reset":
+            _memory(sid).reset()
+            return {"answer": "This chat's context cleared.", "steps": [], "refused": False, "flags": [], "latency_s": 0}
+        return {"answer": "Slash commands are for the terminal chat. Just ask a question.", "steps": [], "refused": False, "flags": [], "latency_s": 0}
+    t0 = time.time()
+    if sanitize.tag_payload(q):
+        return {"answer": guardrails.MSG_HIDDEN, "steps": [], "refused": True, "flags": ["hidden text"], "latency_s": 0, "guardrail": "input"}
+    if guardrails.injection_in(q):
+        return {"answer": guardrails.MSG_INJECTION, "steps": [], "refused": True, "flags": ["prompt injection"], "latency_s": 0, "guardrail": "input"}
+    with _lock:
+        mem = _memory(sid)
+        eff, note = mem.resolve(q)
+        tr = agent().run(eff)
+        res = tr.steps[0].get("result") if tr.steps else None
+        if not tr.refused and isinstance(res, dict) and res.get("interpreted_as") and "error" not in res:
+            mem.record(eff, res["interpreted_as"])
+    steps = []
+    for st in tr.steps:
+        steps.append({"tool": st.get("tool"), "arguments": st.get("arguments"), "error": st.get("error"),
+                      "interpreted_as": (st.get("result") or {}).get("interpreted_as") if isinstance(st.get("result"), dict) else None,
+                      "result": _short(st.get("result")) if "result" in st else None})
+    return {"answer": tr.answer, "note": note, "steps": steps, "refused": tr.refused, "flags": tr.flags,
+            "latency_s": round(time.time() - t0, 2), "guardrail": "decline" if tr.refused else None}
+
+
+def results() -> dict:
+    """Headline results for the Results tab. Every figure is copied from a file in results/ or docs/ (named in `src`)."""
+    return {
+        "tool_design": {"src": "docs/faq.md, results/", "rows": [["No tools", 0], ["Many structured tools", 9], ["Many tools + examples", 39], ["One natural-language tool + parser", 97]],
+                        "note": "Share of a 66-question set answered correctly as the tool design changed. Same model every time."},
+        "honesty_ladder": {"src": "results/RESULTS.md, docs/blind_test.md", "rows": [
+            ["Tuned sets (289 questions, fixed after seeing misses)", 100], ["Fresh v4 set, first run", 88], ["Fresh v5 set, first run", 91],
+            ["Blind set, frozen code (39 of 57)", 68], ["Blind set, after fixes (post hoc)", 89.5]],
+            "note": "Tuned sets compare systems; they are not accuracy. The blind score is the honest held-out number."},
+        "finetune": {"src": "results/STATS.md, results/hf_ablation_v2.json", "cols": ["Full system", "Guardrails off"],
+                     "rows": [["FP16 base", 100, 71.6], ["+ LoRA adapter v1", 100, 83.4], ["+ LoRA adapter v2", 100, 90.7]],
+                     "note": "Fine-tuning helps the bare model, but the deterministic guardrails already cover what it learns, so the full system is unchanged."},
+        "resources": {"src": "results/eval_ram20_query.json", "rows": [["Model file", "442 MiB (2-bit) vs about 3.4 GB FP16"], ["Model server memory", "about 1.4 GB, no GPU"],
+                                                                        ["Mean latency", "0.47 s per question (M2 laptop, 8 GB)"]]},
+    }
+
+
+def _is_local(host: str) -> bool:
+    return host in ("127.0.0.1", "::1", "localhost")
+
+
+class Handler(BaseHTTPRequestHandler):
+    server_version = "APOLLO"
+
+    def log_message(self, fmt, *a):
+        sys.stderr.write("%s - %s\n" % (self.address_string(), fmt % a))
+
+    def _send(self, code, body: bytes, ctype="application/json", extra=None):
+        self.send_response(code)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("Content-Security-Policy", "default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; frame-ancestors 'none'")
+        for k, v in (extra or {}).items():
+            self.send_header(k, v)
+        self.end_headers()
+        self.wfile.write(body)
+
+    def _json(self, code, obj):
+        self._send(code, json.dumps(obj, ensure_ascii=False).encode())
+
+    def _authed(self) -> bool:
+        code = os.environ.get("APOLLO_WEB_ACCESS_CODE")
+        if not code:
+            return True
+        h = self.headers.get("Authorization", "")
+        if h.startswith("Basic "):
+            try:
+                given = base64.b64decode(h[6:]).decode().partition(":")[2]
+                return hmac.compare_digest(given.encode(), code.encode())
+            except Exception:
+                return False
+        return False
+
+    def _gate(self) -> bool:
+        if self._authed():
+            return True
+        self._send(401, b"Access code required.", "text/plain", {"WWW-Authenticate": 'Basic realm="APOLLO"'})
+        return False
+
+    def _client(self) -> str:
+        return (self.headers.get("X-Forwarded-For") or self.client_address[0]).split(",")[0].strip()
+
+    def do_GET(self):
+        if not self._gate():
+            return
+        path = self.path.split("?")[0]
+        if path == "/api/status":
+            return self._json(200, {"model": model_up(), "model_name": "Ternary Bonsai 1.7B (2-bit)", "max_question_chars": MAX_Q})
+        if path == "/api/results":
+            return self._json(200, results())
+        files = {"/": ("index.html", "text/html; charset=utf-8"), "/app.js": ("app.js", "application/javascript; charset=utf-8"),
+                 "/style.css": ("style.css", "text/css; charset=utf-8")}
+        if path in files:
+            name, ctype = files[path]
+            return self._send(200, (STATIC / name).read_bytes(), ctype)
+        self._send(404, b"Not found.", "text/plain")
+
+    def do_POST(self):
+        if not self._gate():
+            return
+        n = int(self.headers.get("Content-Length") or 0)
+        if n > 4096:
+            return self._json(413, {"error": "Request too large."})
+        try:
+            body = json.loads(self.rfile.read(n) or b"{}")
+        except ValueError:
+            return self._json(400, {"error": "Bad request."})
+        sid = re.sub(r"[^A-Za-z0-9_-]", "", str(body.get("session", "")))[:40] or "anon"
+        if self.path == "/api/reset":
+            _memory(sid).reset()
+            return self._json(200, {"ok": True})
+        if self.path != "/api/ask":
+            return self._json(404, {"error": "Not found."})
+        limit, now, dq = int(os.environ.get("APOLLO_WEB_RATE", "12")), time.time(), _hits[self._client()]
+        while dq and now - dq[0] > 60:
+            dq.popleft()
+        if len(dq) >= limit:
+            return self._json(429, {"error": "Too many questions; wait a few seconds."})
+        dq.append(now)
+        if not model_up():
+            return self._json(503, {"error": "The model server is not running. Start it (see README) and try again."})
+        try:
+            self._json(200, answer(str(body.get("question", "")), sid))
+        except Exception as e:  # never leak a traceback to the page
+            sys.stderr.write(f"ask failed: {type(e).__name__}: {e}\n")
+            self._json(500, {"error": "Something went wrong answering that."})
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(prog="apollo.web")
+    p.add_argument("--host", default=os.environ.get("APOLLO_WEB_HOST", "127.0.0.1"))
+    p.add_argument("--port", type=int, default=int(os.environ.get("PORT", os.environ.get("APOLLO_WEB_PORT", "8000"))))
+    a = p.parse_args(argv)
+    if not _is_local(a.host) and not os.environ.get("APOLLO_WEB_ACCESS_CODE"):
+        print("note: listening on a non-local address with no APOLLO_WEB_ACCESS_CODE; anyone who can reach it can use it.", file=sys.stderr)
+    srv = ThreadingHTTPServer((a.host, a.port), Handler)
+    print(f"APOLLO web on http://{a.host}:{a.port}  (model server: {'up' if model_up() else 'NOT running'})")
+    try:
+        srv.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+if __name__ == "__main__":
+    main()

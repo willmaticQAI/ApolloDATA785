@@ -1,0 +1,349 @@
+{
+  "summary": {
+    "n": 20,
+    "task_completion": 1.0,
+    "tool_selection_acc": 1.0,
+    "arg_validity": 1.0,
+    "retrieval_recall": null,
+    "citation_validity": 1.0,
+    "mean_latency_s": 0.474
+  },
+  "by_family": {
+    "situational": {
+      "n": 9,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.447
+    },
+    "situational_defense": {
+      "n": 1,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.433
+    },
+    "unc_game_result": {
+      "n": 3,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.439
+    },
+    "unc_leaders": {
+      "n": 2,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.431
+    },
+    "unc_player": {
+      "n": 4,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.594
+    },
+    "unc_record": {
+      "n": 1,
+      "task_completion": 1.0,
+      "tool_selection_acc": 1.0,
+      "arg_validity": 1.0,
+      "retrieval_recall": null,
+      "citation_validity": 1.0,
+      "mean_latency_s": 0.472
+    }
+  },
+  "rows": [
+    {
+      "id": "v2u-player-football-2026-Washington",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.957,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Jordan Washington (UNC football, 2026 roster, #80): position: Tight End.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2024-Ingrilli",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.487,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Eva Ingrilli (UNC women's lacrosse, 2024 roster, #23): class: Freshman.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-football-2025-yards",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.413,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football 2025, most receiving yards: Jordan Shipp 671. (Based on 21 players with data; single-season descriptive stats.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-record-mens-lacrosse-2024",
+      "family": "unc_record",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.472,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse record: 2024: 7-7 (14 games), average scoring margin +1.93. (Completed games only.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2026-Felter",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.471,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Darcy Felter (UNC women's lacrosse, 2026 roster, #11): position: Attacker.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-mens-lacrosse-2025-25765",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.457,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse: 2025-03-16 vs Jacksonville at Chapel Hill, N.C. : W 20-7.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-leader-mens-lacrosse-2025-shotStats.assists",
+      "family": "unc_leaders",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.449,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC men's lacrosse 2025, most assists: Owen Duffy 27. (Based on 45 players with data; single-season descriptive stats.)",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-football-2026-26880",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.448,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football: 2026-10-10 at #25 Pitt at Pittsburgh, Pa. (Acrisure Stadium): W 21-17.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-player-womens-lacrosse-2025-O'Connor",
+      "family": "unc_player",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.46,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "Julia O'Connor (UNC women's lacrosse, 2025 roster, #19): position: Midfielder.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "v2u-game-womens-lacrosse-2025-25954",
+      "family": "unc_game_result",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.412,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC women's lacrosse: 2025-02-22 vs #4 Syracuse at Chapel Hill, N.C.: W 16-8.",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-0",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.459,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, third down, 2022 (public play-by-play, 49 games): success rate 48% on 179 plays (90% interval 42-54%), average 6.2 yards, explosive plays 12%. Confidence: good (n>=150). Overall for the same side and period: 47% on 943 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-1",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.47,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 8+ yards to go, 2022 (public play-by-play, 49 games): success rate 31% on 71 plays (90% interval 23-41%), average 7.3 yards, explosive plays 17%. Confidence: moderate (n<150). Overall for the same side and period: 47% on 943 plays. (Success = gain at least 50% of yard",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-2",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.468,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 4-7 yards to go, 2022 (public play-by-play, 49 games): success rate 48% on 61 plays (90% interval 37-58%), average 5.3 yards, explosive plays 10%. Confidence: moderate (n<150). Overall for the same side and period: 47% on 943 plays. (Success = gain at least 50% of yar",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-3",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.408,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, first down, 2022 (public play-by-play, 49 games): success rate 45% on 433 plays (90% interval 41-49%), average 6.6 yards, explosive plays 15%. Confidence: good (n>=150). Overall for the same side and period: 47% on 943 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-4",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.457,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 1-3 yards to go, 2022 (public play-by-play, 49 games): success rate 74% on 47 plays (90% interval 63-83%), average 5.7 yards, explosive plays 6%. Confidence: low (n<50). Fairly small sample. Overall for the same side and period: 47% on 943 plays. (Success = gain at le",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational_defense-0",
+      "family": "situational_defense",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.433,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football defense (opponent offense against UNC), third down, 2022 (public play-by-play, 49 games): success rate 42% on 161 plays (90% interval 35-48%), average 6.6 yards, explosive plays 13%. Confidence: good (n>=150). Overall for the same side and period: 49% on 878 plays. (Success = gain at le",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-5",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.422,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, third down, 2023 (public play-by-play, 49 games): success rate 50% on 183 plays (90% interval 44-56%), average 6.7 yards, explosive plays 15%. Confidence: good (n>=150). Overall for the same side and period: 48% on 905 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-6",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.461,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 8+ yards to go, 2023 (public play-by-play, 49 games): success rate 29% on 76 plays (90% interval 21-38%), average 5.9 yards, explosive plays 14%. Confidence: moderate (n<150). Overall for the same side and period: 48% on 905 plays. (Success = gain at least 50% of yard",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-7",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.444,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, 3rd down, 4-7 yards to go, 2023 (public play-by-play, 49 games): success rate 63% on 57 plays (90% interval 52-73%), average 9.5 yards, explosive plays 18%. Confidence: moderate (n<150). Overall for the same side and period: 48% on 905 plays. (Success = gain at least 50% of yar",
+      "tools": [
+        "unc_query"
+      ]
+    },
+    {
+      "id": "plays-situational-8",
+      "family": "situational",
+      "tool_correct": true,
+      "got_tool": "unc_query",
+      "arg_validity": 1.0,
+      "latency_s": 0.432,
+      "citation_validity": 1.0,
+      "completed": true,
+      "answer": "UNC football offense, first down, 2023 (public play-by-play, 49 games): success rate 50% on 415 plays (90% interval 46-54%), average 7.2 yards, explosive plays 14%. Confidence: good (n>=150). Overall for the same side and period: 48% on 905 plays. (Success = gain at least 50% of yards to go on 1st d",
+      "tools": [
+        "unc_query"
+      ]
+    }
+  ]
+}

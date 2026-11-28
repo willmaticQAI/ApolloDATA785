@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APOLLO: sports data and analytics</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">A</span>
+    <div><h1>APOLLO</h1><p>Local sports data and analytics agent &middot; UNC football, men's and women's lacrosse</p></div></div>
+  <div class="status" id="status" role="status"><span class="dot"></span><span id="statusText">Checking model...</span></div>
+</header>
+
+<main class="layout">
+  <section class="chat" aria-label="Chat">
+    <div id="log" class="log" aria-live="polite">
+      <div class="empty" id="empty">
+        <h2>Ask a UNC data question</h2>
+        <p>Answers come from scraped UNC Athletics data and are computed by tools, not recalled by the model. Follow-ups work ("what about 2024?").</p>
+        <div class="chips" id="chips"></div>
+      </div>
+    </div>
+    <form id="form" class="composer" autocomplete="off">
+      <label for="q" class="sr">Your question</label>
+      <input id="q" maxlength="500" placeholder="e.g. Who led UNC football in rushing yards in 2025?" required>
+      <button type="submit" id="send">Ask</button>
+    </form>
+    <p class="fine">Not betting, medical or recruiting advice. Data is a snapshot from goheels.com plus two football programs; other schools are declined.
+      <button class="link" id="reset" type="button">New chat</button></p>
+  </section>
+
+  <aside class="side" aria-label="Details">
+    <nav class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-tab="work">Show your work</button>
+      <button role="tab" aria-selected="false" data-tab="results">Results</button>
+      <button role="tab" aria-selected="false" data-tab="about">About</button>
+    </nav>
+    <div class="panel" id="tab-work">
+      <p class="hint" id="workHint">Ask something and the steps appear here: the guardrail checks, the tool the model chose, and the rows it returned.</p>
+      <div id="work"></div>
+    </div>
+    <div class="panel" id="tab-results" hidden><div id="resultsBody">Loading...</div></div>
+    <div class="panel" id="tab-about" hidden>
+      <h3>How it works</h3>
+      <ol class="flow">
+        <li><b>Guardrails</b> check the question first (injection, other schools, medical, betting, scope).</li>
+        <li><b>The model</b> (Ternary Bonsai 1.7B, 2-bit, 442 MiB, CPU only) picks one tool.</li>
+        <li><b>The tool</b> parses the question and looks up the data.</li>
+        <li><b>The answer</b> is returned exactly as the tool wrote it, so the model cannot retype a number.</li>
+      </ol>
+      <h3>Be skeptical</h3>
+      <p>Held-out accuracy on a blind 57-question set was 68% before fixes. Higher numbers elsewhere are on sets I tuned against. See the Results tab.</p>
+      <h3>Project</h3>
+      <p>DATA 785 final project, UNC Chapel Hill MS in Data Science. Runs locally with free, open-source tools; no paid API.</p>
+    </div>
+  </aside>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

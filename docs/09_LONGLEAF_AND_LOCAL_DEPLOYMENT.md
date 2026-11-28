@@ -41,4 +41,4 @@ apollo-data785/
 ```
 
 ## Unknowns
-Longleaf partition names, installed software, actual GPU access, runtime compatibility, local hardware benchmarks, and free-tier end-to-end test results have **not been verified**.
+*Update: this file is the original plan. Longleaf training (L40 GPU) and local macOS runs were later done and are documented in `docs/REPRODUCE.md` and `results/`. Docker, AWS and Azure routes are in `docs/DEPLOY.md` and are untested.*

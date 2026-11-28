@@ -1,0 +1,13 @@
+.git
+**/__pycache__
+.pytest_cache
+*.gguf
+runs
+data/unc/raw
+data/sft
+data/sft_v2
+data/papers
+demo
+*.pptx
+docs/*.docx
+results/longleaf_logs

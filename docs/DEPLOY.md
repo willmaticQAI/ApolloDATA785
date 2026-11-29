@@ -56,6 +56,8 @@ Deploy (needs a Vercel login, `npx vercel login`):
 ```bash
 npx vercel --prod          # from the repo root; vercel.json, api/index.py and .vercelignore are already set up
 ```
+**Full model behind Vercel (hybrid).** Run `llama-server` with `--api-key` on a small VM (about 4 vCPU, 8 GB; c6i.xlarge was ~2 s per question, t3.medium ~10 s) and set `APOLLO_SERVER_URL` and `APOLLO_SERVER_KEY` as Vercel environment variables. The function then runs the full system and falls back to rules-only mode if the server is down or slow. Tear the VM down after grading.
+
 Follow-up context is kept in the browser and sent with each request, so it works across serverless instances. For the full model on the web, use route C, D or E and (optionally) put a Vercel rewrite in front of it.
 
 ## No-browser, no-Docker fallback

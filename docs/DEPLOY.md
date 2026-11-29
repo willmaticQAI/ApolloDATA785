@@ -47,8 +47,8 @@ ssh azureuser@<public-ip>        # then run the same Docker commands as in D
 ```
 Standard_B2ms is 2 vCPU and 8 GB. Delete everything afterwards: `az group delete -n apollo-rg`. (Azure Container Apps also works with the same image; give it 2 vCPU and 4 GiB.)
 
-## F. Vercel (hosted demo, rules-only mode)
-Vercel's functions are short-lived and small, so the model server (about 1.4 GB, always on) cannot run there. The repo therefore deploys to Vercel in **rules-only mode**: `api/index.py` serves the page and the API, and `apollo.rules_llm.RulesOnlyLLM` stands in for the language model by sending every question to `unc_query`. The guardrails, rule-based parser, UNC data (about 37 MB without the raw scraped pages) and verbatim answers are the same code as the full system. A banner on the page says which mode it is in.
+## F. Vercel (hosted demo: full model, with a rules-only fallback)
+Vercel's functions are short-lived and small, so the model server (about 1.4 GB, always on) cannot run there. With no model server configured the repo deploys to Vercel in **rules-only mode**; with `APOLLO_SERVER_URL` and `APOLLO_SERVER_KEY` set (see the hybrid paragraph below) it runs the **full system** and uses rules-only mode only as a fallback when the server is down. Rules-only mode: `api/index.py` serves the page and the API, and `apollo.rules_llm.RulesOnlyLLM` stands in for the language model by sending every question to `unc_query`. The guardrails, rule-based parser, UNC data (about 37 MB without the raw scraped pages) and verbatim answers are the same code as the full system. A banner on the page says which mode it is in.
 
 What this mode scores, with the model removed (`--variant rules`, no model needed): blind set 89.5% after the post-hoc fixes, the same as the full system on those fixes (51/57); unc2_test 100%; plays 100%; v5_test 96.3% (those sets were tuned on). The frozen-code blind score (68%) is for the model system. So on these sets the model is not what drives accuracy: the parser and the guardrails are. Details in `results/eval_rules_*.json`.
 

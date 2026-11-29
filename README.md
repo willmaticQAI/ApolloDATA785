@@ -6,6 +6,8 @@ laptop with free, open-source tools. No paid API is needed.
 
 **Code:** https://github.com/willmaticQAI/ApolloDATA785
 
+**Report:** [William_McDonald_APOLLO_Final_Report.pdf](William_McDonald_APOLLO_Final_Report.pdf) (5 pages)
+
 **Live demo:** https://apollo-data785.vercel.app (asks for an access code first; it is up for grading only; the page is on Vercel; the real model runs on a temporary AWS server and the page falls back to a rules-only mode if that server is off). **Free vs paid:** everything in this repo runs free on a laptop with open-source tools (no API key, no GPU). The hosted demo is an optional extra: Vercel's free tier plus one small AWS server (paid, a few dollars, taken down after grading). Nothing in the core pipeline calls a paid API.
 
 **Scope note.** The original proposal described a sports science research agent. The project was refined toward sports data

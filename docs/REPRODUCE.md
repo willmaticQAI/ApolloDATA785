@@ -24,7 +24,7 @@ apollo ask "Who led UNC football in rushing yards in 2025?"
 
 ## 2. Reproduce the results
 ```bash
-scripts/reproduce.sh quick    # no model, about 2 seconds: 170 unit tests, input-rule regression, 40-attack poisoned-page suite
+scripts/reproduce.sh quick    # no model, about 2 seconds: 171 unit tests, input-rule regression, 40-attack poisoned-page suite
 scripts/reproduce.sh full     # adds the 8 benchmark sets, the area checks and the flag-rate check through the real model (about 4-5 minutes); writes results/RESULTS.md
 ```
 `results/RESULTS.md` is built by `scripts/results_table.py` from the result files, so the numbers in the table are never typed by hand.

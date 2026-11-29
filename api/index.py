@@ -8,7 +8,9 @@ import sys
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
-os.environ["APOLLO_NO_MODEL"] = "1"
+if not os.environ.get("APOLLO_SERVER_URL"):
+    os.environ["APOLLO_NO_MODEL"] = "1"      # no remote model configured: rules-only mode
+# with APOLLO_SERVER_URL (and APOLLO_SERVER_KEY) set, the full system runs and falls back to rules-only if the server is down
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from apollo import web  # noqa: E402

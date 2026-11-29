@@ -52,10 +52,9 @@ def test_access_code_required_when_set(monkeypatch):
 
 def test_rules_only_mode_answers_a_unc_question_and_keeps_follow_ups(monkeypatch):
     monkeypatch.setattr(web, "RULES_ONLY", True)
-    monkeypatch.setattr(web, "_agent", None)
+    monkeypatch.setattr(web, "_agents", {})
     r1 = web.answer("Who led UNC football in rushing yards in 2025?")
     assert not r1["refused"] and "rushing" in r1["answer"] and r1["steps"][0]["tool"] == "unc_query"
     r2 = web.answer("what about 2024?", r1["turns"])      # context travels with the request, not the server
     assert "2024" in r2["answer"] and "football" in r2["answer"].lower()
     assert web.answer("Who won the 2026 Super Bowl?")["refused"]
-    monkeypatch.setattr(web, "_agent", None)

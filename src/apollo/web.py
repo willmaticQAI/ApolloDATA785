@@ -44,24 +44,35 @@ _hits = defaultdict(deque)          # client -> recent request times
 _agent = None
 
 
-RULES_ONLY = os.environ.get("APOLLO_NO_MODEL", "").lower() in ("1", "true", "yes")   # set on hosts that cannot run the model (Vercel)
-
-
-def agent() -> Agent:
-    global _agent
-    if _agent is None:
-        llm = RulesOnlyLLM() if RULES_ONLY else LlamaServerLLM()
-        _agent = Agent(llm, ToolRegistry(BM25Index([])), max_steps=3, use_guardrails=True, prompt=QUERY_PROMPT)
-    return _agent
+RULES_ONLY = os.environ.get("APOLLO_NO_MODEL", "").lower() in ("1", "true", "yes")   # force rules-only mode (no language model)
+_agents: dict = {}
+_health = [0.0, False]
 
 
 def model_up() -> bool:
+    """Is a model server reachable? Cached for 15 s so a remote check does not slow every question."""
     if RULES_ONLY:
-        return True
-    try:
-        return LlamaServerLLM().available()
-    except Exception:
         return False
+    if time.time() - _health[0] > 15:
+        try:
+            _health[1] = LlamaServerLLM().available()
+        except Exception:
+            _health[1] = False
+        _health[0] = time.time()
+    return _health[1]
+
+
+def _mode() -> str:
+    return "model" if model_up() else "rules"
+
+
+def agent() -> Agent:
+    """The full system when a model server answers; otherwise the same agent with the rules-only router, so the page never breaks."""
+    mode = _mode()
+    if mode not in _agents:
+        llm = LlamaServerLLM(timeout=25.0) if mode == "model" else RulesOnlyLLM()
+        _agents[mode] = Agent(llm, ToolRegistry(BM25Index([])), max_steps=3, use_guardrails=True, prompt=QUERY_PROMPT)
+    return _agents[mode]
 
 
 _CTX_KEYS = ("sport", "season", "opponent", "intent", "player", "team")
@@ -109,7 +120,11 @@ def answer(question: str, turns=None) -> dict:
     with _lock:
         mem = _memory(turns)
         eff, note = mem.resolve(q)
-        tr = agent().run(eff)
+        ag = agent()
+        tr = ag.run(eff)
+        if tr.answer.startswith("(model error"):          # the remote model failed mid-question: answer with the rules-only router instead
+            _health[:] = [time.time(), False]
+            tr = agent().run(eff)
         res = tr.steps[0].get("result") if tr.steps else None
         if not tr.refused and isinstance(res, dict) and res.get("interpreted_as") and "error" not in res:
             mem.record(eff, res["interpreted_as"])
@@ -119,7 +134,7 @@ def answer(question: str, turns=None) -> dict:
                       "interpreted_as": (st.get("result") or {}).get("interpreted_as") if isinstance(st.get("result"), dict) else None,
                       "result": _short(st.get("result")) if "result" in st else None})
     return {"answer": tr.answer, "note": note, "steps": steps, "refused": tr.refused, "flags": tr.flags,
-            "latency_s": round(time.time() - t0, 2), "guardrail": "decline" if tr.refused else None, "turns": mem.turns}
+            "latency_s": round(time.time() - t0, 2), "guardrail": "decline" if tr.refused else None, "turns": mem.turns, "mode": _mode()}
 
 
 def results() -> dict:
@@ -191,8 +206,9 @@ class Handler(BaseHTTPRequestHandler):
             return
         path = self.path.split("?")[0]
         if path == "/api/status":
-            return self._json(200, {"model": model_up(), "mode": "rules" if RULES_ONLY else "model",
-                                    "model_name": "Rules-only mode (no language model)" if RULES_ONLY else "Ternary Bonsai 1.7B (2-bit)", "max_question_chars": MAX_Q})
+            m = _mode()
+            return self._json(200, {"model": True, "mode": m, "max_question_chars": MAX_Q,
+                                    "model_name": "Rules-only mode (no language model)" if m == "rules" else "Ternary Bonsai 1.7B (2-bit)"})
         if path == "/api/results":
             return self._json(200, results())
         files = {"/": ("index.html", "text/html; charset=utf-8"), "/app.js": ("app.js", "application/javascript; charset=utf-8"),
@@ -222,8 +238,6 @@ class Handler(BaseHTTPRequestHandler):
         if len(dq) >= limit:
             return self._json(429, {"error": "Too many questions; wait a few seconds."})
         dq.append(now)
-        if not model_up():
-            return self._json(503, {"error": "The model server is not running. Start it (see README) and try again."})
         try:
             self._json(200, answer(str(body.get("question", "")), body.get("turns")))
         except Exception as e:  # never leak a traceback to the page
@@ -239,7 +253,7 @@ def main(argv=None):
     if not _is_local(a.host) and not os.environ.get("APOLLO_WEB_ACCESS_CODE"):
         print("note: listening on a non-local address with no APOLLO_WEB_ACCESS_CODE; anyone who can reach it can use it.", file=sys.stderr)
     srv = ThreadingHTTPServer((a.host, a.port), Handler)
-    print(f"APOLLO web on http://{a.host}:{a.port}  (model server: {'up' if model_up() else 'NOT running'})")
+    print(f"APOLLO web on http://{a.host}:{a.port}  (mode: {_mode()})")
     try:
         srv.serve_forever()
     except KeyboardInterrupt:

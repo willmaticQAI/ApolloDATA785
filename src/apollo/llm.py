@@ -20,10 +20,12 @@ class LlamaServerLLM:
         self.max_tokens = max_tokens
         self.timeout = timeout
         self.last_latency_s = 0.0
+        key = os.environ.get("APOLLO_SERVER_KEY")      # for a model server started with --api-key (a remote host)
+        self._auth = {"Authorization": f"Bearer {key}"} if key else {}
 
     def available(self) -> bool:
         try:
-            with urllib.request.urlopen(f"{self.url}/health", timeout=2) as r:
+            with urllib.request.urlopen(urllib.request.Request(f"{self.url}/health", headers=self._auth), timeout=4) as r:
                 return r.status == 200
         except Exception:
             return False
@@ -33,7 +35,7 @@ class LlamaServerLLM:
                    "max_tokens": self.max_tokens}
         req = urllib.request.Request(
             f"{self.url}/v1/chat/completions", data=json.dumps(payload).encode(),
-            headers={"Content-Type": "application/json"}, method="POST")
+            headers={"Content-Type": "application/json", **self._auth}, method="POST")
         t0 = time.time()
         with urllib.request.urlopen(req, timeout=self.timeout) as r:
             body = json.loads(r.read())

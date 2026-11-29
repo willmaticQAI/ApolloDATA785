@@ -16,7 +16,7 @@ apollo ask "Who led UNC football in rushing yards in 2025?"
 scripts/reproduce.sh quick       # no model: 170 tests, input rules, poisoned-page suite
 scripts/reproduce.sh full        # + 8 benchmark sets, area checks, flag rate -> results/RESULTS.md
 ```
-**Browser UI:** `PYTHONPATH=src python -m apollo.web` then open http://127.0.0.1:8000 (chat, a "show your work" panel and a results tab; needs the model server). **Docker, AWS, Azure, Vercel and Linux/WSL:** [docs/DEPLOY.md](docs/DEPLOY.md).
+**Browser UI:** `PYTHONPATH=src python -m apollo.web` then open http://127.0.0.1:8000 (chat, a "show your work" panel and a results tab; needs the model server). **Hosted demo (Vercel, rules-only mode), Docker, AWS, Azure and Linux/WSL:** [docs/DEPLOY.md](docs/DEPLOY.md).
 Step by step, expected numbers and the Longleaf part: [docs/REPRODUCE.md](docs/REPRODUCE.md). Manual route: `PYTHONPATH=src python -m apollo.cli ask "..."` against a
 `llama-server -m <Ternary-Bonsai-1.7B-PQ2_0.gguf> -c 8192 --port 8080` from PrismML's fork.
 Variants: `base` (no tools), `tools`/`rag-fewshot` (structured tools, optional paper search), `query` (main system).

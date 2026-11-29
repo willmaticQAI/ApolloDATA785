@@ -13,6 +13,7 @@
   <div class="status" id="status" role="status"><span class="dot"></span><span id="statusText">Checking model...</span></div>
 </header>
 
+<p class="banner" id="modeNote" hidden>Hosted demo, rules-only mode: the same guardrails, parser and UNC data run here, but the 1.7B language model does not (it needs about 1.4 GB of always-on memory). Run it locally for the full system; see the About tab.</p>
 <main class="layout">
   <section class="chat" aria-label="Chat">
     <div id="log" class="log" aria-live="polite">
@@ -50,6 +51,8 @@
         <li><b>The tool</b> parses the question and looks up the data.</li>
         <li><b>The answer</b> is returned exactly as the tool wrote it, so the model cannot retype a number.</li>
       </ol>
+      <h3>Two modes</h3>
+      <p><b>Full</b> (local, Docker or a VM): the model routes each question. <b>Rules-only</b> (this hosted demo, if you see the banner): a fixed router stands in for the model; answers come from the same parser and data.</p>
       <h3>Be skeptical</h3>
       <p>Held-out accuracy on a blind 57-question set was 68% before fixes. Higher numbers elsewhere are on sets I tuned against. See the Results tab.</p>
       <h3>Project</h3>

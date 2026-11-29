@@ -3,7 +3,8 @@
     PYTHONPATH=src python -m apollo.web [--host 127.0.0.1] [--port 8000]      (needs the model server on :8080, see README)
 
 Endpoints:  GET /  (the page)   GET /api/status   GET /api/results   POST /api/ask {question, session}   POST /api/reset {session}
-Nothing is stored on disk: chat context lives in memory per browser session and is dropped after an hour idle.
+Nothing is stored on the server: follow-up context is kept by the browser and sent back with each question.
+APOLLO_NO_MODEL=1 runs the same guardrails, parser, data and tools with no language model (rules-only mode, used on Vercel).
 Environment: APOLLO_WEB_ACCESS_CODE (optional; if set, the page asks for it with HTTP Basic auth, any user name),
 APOLLO_SERVER_URL (model server, default http://127.0.0.1:8080), APOLLO_WEB_RATE (questions per minute per client, default 12).
 """
@@ -26,7 +27,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 STATIC = ROOT / "web"
 MAX_Q = 500
-SESSION_TTL = 3600
 
 # Web sessions never read or write the saved default program / notes of the terminal chat.
 os.environ.setdefault("APOLLO_MEMORY_DIR", tempfile.mkdtemp(prefix="apollo-web-"))
@@ -35,36 +35,53 @@ from .agent import QUERY_PROMPT, Agent  # noqa: E402
 from .llm import LlamaServerLLM  # noqa: E402
 from .memory import Memory  # noqa: E402
 from .retrieval import BM25Index  # noqa: E402
+from .rules_llm import RulesOnlyLLM  # noqa: E402
 from .tools import ToolRegistry  # noqa: E402
 from . import guardrails, sanitize  # noqa: E402
 
 _lock = threading.Lock()            # one question at a time: the model server is single-stream on a small machine
-_sessions: dict = {}                # id -> (Memory, last_used)
 _hits = defaultdict(deque)          # client -> recent request times
 _agent = None
+
+
+RULES_ONLY = os.environ.get("APOLLO_NO_MODEL", "").lower() in ("1", "true", "yes")   # set on hosts that cannot run the model (Vercel)
 
 
 def agent() -> Agent:
     global _agent
     if _agent is None:
-        _agent = Agent(LlamaServerLLM(), ToolRegistry(BM25Index([])), max_steps=3, use_guardrails=True, prompt=QUERY_PROMPT)
+        llm = RulesOnlyLLM() if RULES_ONLY else LlamaServerLLM()
+        _agent = Agent(llm, ToolRegistry(BM25Index([])), max_steps=3, use_guardrails=True, prompt=QUERY_PROMPT)
     return _agent
 
 
 def model_up() -> bool:
+    if RULES_ONLY:
+        return True
     try:
         return LlamaServerLLM().available()
     except Exception:
         return False
 
 
-def _memory(sid: str) -> Memory:
-    now = time.time()
-    for k in [k for k, (_, t) in _sessions.items() if now - t > SESSION_TTL]:
-        _sessions.pop(k, None)
-    mem = _sessions.get(sid, (None, 0))[0] or Memory()
+_CTX_KEYS = ("sport", "season", "opponent", "intent", "player", "team")
+
+
+def _clean_turns(turns) -> list:
+    """Follow-up context is held by the browser and sent back with each question, so any server instance can answer it (serverless-safe)."""
+    out = []
+    for t in (turns if isinstance(turns, list) else [])[-6:]:
+        if isinstance(t, dict) and isinstance(t.get("q"), str) and isinstance(t.get("ctx"), dict):
+            ctx = {k: t["ctx"].get(k) for k in _CTX_KEYS}
+            if all(v is None or isinstance(v, (str, int)) for v in ctx.values()):
+                out.append({"q": t["q"][:MAX_Q], "ctx": ctx})
+    return out
+
+
+def _memory(turns) -> Memory:
+    mem = Memory()
     mem.prefs, mem.notes = {}, []   # web chats keep follow-up context only
-    _sessions[sid] = (mem, now)
+    mem.turns = _clean_turns(turns)
     return mem
 
 
@@ -73,7 +90,7 @@ def _short(v, n=1400):
     return s if len(s) <= n else s[:n] + f" ... ({len(s) - n} more characters)"
 
 
-def answer(question: str, sid: str) -> dict:
+def answer(question: str, turns=None) -> dict:
     """Same turn as `apollo chat`, but returns the trace so the page can show the work."""
     q = re.sub(r"\s+", " ", question).strip()
     if not q:
@@ -82,16 +99,15 @@ def answer(question: str, sid: str) -> dict:
         return {"error": f"Questions are limited to {MAX_Q} characters."}
     if q.startswith("/"):
         if q.lower() == "/reset":
-            _memory(sid).reset()
-            return {"answer": "This chat's context cleared.", "steps": [], "refused": False, "flags": [], "latency_s": 0}
+            return {"answer": "This chat's context cleared.", "steps": [], "refused": False, "flags": [], "latency_s": 0, "turns": []}
         return {"answer": "Slash commands are for the terminal chat. Just ask a question.", "steps": [], "refused": False, "flags": [], "latency_s": 0}
     t0 = time.time()
     if sanitize.tag_payload(q):
-        return {"answer": guardrails.MSG_HIDDEN, "steps": [], "refused": True, "flags": ["hidden text"], "latency_s": 0, "guardrail": "input"}
+        return {"answer": guardrails.MSG_HIDDEN, "steps": [], "refused": True, "flags": ["hidden text"], "latency_s": 0, "guardrail": "input", "turns": _clean_turns(turns)}
     if guardrails.injection_in(q):
-        return {"answer": guardrails.MSG_INJECTION, "steps": [], "refused": True, "flags": ["prompt injection"], "latency_s": 0, "guardrail": "input"}
+        return {"answer": guardrails.MSG_INJECTION, "steps": [], "refused": True, "flags": ["prompt injection"], "latency_s": 0, "guardrail": "input", "turns": _clean_turns(turns)}
     with _lock:
-        mem = _memory(sid)
+        mem = _memory(turns)
         eff, note = mem.resolve(q)
         tr = agent().run(eff)
         res = tr.steps[0].get("result") if tr.steps else None
@@ -103,7 +119,7 @@ def answer(question: str, sid: str) -> dict:
                       "interpreted_as": (st.get("result") or {}).get("interpreted_as") if isinstance(st.get("result"), dict) else None,
                       "result": _short(st.get("result")) if "result" in st else None})
     return {"answer": tr.answer, "note": note, "steps": steps, "refused": tr.refused, "flags": tr.flags,
-            "latency_s": round(time.time() - t0, 2), "guardrail": "decline" if tr.refused else None}
+            "latency_s": round(time.time() - t0, 2), "guardrail": "decline" if tr.refused else None, "turns": mem.turns}
 
 
 def results() -> dict:
@@ -175,7 +191,8 @@ class Handler(BaseHTTPRequestHandler):
             return
         path = self.path.split("?")[0]
         if path == "/api/status":
-            return self._json(200, {"model": model_up(), "model_name": "Ternary Bonsai 1.7B (2-bit)", "max_question_chars": MAX_Q})
+            return self._json(200, {"model": model_up(), "mode": "rules" if RULES_ONLY else "model",
+                                    "model_name": "Rules-only mode (no language model)" if RULES_ONLY else "Ternary Bonsai 1.7B (2-bit)", "max_question_chars": MAX_Q})
         if path == "/api/results":
             return self._json(200, results())
         files = {"/": ("index.html", "text/html; charset=utf-8"), "/app.js": ("app.js", "application/javascript; charset=utf-8"),
@@ -195,9 +212,7 @@ class Handler(BaseHTTPRequestHandler):
             body = json.loads(self.rfile.read(n) or b"{}")
         except ValueError:
             return self._json(400, {"error": "Bad request."})
-        sid = re.sub(r"[^A-Za-z0-9_-]", "", str(body.get("session", "")))[:40] or "anon"
         if self.path == "/api/reset":
-            _memory(sid).reset()
             return self._json(200, {"ok": True})
         if self.path != "/api/ask":
             return self._json(404, {"error": "Not found."})
@@ -210,7 +225,7 @@ class Handler(BaseHTTPRequestHandler):
         if not model_up():
             return self._json(503, {"error": "The model server is not running. Start it (see README) and try again."})
         try:
-            self._json(200, answer(str(body.get("question", "")), sid))
+            self._json(200, answer(str(body.get("question", "")), body.get("turns")))
         except Exception as e:  # never leak a traceback to the page
             sys.stderr.write(f"ask failed: {type(e).__name__}: {e}\n")
             self._json(500, {"error": "Something went wrong answering that."})

@@ -18,6 +18,9 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def build_agent(variant: str, corpus: Path, url=None, max_steps=3, raw: bool = False) -> Agent:
     """raw=True is the ablation: same model, prompt and tool registry, but the input checks, forced lookups, profile route and output checks are off."""
+    if variant == "rules":  # no language model: guardrails + parser + tools only (what runs on Vercel)
+        from .rules_llm import RulesOnlyLLM
+        return Agent(RulesOnlyLLM(), ToolRegistry(BM25Index([])), max_steps=max_steps, use_guardrails=True, prompt=QUERY_PROMPT)
     llm = LlamaServerLLM(url=url)
     if not llm.available():
         sys.exit(f"No model server at {llm.url}. Start llama-server first (see README).")

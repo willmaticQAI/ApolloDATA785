@@ -2,7 +2,7 @@
 
 APOLLO needs about **2 GB of RAM** (the model server uses ~1.4 GB), a CPU only, and **no API key or GPU**. Pick the route that fits.
 
-> Status of each route: macOS terminal and browser UI were run on the author's laptop. The **Dockerfile, AWS and Azure steps below were written but not yet run end to end** (Docker was not available when they were written); treat them as untested until you see the health check pass.
+> Status of each route: macOS terminal and browser UI, and the rules-only Vercel handler (tested through a local copy of the same function), were run on the author's laptop. The **Dockerfile, AWS and Azure steps below were written but not yet run end to end** (Docker was not available when they were written); treat them as untested until you see the health check pass.
 
 ## A. Local, terminal (macOS or Linux)
 ```bash
@@ -47,12 +47,16 @@ ssh azureuser@<public-ip>        # then run the same Docker commands as in D
 ```
 Standard_B2ms is 2 vCPU and 8 GB. Delete everything afterwards: `az group delete -n apollo-rg`. (Azure Container Apps also works with the same image; give it 2 vCPU and 4 GiB.)
 
-## F. Vercel (front door only)
-Vercel cannot run the model: its functions are short-lived and the model server needs ~1.4 GB of long-running memory. What works is a Vercel URL that forwards to one of the hosts above.
-1. Deploy route C, D or E first and note its address.
-2. Put that address in `deploy/vercel/vercel.json` (replace `REPLACE-WITH-YOUR-APOLLO-HOST`; use `https://` if you put TLS in front, since Vercel will not forward to a plain-http host over TLS for you).
-3. `cd deploy/vercel && npx vercel --prod`.
-The Vercel project holds no code or data, only the rewrite. The access code (if set) is still enforced by the APOLLO host.
+## F. Vercel (hosted demo, rules-only mode)
+Vercel's functions are short-lived and small, so the model server (about 1.4 GB, always on) cannot run there. The repo therefore deploys to Vercel in **rules-only mode**: `api/index.py` serves the page and the API, and `apollo.rules_llm.RulesOnlyLLM` stands in for the language model by sending every question to `unc_query`. The guardrails, rule-based parser, UNC data (about 37 MB without the raw scraped pages) and verbatim answers are the same code as the full system. A banner on the page says which mode it is in.
+
+What this mode scores, with the model removed (`--variant rules`, no model needed): blind set 89.5% after the post-hoc fixes, the same as the full system on those fixes (51/57); unc2_test 100%; plays 100%; v5_test 96.3% (those sets were tuned on). The frozen-code blind score (68%) is for the model system. So on these sets the model is not what drives accuracy: the parser and the guardrails are. Details in `results/eval_rules_*.json`.
+
+Deploy (needs a Vercel login, `npx vercel login`):
+```bash
+npx vercel --prod          # from the repo root; vercel.json, api/index.py and .vercelignore are already set up
+```
+Follow-up context is kept in the browser and sent with each request, so it works across serverless instances. For the full model on the web, use route C, D or E and (optionally) put a Vercel rewrite in front of it.
 
 ## No-browser, no-Docker fallback
 `apollo ask "..."` in any terminal, or `PYTHONPATH=src python -m apollo.cli ask "..."` against a running `llama-server`.

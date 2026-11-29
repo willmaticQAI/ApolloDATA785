@@ -5,13 +5,15 @@
 Endpoints:  GET /  (the page)   GET /api/status   GET /api/results   POST /api/ask {question, session}   POST /api/reset {session}
 Nothing is stored on the server: follow-up context is kept by the browser and sent back with each question.
 APOLLO_NO_MODEL=1 runs the same guardrails, parser, data and tools with no language model (rules-only mode, used on Vercel).
-Environment: APOLLO_WEB_ACCESS_CODE (optional; if set, the page asks for it with HTTP Basic auth, any user name),
+Environment: APOLLO_WEB_ACCESS_CODE (optional; if set, the page shows a password-only login form and keeps a cookie; HTTP Basic auth with any user name also works),
 APOLLO_SERVER_URL (model server, default http://127.0.0.1:8080), APOLLO_WEB_RATE (questions per minute per client, default 12).
 """
 from __future__ import annotations
 
 import argparse
 import base64
+import hashlib
+from urllib.parse import parse_qs
 import hmac
 import json
 import os
@@ -179,10 +181,17 @@ class Handler(BaseHTTPRequestHandler):
     def _json(self, code, obj):
         self._send(code, json.dumps(obj, ensure_ascii=False).encode())
 
+    def _token(self) -> str:
+        return hmac.new(os.environ["APOLLO_WEB_ACCESS_CODE"].encode(), b"apollo-web-session", hashlib.sha256).hexdigest()
+
     def _authed(self) -> bool:
         code = os.environ.get("APOLLO_WEB_ACCESS_CODE")
         if not code:
             return True
+        for part in self.headers.get("Cookie", "").split(";"):
+            k, _, v = part.strip().partition("=")
+            if k == "apollo_auth" and hmac.compare_digest(v.encode(), self._token().encode()):
+                return True
         h = self.headers.get("Authorization", "")
         if h.startswith("Basic "):
             try:
@@ -192,10 +201,41 @@ class Handler(BaseHTTPRequestHandler):
                 return False
         return False
 
+    def _login_page(self, code=401, error=False):
+        msg = '<p class="err">That password is not right.</p>' if error else ""
+        html = ("<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
+                "<title>APOLLO</title><style>body{font:16px system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#f5f7fa;color:#13294b}"
+                "form{background:#fff;padding:2rem;border-radius:12px;box-shadow:0 2px 12px #0002;width:min(92vw,340px)}h1{margin:0 0 .25rem;font-size:1.4rem}"
+                "p{margin:.25rem 0 1rem;color:#555}input,button{width:100%;box-sizing:border-box;padding:.7rem;font-size:1rem;border-radius:8px;border:1px solid #9aa7b8}"
+                "button{margin-top:.75rem;background:#4b9cd3;color:#fff;border:0;cursor:pointer}.err{color:#b00020}</style>"
+                "<form method=post action=/login><h1>APOLLO</h1><p>Enter the password to continue.</p>" + msg +
+                "<input type=password name=password placeholder=Password autofocus autocomplete=current-password required><button type=submit>Continue</button></form></html>")
+        self._send(code, html.encode(), "text/html; charset=utf-8")
+
+    def _login(self):
+        n = int(self.headers.get("Content-Length") or 0)
+        if n > 1024:
+            return self._json(413, {"error": "Request too large."})
+        dq, now = _hits["login:" + self._client()], time.time()
+        while dq and now - dq[0] > 60:
+            dq.popleft()
+        if len(dq) >= 10:
+            return self._json(429, {"error": "Too many attempts; wait a minute."})
+        dq.append(now)
+        given = parse_qs(self.rfile.read(n).decode("utf-8", "replace")).get("password", [""])[0]
+        code = os.environ.get("APOLLO_WEB_ACCESS_CODE", "")
+        if not code or not hmac.compare_digest(given.encode(), code.encode()):
+            return self._login_page(401, error=True)
+        secure = "; Secure" if self.headers.get("X-Forwarded-Proto") == "https" else ""
+        self._send(303, b"", "text/plain", {"Location": "/", "Set-Cookie": f"apollo_auth={self._token()}; HttpOnly; SameSite=Strict; Path=/; Max-Age=604800{secure}"})
+
     def _gate(self) -> bool:
         if self._authed():
             return True
-        self._send(401, b"Access code required.", "text/plain", {"WWW-Authenticate": 'Basic realm="APOLLO"'})
+        if self.command == "GET" and self.path.split("?")[0] == "/":
+            self._login_page()
+        else:
+            self._send(401, b"Access code required.", "text/plain")
         return False
 
     def _client(self) -> str:
@@ -219,6 +259,8 @@ class Handler(BaseHTTPRequestHandler):
         self._send(404, b"Not found.", "text/plain")
 
     def do_POST(self):
+        if self.path.split("?")[0] == "/login":
+            return self._login()
         if not self._gate():
             return
         n = int(self.headers.get("Content-Length") or 0)

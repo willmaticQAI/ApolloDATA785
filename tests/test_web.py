@@ -50,6 +50,35 @@ def test_access_code_required_when_set(monkeypatch):
         srv.shutdown()
 
 
+def test_password_only_login_form_sets_cookie(monkeypatch):
+    monkeypatch.setenv("APOLLO_WEB_ACCESS_CODE", "sesame")
+    srv, base = _serve()
+    try:
+        try:
+            urllib.request.urlopen(base + "/")
+        except urllib.error.HTTPError as e:
+            assert e.code == 401 and b"type=password" in e.read()
+        class NoRedirect(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, *a, **k):
+                return None
+        op = urllib.request.build_opener(NoRedirect)
+        try:
+            op.open(urllib.request.Request(base + "/login", data=b"password=wrong"))
+            assert False
+        except urllib.error.HTTPError as e:
+            assert e.code == 401
+        try:
+            op.open(urllib.request.Request(base + "/login", data=b"password=sesame"))
+            assert False
+        except urllib.error.HTTPError as e:
+            assert e.code == 303
+            cookie = e.headers["Set-Cookie"].split(";")[0]
+        req = urllib.request.Request(base + "/api/results", headers={"Cookie": cookie})
+        assert urllib.request.urlopen(req).status == 200
+    finally:
+        srv.shutdown()
+
+
 def test_rules_only_mode_answers_a_unc_question_and_keeps_follow_ups(monkeypatch):
     monkeypatch.setattr(web, "RULES_ONLY", True)
     monkeypatch.setattr(web, "_agents", {})

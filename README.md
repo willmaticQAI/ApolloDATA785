@@ -17,7 +17,7 @@ and analytics, tested on UNC Athletics data (football, men's and women's lacross
 scripts/setup.sh                 # once: venv, PrismML llama.cpp fork (pinned), model file (463 MB, hash-checked), `apollo` command
 apollo                           # chat; starts the local model, stops it when you quit
 apollo ask "Who led UNC football in rushing yards in 2025?"
-scripts/reproduce.sh quick       # no model: 171 tests, input rules, poisoned-page suite
+scripts/reproduce.sh quick       # no model: 172 tests, input rules, poisoned-page suite
 scripts/reproduce.sh full        # + 8 benchmark sets, area checks, flag rate -> results/RESULTS.md
 ```
 **Browser UI:** `PYTHONPATH=src python -m apollo.web` then open http://127.0.0.1:8000 (chat, a "show your work" panel and a results tab; needs the model server). **Hosted demo (Vercel page + AWS model server), Docker, AWS, Azure and Linux/WSL:** [docs/DEPLOY.md](docs/DEPLOY.md).

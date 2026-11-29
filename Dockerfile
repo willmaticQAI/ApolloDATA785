@@ -7,7 +7,8 @@ FROM debian:bookworm-slim AS build
 RUN apt-get update && apt-get install -y --no-install-recommends git cmake build-essential ca-certificates curl && rm -rf /var/lib/apt/lists/*
 ARG LLAMA_COMMIT=5628c7338963b00a598f2a588fd09a79af6d70db
 RUN git clone https://github.com/PrismML-Eng/llama.cpp.git /llama && git -C /llama checkout --quiet $LLAMA_COMMIT \
- && cmake -S /llama -B /llama/build -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF >/dev/null \
+ && if [ "$(uname -m)" = "x86_64" ]; then ARCHFLAGS="-DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON"; else ARCHFLAGS="-DGGML_NATIVE=OFF"; fi \
+ && cmake -S /llama -B /llama/build -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF $ARCHFLAGS >/dev/null \
  && cmake --build /llama/build --config Release -j --target llama-server
 ARG MODEL_URL=https://huggingface.co/prism-ml/Ternary-Bonsai-1.7B-gguf/resolve/main/Ternary-Bonsai-1.7B-PQ2_0.gguf
 ARG MODEL_SHA256=de68ba48a8dacb21979915991e7741b917869d71410a370df951c0c3a237ae50
